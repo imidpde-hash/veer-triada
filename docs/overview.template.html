@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ВЕЕР × Триада</title>
+<style>
+:root{--ink:#17212b;--soft:#52606d;--line:#d5dce3;--veer:#0e8a6d;--triada:#3f51c7;--reforge:#b8621b;--bad:#c62f3b;--panel:#f4f6f8}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 18px 64px}
+h1{font-size:clamp(34px,9vw,54px);line-height:1.05;margin:0 0 14px;letter-spacing:-.02em}
+h1 i{font-style:normal;color:var(--triada)}h1 b{color:var(--veer)}
+h2{font-size:25px;line-height:1.2;margin:52px 0 10px}
+p{margin:0 0 14px}.lead{font-size:20px;line-height:1.45}
+.by{color:var(--soft);margin-bottom:26px}
+.fig{margin:18px 0;overflow-x:auto;cursor:zoom-in}
+.fig svg{display:block;width:100%;height:auto}
+.fig.big{cursor:zoom-out}.fig.big svg{width:920px;max-width:none}
+.tap{font-size:14px;color:var(--soft)}
+dl{margin:20px 0;display:grid;gap:14px}
+dl div{border-left:6px solid;padding:2px 0 2px 14px}
+dt{font-weight:700}dd{margin:0;color:var(--soft)}
+.lab{border:1.5px solid var(--triada);border-radius:14px;padding:18px;margin:18px 0}
+.lab label{display:block;margin-bottom:12px}
+.lab input{width:100%;accent-color:var(--triada);height:32px}
+.lab output{font-weight:700;font-variant-numeric:tabular-nums}
+.ch{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.ch button{font:inherit;border:1.5px solid var(--line);background:var(--panel);border-radius:10px;padding:10px 4px;min-height:92px;color:var(--ink);cursor:pointer}
+.ch small{display:block;color:var(--soft);font-size:14px}.ch strong{font-size:24px;font-variant-numeric:tabular-nums}
+.ch button[aria-pressed=true]{border-color:var(--bad);background:#fbe3e4}
+.ch button:focus-visible,.lab input:focus-visible{outline:3px solid var(--triada);outline-offset:2px}
+.say{margin:16px 0 0;padding:0;list-style:none}
+.say li{padding:10px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:14px}
+.say b{white-space:nowrap}.ok{color:var(--veer)}.no{color:var(--bad)}
+ul.plain{padding-left:20px}ul.plain li{margin-bottom:8px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<h1><b>ВЕЕР</b> × <i>Триада</i></h1>
+<p class="lead">Маленький ученик, чьи правила можно прочитать. Арифметика, которая замечает свои сбои. И мастерская, которая пересобирает программы на основе доказательств.</p>
+<p class="by">Идея и проект: Имре Миндак. Первая запись идеи Триады 29 октября 2026 года, её файлы заверены метками времени DigiCert и Sectigo.</p>
+
+<div class="fig" tabindex="0">{{together}}</div>
+<p class="tap">Нажмите на схему, чтобы увеличить её.</p>
+
+<h2>Что даёт защита</h2>
+<p>ВЕЕР учится, и на один миг портится один остаток из четырёх. Без Триады неверная сумма проходит, побеждает не та программа, и почти половина прогноза неверна.</p>
+<div class="fig" tabindex="0">{{demo-512}}</div>
+
+<h2>Испортите сумму сами</h2>
+<p>Выберите два числа и нажмите на канал, который надо сломать. Это та же арифметика, что в стенде: остатки 15, 16, 17 и контрольный 31.</p>
+<div class="lab">
+<label>Первое число: <output id="oa"></output><input id="a" type="range" min="0" max="272" value="248"></label>
+<label>Второе число: <output id="ob"></output><input id="b" type="range" min="0" max="272" value="16"></label>
+<div class="ch" id="ch"></div>
+<ul class="say" id="say"></ul>
+</div>
+
+<h2>Как учится ВЕЕР</h2>
+<div class="fig" tabindex="0">{{veer}}</div>
+
+<h2>Как считает Триада</h2>
+<div class="fig" tabindex="0">{{triada}}</div>
+
+<h2>Что делает Reforge</h2>
+<div class="fig" tabindex="0">{{reforge}}</div>
+
+<h2>Чем это подтверждено</h2>
+<div class="fig" tabindex="0">{{evidence}}</div>
+<div class="fig" tabindex="0">{{guards}}</div>
+<p>На настоящих компьютерах: игровой ПК с i9-12900KF, NucBox M8 и старый ноутбук ASUS дали одинаковые файлы, байт в байт. Много «восьмёрок» с одним сборщиком прочитали память DDR4 со скоростью 40,2 ГБ/с, это 84 % теоретического предела.</p>
+
+<h2>Для чего это полезно</h2>
+<dl>
+<div style="border-color:var(--veer)"><dt>Понятные правила</dt><dd>Датчики, станки, помещения: вместо чёрного ящика короткая формула и список случаев, которых ещё никто не видел.</dd></div>
+<div style="border-color:var(--triada)"><dt>Расчёт, который не молчит о сбое</dt><dd>Там, где одна неверная сумма меняет решение: отбор, учёт, управление.</dd></div>
+<div style="border-color:var(--reforge)"><dt>Старые программы</dt><dd>Вернуть описание, собрать новую версию и показать, что она ведёт себя так же.</dd></div>
+</dl>
+
+<h2>Чего пока нет</h2>
+<ul class="plain">
+<li>Живую плату ПЛИС никто не измерял. Частоты взяты из модели разводки.</li>
+<li>Обычный процессор пока примерно в 12 раз быстрее маленького ядра на iCE40.</li>
+<li>ВЕЕР не обгоняет прямой подбор, а на данных офиса равен простому порогу освещённости.</li>
+<li>Внешней рецензии и платящих заказчиков ещё нет.</li>
+</ul>
+
+<h2>Куда можно прийти</h2>
+<div class="fig" tabindex="0">{{future}}</div>
+
+<footer>© 2026-2027 Имре Миндак, лицензия Apache 2.0. Код, тесты и тексты созданы с помощью ИИ-инструментов под его руководством. Все числа с источниками: файл docs/EVIDENCE.md в репозитории.</footer>
+</main>
+<script>
+const M=[15,16,17,31],N=15*16*17,LIMIT=544;let hit=1;
+const $=id=>document.getElementById(id);
+const decode=w=>{for(let x=0;x<N;x++)if(x%15===w[0]&&x%16===w[1]&&x%17===w[2])return x};
+function draw(){
+  const a=+$('a').value,b=+$('b').value,sum=a+b,good=M.map(m=>sum%m),word=[...good];
+  $('oa').textContent=a;$('ob').textContent=b;
+  if(hit!==null)word[hit]=(word[hit]+1)%M[hit];
+  $('ch').innerHTML=M.map((m,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===hit}"><small>mod ${m}</small><strong>${word[i]}</strong><small>${i===hit?'было '+good[i]:i===3?'контроль':'\u00a0'}</small></button>`).join('');
+  const x=decode(word),range=x<=LIMIT,full=x%31===word[3];
+  const row=(t,ok,s)=>`<li><span>${t}</span><b class="${ok?'ok':'no'}">${s}</b></li>`;
+  $('say').innerHTML=`<li><span>Верная сумма</span><b>${sum}</b></li><li><span>Три канала читаются как</span><b>${x}</b></li>`+
+    (hit===null?row('Сбоя нет',true,'принято')
+     :row('Только диапазон до '+LIMIT,!range||x===sum,range?(x===sum?'сумма верна':'пропустил'):'поймал')+row('Триада',!full,full?'пропустила':'поймала'));
+}
+$('ch').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;const i=+t.dataset.i;hit=hit===i?null:i;draw();$('ch').children[i].focus()});
+$('a').addEventListener('input',draw);$('b').addEventListener('input',draw);draw();
+document.querySelectorAll('.fig').forEach(f=>{const go=()=>f.classList.toggle('big');f.addEventListener('click',go);f.addEventListener('keydown',e=>{if(e.key==='Enter')go()})});
+</script>
+</body>
+</html>

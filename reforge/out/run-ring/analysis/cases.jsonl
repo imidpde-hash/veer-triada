@@ -1,0 +1,1177 @@
+{"op": "norm", "n": 2, "canonical_zero": true, "args": [0]}
+{"op": "norm", "n": 2, "canonical_zero": true, "args": [3]}
+{"op": "norm", "n": 2, "canonical_zero": true, "args": [-1]}
+{"op": "norm", "n": 2, "canonical_zero": true, "args": [7]}
+{"op": "add", "n": 2, "canonical_zero": true, "args": [0, 0]}
+{"op": "add", "n": 2, "canonical_zero": true, "args": [3, 3]}
+{"op": "add", "n": 2, "canonical_zero": true, "args": [3, 0]}
+{"op": "add", "n": 2, "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": 2, "canonical_zero": true, "args": [1, 1]}
+{"op": "add", "n": 2, "canonical_zero": true, "args": [2, 2]}
+{"op": "add", "n": 2, "canonical_zero": true, "args": [5, 1]}
+{"op": "add", "n": 2, "canonical_zero": true, "args": [-1, 1]}
+{"op": "add", "n": 2, "canonical_zero": true, "args": [2, 2]}
+{"op": "sub", "n": 2, "canonical_zero": true, "args": [0, 0]}
+{"op": "sub", "n": 2, "canonical_zero": true, "args": [0, 3]}
+{"op": "sub", "n": 2, "canonical_zero": true, "args": [3, 0]}
+{"op": "sub", "n": 2, "canonical_zero": true, "args": [3, 3]}
+{"op": "sub", "n": 2, "canonical_zero": true, "args": [1, 1]}
+{"op": "sub", "n": 2, "canonical_zero": true, "args": [1, 0]}
+{"op": "sub", "n": 2, "canonical_zero": true, "args": [2, 1]}
+{"op": "sub", "n": 2, "canonical_zero": true, "args": [-1, -1]}
+{"op": "sub", "n": 2, "canonical_zero": true, "args": [2922758387477, 0]}
+{"op": "neg", "n": 2, "canonical_zero": true, "args": [0]}
+{"op": "neg", "n": 2, "canonical_zero": true, "args": [3]}
+{"op": "neg", "n": 2, "canonical_zero": true, "args": [1]}
+{"op": "neg", "n": 2, "canonical_zero": true, "args": [2]}
+{"op": "neg", "n": 2, "canonical_zero": true, "args": [-1]}
+{"op": "neg", "n": 2, "canonical_zero": true, "args": [4]}
+{"op": "neg", "n": 2, "canonical_zero": true, "args": [2]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [1, 0]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [1, 1]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [1, -1]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [1, 2]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [1, 3]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [1, -3]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [1, 8]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [3, 3]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [0, 5]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [-1, 1]}
+{"op": "rot", "n": 2, "canonical_zero": true, "args": [2, -7]}
+{"op": "norm", "n": 2, "canonical_zero": false, "args": [0]}
+{"op": "norm", "n": 2, "canonical_zero": false, "args": [3]}
+{"op": "norm", "n": 2, "canonical_zero": false, "args": [-1]}
+{"op": "norm", "n": 2, "canonical_zero": false, "args": [7]}
+{"op": "add", "n": 2, "canonical_zero": false, "args": [0, 0]}
+{"op": "add", "n": 2, "canonical_zero": false, "args": [3, 3]}
+{"op": "add", "n": 2, "canonical_zero": false, "args": [3, 0]}
+{"op": "add", "n": 2, "canonical_zero": false, "args": [1, 2]}
+{"op": "add", "n": 2, "canonical_zero": false, "args": [1, 1]}
+{"op": "add", "n": 2, "canonical_zero": false, "args": [2, 2]}
+{"op": "add", "n": 2, "canonical_zero": false, "args": [5, 1]}
+{"op": "add", "n": 2, "canonical_zero": false, "args": [-1, 1]}
+{"op": "add", "n": 2, "canonical_zero": false, "args": [0, 0]}
+{"op": "sub", "n": 2, "canonical_zero": false, "args": [0, 0]}
+{"op": "sub", "n": 2, "canonical_zero": false, "args": [0, 3]}
+{"op": "sub", "n": 2, "canonical_zero": false, "args": [3, 0]}
+{"op": "sub", "n": 2, "canonical_zero": false, "args": [3, 3]}
+{"op": "sub", "n": 2, "canonical_zero": false, "args": [1, 1]}
+{"op": "sub", "n": 2, "canonical_zero": false, "args": [1, 0]}
+{"op": "sub", "n": 2, "canonical_zero": false, "args": [2, 1]}
+{"op": "sub", "n": 2, "canonical_zero": false, "args": [-1, -1]}
+{"op": "sub", "n": 2, "canonical_zero": false, "args": [4282800716199, 2]}
+{"op": "neg", "n": 2, "canonical_zero": false, "args": [0]}
+{"op": "neg", "n": 2, "canonical_zero": false, "args": [3]}
+{"op": "neg", "n": 2, "canonical_zero": false, "args": [1]}
+{"op": "neg", "n": 2, "canonical_zero": false, "args": [2]}
+{"op": "neg", "n": 2, "canonical_zero": false, "args": [-1]}
+{"op": "neg", "n": 2, "canonical_zero": false, "args": [4]}
+{"op": "neg", "n": 2, "canonical_zero": false, "args": [2]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [1, 0]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [1, 1]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [1, -1]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [1, 2]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [1, 3]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [1, -3]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [1, 8]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [3, 3]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [0, 5]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [-1, 1]}
+{"op": "rot", "n": 2, "canonical_zero": false, "args": [1, 6]}
+{"op": "norm", "n": 3, "canonical_zero": true, "args": [0]}
+{"op": "norm", "n": 3, "canonical_zero": true, "args": [7]}
+{"op": "norm", "n": 3, "canonical_zero": true, "args": [-1]}
+{"op": "norm", "n": 3, "canonical_zero": true, "args": [11]}
+{"op": "add", "n": 3, "canonical_zero": true, "args": [0, 0]}
+{"op": "add", "n": 3, "canonical_zero": true, "args": [7, 7]}
+{"op": "add", "n": 3, "canonical_zero": true, "args": [7, 0]}
+{"op": "add", "n": 3, "canonical_zero": true, "args": [1, 6]}
+{"op": "add", "n": 3, "canonical_zero": true, "args": [3, 3]}
+{"op": "add", "n": 3, "canonical_zero": true, "args": [6, 6]}
+{"op": "add", "n": 3, "canonical_zero": true, "args": [9, 1]}
+{"op": "add", "n": 3, "canonical_zero": true, "args": [-1, 1]}
+{"op": "add", "n": 3, "canonical_zero": true, "args": [0, 5]}
+{"op": "sub", "n": 3, "canonical_zero": true, "args": [0, 0]}
+{"op": "sub", "n": 3, "canonical_zero": true, "args": [0, 7]}
+{"op": "sub", "n": 3, "canonical_zero": true, "args": [7, 0]}
+{"op": "sub", "n": 3, "canonical_zero": true, "args": [7, 7]}
+{"op": "sub", "n": 3, "canonical_zero": true, "args": [1, 1]}
+{"op": "sub", "n": 3, "canonical_zero": true, "args": [1, 0]}
+{"op": "sub", "n": 3, "canonical_zero": true, "args": [4, 1]}
+{"op": "sub", "n": 3, "canonical_zero": true, "args": [-1, -1]}
+{"op": "sub", "n": 3, "canonical_zero": true, "args": [7395811264339, 0]}
+{"op": "neg", "n": 3, "canonical_zero": true, "args": [0]}
+{"op": "neg", "n": 3, "canonical_zero": true, "args": [7]}
+{"op": "neg", "n": 3, "canonical_zero": true, "args": [1]}
+{"op": "neg", "n": 3, "canonical_zero": true, "args": [4]}
+{"op": "neg", "n": 3, "canonical_zero": true, "args": [-1]}
+{"op": "neg", "n": 3, "canonical_zero": true, "args": [8]}
+{"op": "neg", "n": 3, "canonical_zero": true, "args": [5]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [1, 0]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [1, 1]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [1, -1]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [1, 3]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [1, 4]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [1, -4]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [1, 11]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [7, 3]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [0, 5]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [-1, 1]}
+{"op": "rot", "n": 3, "canonical_zero": true, "args": [2, 1]}
+{"op": "norm", "n": 3, "canonical_zero": false, "args": [0]}
+{"op": "norm", "n": 3, "canonical_zero": false, "args": [7]}
+{"op": "norm", "n": 3, "canonical_zero": false, "args": [-1]}
+{"op": "norm", "n": 3, "canonical_zero": false, "args": [11]}
+{"op": "add", "n": 3, "canonical_zero": false, "args": [0, 0]}
+{"op": "add", "n": 3, "canonical_zero": false, "args": [7, 7]}
+{"op": "add", "n": 3, "canonical_zero": false, "args": [7, 0]}
+{"op": "add", "n": 3, "canonical_zero": false, "args": [1, 6]}
+{"op": "add", "n": 3, "canonical_zero": false, "args": [3, 3]}
+{"op": "add", "n": 3, "canonical_zero": false, "args": [6, 6]}
+{"op": "add", "n": 3, "canonical_zero": false, "args": [9, 1]}
+{"op": "add", "n": 3, "canonical_zero": false, "args": [-1, 1]}
+{"op": "add", "n": 3, "canonical_zero": false, "args": [0, 0]}
+{"op": "sub", "n": 3, "canonical_zero": false, "args": [0, 0]}
+{"op": "sub", "n": 3, "canonical_zero": false, "args": [0, 7]}
+{"op": "sub", "n": 3, "canonical_zero": false, "args": [7, 0]}
+{"op": "sub", "n": 3, "canonical_zero": false, "args": [7, 7]}
+{"op": "sub", "n": 3, "canonical_zero": false, "args": [1, 1]}
+{"op": "sub", "n": 3, "canonical_zero": false, "args": [1, 0]}
+{"op": "sub", "n": 3, "canonical_zero": false, "args": [4, 1]}
+{"op": "sub", "n": 3, "canonical_zero": false, "args": [-1, -1]}
+{"op": "sub", "n": 3, "canonical_zero": false, "args": [8726710651824, 7]}
+{"op": "neg", "n": 3, "canonical_zero": false, "args": [0]}
+{"op": "neg", "n": 3, "canonical_zero": false, "args": [7]}
+{"op": "neg", "n": 3, "canonical_zero": false, "args": [1]}
+{"op": "neg", "n": 3, "canonical_zero": false, "args": [4]}
+{"op": "neg", "n": 3, "canonical_zero": false, "args": [-1]}
+{"op": "neg", "n": 3, "canonical_zero": false, "args": [8]}
+{"op": "neg", "n": 3, "canonical_zero": false, "args": [7]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [1, 0]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [1, 1]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [1, -1]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [1, 3]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [1, 4]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [1, -4]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [1, 11]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [7, 3]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [0, 5]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [-1, 1]}
+{"op": "rot", "n": 3, "canonical_zero": false, "args": [4, 12]}
+{"op": "norm", "n": 8, "canonical_zero": true, "args": [0]}
+{"op": "norm", "n": 8, "canonical_zero": true, "args": [255]}
+{"op": "norm", "n": 8, "canonical_zero": true, "args": [-1]}
+{"op": "norm", "n": 8, "canonical_zero": true, "args": [259]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [0, 0]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [255, 255]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [255, 0]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [1, 254]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [127, 127]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [254, 254]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [257, 1]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [-1, 1]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [131, 136]}
+{"op": "sub", "n": 8, "canonical_zero": true, "args": [0, 0]}
+{"op": "sub", "n": 8, "canonical_zero": true, "args": [0, 255]}
+{"op": "sub", "n": 8, "canonical_zero": true, "args": [255, 0]}
+{"op": "sub", "n": 8, "canonical_zero": true, "args": [255, 255]}
+{"op": "sub", "n": 8, "canonical_zero": true, "args": [1, 1]}
+{"op": "sub", "n": 8, "canonical_zero": true, "args": [1, 0]}
+{"op": "sub", "n": 8, "canonical_zero": true, "args": [128, 1]}
+{"op": "sub", "n": 8, "canonical_zero": true, "args": [-1, -1]}
+{"op": "sub", "n": 8, "canonical_zero": true, "args": [178211214223690, 74]}
+{"op": "neg", "n": 8, "canonical_zero": true, "args": [0]}
+{"op": "neg", "n": 8, "canonical_zero": true, "args": [255]}
+{"op": "neg", "n": 8, "canonical_zero": true, "args": [1]}
+{"op": "neg", "n": 8, "canonical_zero": true, "args": [128]}
+{"op": "neg", "n": 8, "canonical_zero": true, "args": [-1]}
+{"op": "neg", "n": 8, "canonical_zero": true, "args": [256]}
+{"op": "neg", "n": 8, "canonical_zero": true, "args": [87]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [1, 0]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [1, 1]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [1, -1]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [1, 8]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [1, 9]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [1, -9]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [1, 26]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [255, 3]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [0, 5]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [-1, 1]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [192, -31]}
+{"op": "norm", "n": 8, "canonical_zero": false, "args": [0]}
+{"op": "norm", "n": 8, "canonical_zero": false, "args": [255]}
+{"op": "norm", "n": 8, "canonical_zero": false, "args": [-1]}
+{"op": "norm", "n": 8, "canonical_zero": false, "args": [259]}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [0, 0]}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [255, 255]}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [255, 0]}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [1, 254]}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [127, 127]}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [254, 254]}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [257, 1]}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [-1, 1]}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [182, 187]}
+{"op": "sub", "n": 8, "canonical_zero": false, "args": [0, 0]}
+{"op": "sub", "n": 8, "canonical_zero": false, "args": [0, 255]}
+{"op": "sub", "n": 8, "canonical_zero": false, "args": [255, 0]}
+{"op": "sub", "n": 8, "canonical_zero": false, "args": [255, 255]}
+{"op": "sub", "n": 8, "canonical_zero": false, "args": [1, 1]}
+{"op": "sub", "n": 8, "canonical_zero": false, "args": [1, 0]}
+{"op": "sub", "n": 8, "canonical_zero": false, "args": [128, 1]}
+{"op": "sub", "n": 8, "canonical_zero": false, "args": [-1, -1]}
+{"op": "sub", "n": 8, "canonical_zero": false, "args": [211777010971627, 174]}
+{"op": "neg", "n": 8, "canonical_zero": false, "args": [0]}
+{"op": "neg", "n": 8, "canonical_zero": false, "args": [255]}
+{"op": "neg", "n": 8, "canonical_zero": false, "args": [1]}
+{"op": "neg", "n": 8, "canonical_zero": false, "args": [128]}
+{"op": "neg", "n": 8, "canonical_zero": false, "args": [-1]}
+{"op": "neg", "n": 8, "canonical_zero": false, "args": [256]}
+{"op": "neg", "n": 8, "canonical_zero": false, "args": [108]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [1, 0]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [1, 1]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [1, -1]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [1, 8]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [1, 9]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [1, -9]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [1, 26]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [255, 3]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [0, 5]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [-1, 1]}
+{"op": "rot", "n": 8, "canonical_zero": false, "args": [78, 25]}
+{"op": "norm", "n": 16, "canonical_zero": true, "args": [0]}
+{"op": "norm", "n": 16, "canonical_zero": true, "args": [65535]}
+{"op": "norm", "n": 16, "canonical_zero": true, "args": [-1]}
+{"op": "norm", "n": 16, "canonical_zero": true, "args": [65539]}
+{"op": "add", "n": 16, "canonical_zero": true, "args": [0, 0]}
+{"op": "add", "n": 16, "canonical_zero": true, "args": [65535, 65535]}
+{"op": "add", "n": 16, "canonical_zero": true, "args": [65535, 0]}
+{"op": "add", "n": 16, "canonical_zero": true, "args": [1, 65534]}
+{"op": "add", "n": 16, "canonical_zero": true, "args": [32767, 32767]}
+{"op": "add", "n": 16, "canonical_zero": true, "args": [65534, 65534]}
+{"op": "add", "n": 16, "canonical_zero": true, "args": [65537, 1]}
+{"op": "add", "n": 16, "canonical_zero": true, "args": [-1, 1]}
+{"op": "add", "n": 16, "canonical_zero": true, "args": [1434, 6349]}
+{"op": "sub", "n": 16, "canonical_zero": true, "args": [0, 0]}
+{"op": "sub", "n": 16, "canonical_zero": true, "args": [0, 65535]}
+{"op": "sub", "n": 16, "canonical_zero": true, "args": [65535, 0]}
+{"op": "sub", "n": 16, "canonical_zero": true, "args": [65535, 65535]}
+{"op": "sub", "n": 16, "canonical_zero": true, "args": [1, 1]}
+{"op": "sub", "n": 16, "canonical_zero": true, "args": [1, 0]}
+{"op": "sub", "n": 16, "canonical_zero": true, "args": [32768, 1]}
+{"op": "sub", "n": 16, "canonical_zero": true, "args": [-1, -1]}
+{"op": "sub", "n": 16, "canonical_zero": true, "args": [46463952582737565, 48866]}
+{"op": "neg", "n": 16, "canonical_zero": true, "args": [0]}
+{"op": "neg", "n": 16, "canonical_zero": true, "args": [65535]}
+{"op": "neg", "n": 16, "canonical_zero": true, "args": [1]}
+{"op": "neg", "n": 16, "canonical_zero": true, "args": [32768]}
+{"op": "neg", "n": 16, "canonical_zero": true, "args": [-1]}
+{"op": "neg", "n": 16, "canonical_zero": true, "args": [65536]}
+{"op": "neg", "n": 16, "canonical_zero": true, "args": [57129]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [1, 0]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [1, 1]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [1, -1]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [1, 16]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [1, 17]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [1, -17]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [1, 50]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [65535, 3]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [0, 5]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [-1, 1]}
+{"op": "rot", "n": 16, "canonical_zero": true, "args": [32261, -61]}
+{"op": "norm", "n": 16, "canonical_zero": false, "args": [0]}
+{"op": "norm", "n": 16, "canonical_zero": false, "args": [65535]}
+{"op": "norm", "n": 16, "canonical_zero": false, "args": [-1]}
+{"op": "norm", "n": 16, "canonical_zero": false, "args": [65539]}
+{"op": "add", "n": 16, "canonical_zero": false, "args": [0, 0]}
+{"op": "add", "n": 16, "canonical_zero": false, "args": [65535, 65535]}
+{"op": "add", "n": 16, "canonical_zero": false, "args": [65535, 0]}
+{"op": "add", "n": 16, "canonical_zero": false, "args": [1, 65534]}
+{"op": "add", "n": 16, "canonical_zero": false, "args": [32767, 32767]}
+{"op": "add", "n": 16, "canonical_zero": false, "args": [65534, 65534]}
+{"op": "add", "n": 16, "canonical_zero": false, "args": [65537, 1]}
+{"op": "add", "n": 16, "canonical_zero": false, "args": [-1, 1]}
+{"op": "add", "n": 16, "canonical_zero": false, "args": [41018, 30703]}
+{"op": "sub", "n": 16, "canonical_zero": false, "args": [0, 0]}
+{"op": "sub", "n": 16, "canonical_zero": false, "args": [0, 65535]}
+{"op": "sub", "n": 16, "canonical_zero": false, "args": [65535, 0]}
+{"op": "sub", "n": 16, "canonical_zero": false, "args": [65535, 65535]}
+{"op": "sub", "n": 16, "canonical_zero": false, "args": [1, 1]}
+{"op": "sub", "n": 16, "canonical_zero": false, "args": [1, 0]}
+{"op": "sub", "n": 16, "canonical_zero": false, "args": [32768, 1]}
+{"op": "sub", "n": 16, "canonical_zero": false, "args": [-1, -1]}
+{"op": "sub", "n": 16, "canonical_zero": false, "args": [38266350437920189, 30079]}
+{"op": "neg", "n": 16, "canonical_zero": false, "args": [0]}
+{"op": "neg", "n": 16, "canonical_zero": false, "args": [65535]}
+{"op": "neg", "n": 16, "canonical_zero": false, "args": [1]}
+{"op": "neg", "n": 16, "canonical_zero": false, "args": [32768]}
+{"op": "neg", "n": 16, "canonical_zero": false, "args": [-1]}
+{"op": "neg", "n": 16, "canonical_zero": false, "args": [65536]}
+{"op": "neg", "n": 16, "canonical_zero": false, "args": [63585]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [1, 0]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [1, 1]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [1, -1]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [1, 16]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [1, 17]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [1, -17]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [1, 50]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [65535, 3]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [0, 5]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [-1, 1]}
+{"op": "rot", "n": 16, "canonical_zero": false, "args": [13925, 67]}
+{"op": "norm", "n": 31, "canonical_zero": true, "args": [0]}
+{"op": "norm", "n": 31, "canonical_zero": true, "args": [2147483647]}
+{"op": "norm", "n": 31, "canonical_zero": true, "args": [-1]}
+{"op": "norm", "n": 31, "canonical_zero": true, "args": [2147483651]}
+{"op": "add", "n": 31, "canonical_zero": true, "args": [0, 0]}
+{"op": "add", "n": 31, "canonical_zero": true, "args": [2147483647, 2147483647]}
+{"op": "add", "n": 31, "canonical_zero": true, "args": [2147483647, 0]}
+{"op": "add", "n": 31, "canonical_zero": true, "args": [1, 2147483646]}
+{"op": "add", "n": 31, "canonical_zero": true, "args": [1073741823, 1073741823]}
+{"op": "add", "n": 31, "canonical_zero": true, "args": [2147483646, 2147483646]}
+{"op": "add", "n": 31, "canonical_zero": true, "args": [2147483649, 1]}
+{"op": "add", "n": 31, "canonical_zero": true, "args": [-1, 1]}
+{"op": "add", "n": 31, "canonical_zero": true, "args": [771010460, 1387014947]}
+{"op": "sub", "n": 31, "canonical_zero": true, "args": [0, 0]}
+{"op": "sub", "n": 31, "canonical_zero": true, "args": [0, 2147483647]}
+{"op": "sub", "n": 31, "canonical_zero": true, "args": [2147483647, 0]}
+{"op": "sub", "n": 31, "canonical_zero": true, "args": [2147483647, 2147483647]}
+{"op": "sub", "n": 31, "canonical_zero": true, "args": [1, 1]}
+{"op": "sub", "n": 31, "canonical_zero": true, "args": [1, 0]}
+{"op": "sub", "n": 31, "canonical_zero": true, "args": [1073741824, 1]}
+{"op": "sub", "n": 31, "canonical_zero": true, "args": [-1, -1]}
+{"op": "sub", "n": 31, "canonical_zero": true, "args": [1877866246018743992335, 1604613411]}
+{"op": "neg", "n": 31, "canonical_zero": true, "args": [0]}
+{"op": "neg", "n": 31, "canonical_zero": true, "args": [2147483647]}
+{"op": "neg", "n": 31, "canonical_zero": true, "args": [1]}
+{"op": "neg", "n": 31, "canonical_zero": true, "args": [1073741824]}
+{"op": "neg", "n": 31, "canonical_zero": true, "args": [-1]}
+{"op": "neg", "n": 31, "canonical_zero": true, "args": [2147483648]}
+{"op": "neg", "n": 31, "canonical_zero": true, "args": [1346037945]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [1, 0]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [1, 1]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [1, -1]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [1, 31]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [1, 32]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [1, -32]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [1, 95]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [2147483647, 3]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [0, 5]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [-1, 1]}
+{"op": "rot", "n": 31, "canonical_zero": true, "args": [547479537, -102]}
+{"op": "norm", "n": 31, "canonical_zero": false, "args": [0]}
+{"op": "norm", "n": 31, "canonical_zero": false, "args": [2147483647]}
+{"op": "norm", "n": 31, "canonical_zero": false, "args": [-1]}
+{"op": "norm", "n": 31, "canonical_zero": false, "args": [2147483651]}
+{"op": "add", "n": 31, "canonical_zero": false, "args": [0, 0]}
+{"op": "add", "n": 31, "canonical_zero": false, "args": [2147483647, 2147483647]}
+{"op": "add", "n": 31, "canonical_zero": false, "args": [2147483647, 0]}
+{"op": "add", "n": 31, "canonical_zero": false, "args": [1, 2147483646]}
+{"op": "add", "n": 31, "canonical_zero": false, "args": [1073741823, 1073741823]}
+{"op": "add", "n": 31, "canonical_zero": false, "args": [2147483646, 2147483646]}
+{"op": "add", "n": 31, "canonical_zero": false, "args": [2147483649, 1]}
+{"op": "add", "n": 31, "canonical_zero": false, "args": [-1, 1]}
+{"op": "add", "n": 31, "canonical_zero": false, "args": [1582754851, 133682490]}
+{"op": "sub", "n": 31, "canonical_zero": false, "args": [0, 0]}
+{"op": "sub", "n": 31, "canonical_zero": false, "args": [0, 2147483647]}
+{"op": "sub", "n": 31, "canonical_zero": false, "args": [2147483647, 0]}
+{"op": "sub", "n": 31, "canonical_zero": false, "args": [2147483647, 2147483647]}
+{"op": "sub", "n": 31, "canonical_zero": false, "args": [1, 1]}
+{"op": "sub", "n": 31, "canonical_zero": false, "args": [1, 0]}
+{"op": "sub", "n": 31, "canonical_zero": false, "args": [1073741824, 1]}
+{"op": "sub", "n": 31, "canonical_zero": false, "args": [-1, -1]}
+{"op": "sub", "n": 31, "canonical_zero": false, "args": [1399840755324066701390, 2069391757]}
+{"op": "neg", "n": 31, "canonical_zero": false, "args": [0]}
+{"op": "neg", "n": 31, "canonical_zero": false, "args": [2147483647]}
+{"op": "neg", "n": 31, "canonical_zero": false, "args": [1]}
+{"op": "neg", "n": 31, "canonical_zero": false, "args": [1073741824]}
+{"op": "neg", "n": 31, "canonical_zero": false, "args": [-1]}
+{"op": "neg", "n": 31, "canonical_zero": false, "args": [2147483648]}
+{"op": "neg", "n": 31, "canonical_zero": false, "args": [1576523671]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [1, 0]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [1, 1]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [1, -1]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [1, 31]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [1, 32]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [1, -32]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [1, 95]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [2147483647, 3]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [0, 5]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [-1, 1]}
+{"op": "rot", "n": 31, "canonical_zero": false, "args": [650019876, -111]}
+{"op": "norm", "n": 32, "canonical_zero": true, "args": [0]}
+{"op": "norm", "n": 32, "canonical_zero": true, "args": [4294967295]}
+{"op": "norm", "n": 32, "canonical_zero": true, "args": [-1]}
+{"op": "norm", "n": 32, "canonical_zero": true, "args": [4294967299]}
+{"op": "add", "n": 32, "canonical_zero": true, "args": [0, 0]}
+{"op": "add", "n": 32, "canonical_zero": true, "args": [4294967295, 4294967295]}
+{"op": "add", "n": 32, "canonical_zero": true, "args": [4294967295, 0]}
+{"op": "add", "n": 32, "canonical_zero": true, "args": [1, 4294967294]}
+{"op": "add", "n": 32, "canonical_zero": true, "args": [2147483647, 2147483647]}
+{"op": "add", "n": 32, "canonical_zero": true, "args": [4294967294, 4294967294]}
+{"op": "add", "n": 32, "canonical_zero": true, "args": [4294967297, 1]}
+{"op": "add", "n": 32, "canonical_zero": true, "args": [-1, 1]}
+{"op": "add", "n": 32, "canonical_zero": true, "args": [3748229448, 2257820095]}
+{"op": "sub", "n": 32, "canonical_zero": true, "args": [0, 0]}
+{"op": "sub", "n": 32, "canonical_zero": true, "args": [0, 4294967295]}
+{"op": "sub", "n": 32, "canonical_zero": true, "args": [4294967295, 0]}
+{"op": "sub", "n": 32, "canonical_zero": true, "args": [4294967295, 4294967295]}
+{"op": "sub", "n": 32, "canonical_zero": true, "args": [1, 1]}
+{"op": "sub", "n": 32, "canonical_zero": true, "args": [1, 0]}
+{"op": "sub", "n": 32, "canonical_zero": true, "args": [2147483648, 1]}
+{"op": "sub", "n": 32, "canonical_zero": true, "args": [-1, -1]}
+{"op": "sub", "n": 32, "canonical_zero": true, "args": [2925156529293669437778, 4062028884]}
+{"op": "neg", "n": 32, "canonical_zero": true, "args": [0]}
+{"op": "neg", "n": 32, "canonical_zero": true, "args": [4294967295]}
+{"op": "neg", "n": 32, "canonical_zero": true, "args": [1]}
+{"op": "neg", "n": 32, "canonical_zero": true, "args": [2147483648]}
+{"op": "neg", "n": 32, "canonical_zero": true, "args": [-1]}
+{"op": "neg", "n": 32, "canonical_zero": true, "args": [4294967296]}
+{"op": "neg", "n": 32, "canonical_zero": true, "args": [2457150671]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [1, 0]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [1, 1]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [1, -1]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [1, 32]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [1, 33]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [1, -33]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [1, 98]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [4294967295, 3]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [0, 5]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [-1, 1]}
+{"op": "rot", "n": 32, "canonical_zero": true, "args": [2606823145, -96]}
+{"op": "norm", "n": 32, "canonical_zero": false, "args": [0]}
+{"op": "norm", "n": 32, "canonical_zero": false, "args": [4294967295]}
+{"op": "norm", "n": 32, "canonical_zero": false, "args": [-1]}
+{"op": "norm", "n": 32, "canonical_zero": false, "args": [4294967299]}
+{"op": "add", "n": 32, "canonical_zero": false, "args": [0, 0]}
+{"op": "add", "n": 32, "canonical_zero": false, "args": [4294967295, 4294967295]}
+{"op": "add", "n": 32, "canonical_zero": false, "args": [4294967295, 0]}
+{"op": "add", "n": 32, "canonical_zero": false, "args": [1, 4294967294]}
+{"op": "add", "n": 32, "canonical_zero": false, "args": [2147483647, 2147483647]}
+{"op": "add", "n": 32, "canonical_zero": false, "args": [4294967294, 4294967294]}
+{"op": "add", "n": 32, "canonical_zero": false, "args": [4294967297, 1]}
+{"op": "add", "n": 32, "canonical_zero": false, "args": [-1, 1]}
+{"op": "add", "n": 32, "canonical_zero": false, "args": [2946891786, 1895188085]}
+{"op": "sub", "n": 32, "canonical_zero": false, "args": [0, 0]}
+{"op": "sub", "n": 32, "canonical_zero": false, "args": [0, 4294967295]}
+{"op": "sub", "n": 32, "canonical_zero": false, "args": [4294967295, 0]}
+{"op": "sub", "n": 32, "canonical_zero": false, "args": [4294967295, 4294967295]}
+{"op": "sub", "n": 32, "canonical_zero": false, "args": [1, 1]}
+{"op": "sub", "n": 32, "canonical_zero": false, "args": [1, 0]}
+{"op": "sub", "n": 32, "canonical_zero": false, "args": [2147483648, 1]}
+{"op": "sub", "n": 32, "canonical_zero": false, "args": [-1, -1]}
+{"op": "sub", "n": 32, "canonical_zero": false, "args": [3753445484446532566880, 2397810056]}
+{"op": "neg", "n": 32, "canonical_zero": false, "args": [0]}
+{"op": "neg", "n": 32, "canonical_zero": false, "args": [4294967295]}
+{"op": "neg", "n": 32, "canonical_zero": false, "args": [1]}
+{"op": "neg", "n": 32, "canonical_zero": false, "args": [2147483648]}
+{"op": "neg", "n": 32, "canonical_zero": false, "args": [-1]}
+{"op": "neg", "n": 32, "canonical_zero": false, "args": [4294967296]}
+{"op": "neg", "n": 32, "canonical_zero": false, "args": [1011023722]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [1, 0]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [1, 1]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [1, -1]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [1, 32]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [1, 33]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [1, -33]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [1, 98]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [4294967295, 3]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [0, 5]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [-1, 1]}
+{"op": "rot", "n": 32, "canonical_zero": false, "args": [1667694993, 38]}
+{"op": "norm", "n": 64, "canonical_zero": true, "args": [0]}
+{"op": "norm", "n": 64, "canonical_zero": true, "args": [18446744073709551615]}
+{"op": "norm", "n": 64, "canonical_zero": true, "args": [-1]}
+{"op": "norm", "n": 64, "canonical_zero": true, "args": [18446744073709551619]}
+{"op": "add", "n": 64, "canonical_zero": true, "args": [0, 0]}
+{"op": "add", "n": 64, "canonical_zero": true, "args": [18446744073709551615, 18446744073709551615]}
+{"op": "add", "n": 64, "canonical_zero": true, "args": [18446744073709551615, 0]}
+{"op": "add", "n": 64, "canonical_zero": true, "args": [1, 18446744073709551614]}
+{"op": "add", "n": 64, "canonical_zero": true, "args": [9223372036854775807, 9223372036854775807]}
+{"op": "add", "n": 64, "canonical_zero": true, "args": [18446744073709551614, 18446744073709551614]}
+{"op": "add", "n": 64, "canonical_zero": true, "args": [18446744073709551617, 1]}
+{"op": "add", "n": 64, "canonical_zero": true, "args": [-1, 1]}
+{"op": "add", "n": 64, "canonical_zero": true, "args": [3159826021432594535, 4640041977846512639]}
+{"op": "sub", "n": 64, "canonical_zero": true, "args": [0, 0]}
+{"op": "sub", "n": 64, "canonical_zero": true, "args": [0, 18446744073709551615]}
+{"op": "sub", "n": 64, "canonical_zero": true, "args": [18446744073709551615, 0]}
+{"op": "sub", "n": 64, "canonical_zero": true, "args": [18446744073709551615, 18446744073709551615]}
+{"op": "sub", "n": 64, "canonical_zero": true, "args": [1, 1]}
+{"op": "sub", "n": 64, "canonical_zero": true, "args": [1, 0]}
+{"op": "sub", "n": 64, "canonical_zero": true, "args": [9223372036854775808, 1]}
+{"op": "sub", "n": 64, "canonical_zero": true, "args": [-1, -1]}
+{"op": "sub", "n": 64, "canonical_zero": true, "args": [13031664252936887444441434536499, 15057157885871352287]}
+{"op": "neg", "n": 64, "canonical_zero": true, "args": [0]}
+{"op": "neg", "n": 64, "canonical_zero": true, "args": [18446744073709551615]}
+{"op": "neg", "n": 64, "canonical_zero": true, "args": [1]}
+{"op": "neg", "n": 64, "canonical_zero": true, "args": [9223372036854775808]}
+{"op": "neg", "n": 64, "canonical_zero": true, "args": [-1]}
+{"op": "neg", "n": 64, "canonical_zero": true, "args": [18446744073709551616]}
+{"op": "neg", "n": 64, "canonical_zero": true, "args": [5995303605764201078]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [1, 0]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [1, 1]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [1, -1]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [1, 64]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [1, 65]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [1, -65]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [1, 194]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [18446744073709551615, 3]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [0, 5]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [-1, 1]}
+{"op": "rot", "n": 64, "canonical_zero": true, "args": [18033455002578288895, -310]}
+{"op": "norm", "n": 64, "canonical_zero": false, "args": [0]}
+{"op": "norm", "n": 64, "canonical_zero": false, "args": [18446744073709551615]}
+{"op": "norm", "n": 64, "canonical_zero": false, "args": [-1]}
+{"op": "norm", "n": 64, "canonical_zero": false, "args": [18446744073709551619]}
+{"op": "add", "n": 64, "canonical_zero": false, "args": [0, 0]}
+{"op": "add", "n": 64, "canonical_zero": false, "args": [18446744073709551615, 18446744073709551615]}
+{"op": "add", "n": 64, "canonical_zero": false, "args": [18446744073709551615, 0]}
+{"op": "add", "n": 64, "canonical_zero": false, "args": [1, 18446744073709551614]}
+{"op": "add", "n": 64, "canonical_zero": false, "args": [9223372036854775807, 9223372036854775807]}
+{"op": "add", "n": 64, "canonical_zero": false, "args": [18446744073709551614, 18446744073709551614]}
+{"op": "add", "n": 64, "canonical_zero": false, "args": [18446744073709551617, 1]}
+{"op": "add", "n": 64, "canonical_zero": false, "args": [-1, 1]}
+{"op": "add", "n": 64, "canonical_zero": false, "args": [4658144235883944914, 15942329820425068847]}
+{"op": "sub", "n": 64, "canonical_zero": false, "args": [0, 0]}
+{"op": "sub", "n": 64, "canonical_zero": false, "args": [0, 18446744073709551615]}
+{"op": "sub", "n": 64, "canonical_zero": false, "args": [18446744073709551615, 0]}
+{"op": "sub", "n": 64, "canonical_zero": false, "args": [18446744073709551615, 18446744073709551615]}
+{"op": "sub", "n": 64, "canonical_zero": false, "args": [1, 1]}
+{"op": "sub", "n": 64, "canonical_zero": false, "args": [1, 0]}
+{"op": "sub", "n": 64, "canonical_zero": false, "args": [9223372036854775808, 1]}
+{"op": "sub", "n": 64, "canonical_zero": false, "args": [-1, -1]}
+{"op": "sub", "n": 64, "canonical_zero": false, "args": [13266360237931863566824814425463, 1178669020572000069]}
+{"op": "neg", "n": 64, "canonical_zero": false, "args": [0]}
+{"op": "neg", "n": 64, "canonical_zero": false, "args": [18446744073709551615]}
+{"op": "neg", "n": 64, "canonical_zero": false, "args": [1]}
+{"op": "neg", "n": 64, "canonical_zero": false, "args": [9223372036854775808]}
+{"op": "neg", "n": 64, "canonical_zero": false, "args": [-1]}
+{"op": "neg", "n": 64, "canonical_zero": false, "args": [18446744073709551616]}
+{"op": "neg", "n": 64, "canonical_zero": false, "args": [613706428196125668]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [1, 0]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [1, 1]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [1, -1]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [1, 64]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [1, 65]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [1, -65]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [1, 194]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [1, 1000000000000000000]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [1, -1000000000000000000]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [18446744073709551615, 3]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [0, 5]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [-1, 1]}
+{"op": "rot", "n": 64, "canonical_zero": false, "args": [10539536670139865065, -164]}
+{"op": "ctz", "n": 2, "canonical_zero": true, "args": [0]}
+{"op": "ctz", "n": 2, "canonical_zero": true, "args": [3]}
+{"op": "ctz", "n": 2, "canonical_zero": true, "args": [1]}
+{"op": "ctz", "n": 2, "canonical_zero": true, "args": [2]}
+{"op": "ctz", "n": 2, "canonical_zero": true, "args": [4]}
+{"op": "ctz", "n": 2, "canonical_zero": true, "args": [-8]}
+{"op": "ctz", "n": 2, "canonical_zero": true, "args": [1]}
+{"op": "is_negative", "n": 2, "canonical_zero": true, "args": [0]}
+{"op": "is_negative", "n": 2, "canonical_zero": true, "args": [3]}
+{"op": "is_negative", "n": 2, "canonical_zero": true, "args": [2]}
+{"op": "is_negative", "n": 2, "canonical_zero": true, "args": [1]}
+{"op": "is_negative", "n": 2, "canonical_zero": true, "args": [-1]}
+{"op": "is_negative", "n": 2, "canonical_zero": true, "args": [4]}
+{"op": "is_negative", "n": 2, "canonical_zero": true, "args": [6]}
+{"op": "encode", "n": 2, "canonical_zero": true, "args": [0]}
+{"op": "encode", "n": 2, "canonical_zero": true, "args": [1]}
+{"op": "encode", "n": 2, "canonical_zero": true, "args": [-1]}
+{"op": "encode", "n": 2, "canonical_zero": true, "args": [1]}
+{"op": "encode", "n": 2, "canonical_zero": true, "args": [-1]}
+{"op": "encode", "n": 2, "canonical_zero": true, "args": [2]}
+{"op": "encode", "n": 2, "canonical_zero": true, "args": [-2]}
+{"op": "encode", "n": 2, "canonical_zero": true, "args": [-1]}
+{"op": "decode", "n": 2, "canonical_zero": true, "args": [0]}
+{"op": "decode", "n": 2, "canonical_zero": true, "args": [3]}
+{"op": "decode", "n": 2, "canonical_zero": true, "args": [2]}
+{"op": "decode", "n": 2, "canonical_zero": true, "args": [1]}
+{"op": "decode", "n": 2, "canonical_zero": true, "args": [-1]}
+{"op": "decode", "n": 2, "canonical_zero": true, "args": [-2]}
+{"op": "decode", "n": 2, "canonical_zero": true, "args": [9]}
+{"op": "decode", "n": 2, "canonical_zero": true, "args": [3]}
+{"op": "residue", "n": 2, "canonical_zero": true, "args": [0]}
+{"op": "residue", "n": 2, "canonical_zero": true, "args": [3]}
+{"op": "residue", "n": 2, "canonical_zero": true, "args": [2]}
+{"op": "residue", "n": 2, "canonical_zero": true, "args": [-1]}
+{"op": "residue", "n": 2, "canonical_zero": true, "args": [11]}
+{"op": "residue", "n": 2, "canonical_zero": true, "args": [3298036352587]}
+{"op": "mask", "n": 2, "canonical_zero": true, "args": []}
+{"op": "sign_bit", "n": 2, "canonical_zero": true, "args": []}
+{"op": "ctz", "n": 3, "canonical_zero": false, "args": [0]}
+{"op": "ctz", "n": 3, "canonical_zero": false, "args": [7]}
+{"op": "ctz", "n": 3, "canonical_zero": false, "args": [1]}
+{"op": "ctz", "n": 3, "canonical_zero": false, "args": [4]}
+{"op": "ctz", "n": 3, "canonical_zero": false, "args": [8]}
+{"op": "ctz", "n": 3, "canonical_zero": false, "args": [-8]}
+{"op": "ctz", "n": 3, "canonical_zero": false, "args": [1]}
+{"op": "is_negative", "n": 3, "canonical_zero": false, "args": [0]}
+{"op": "is_negative", "n": 3, "canonical_zero": false, "args": [7]}
+{"op": "is_negative", "n": 3, "canonical_zero": false, "args": [4]}
+{"op": "is_negative", "n": 3, "canonical_zero": false, "args": [3]}
+{"op": "is_negative", "n": 3, "canonical_zero": false, "args": [-1]}
+{"op": "is_negative", "n": 3, "canonical_zero": false, "args": [8]}
+{"op": "is_negative", "n": 3, "canonical_zero": false, "args": [12]}
+{"op": "encode", "n": 3, "canonical_zero": false, "args": [0]}
+{"op": "encode", "n": 3, "canonical_zero": false, "args": [1]}
+{"op": "encode", "n": 3, "canonical_zero": false, "args": [-1]}
+{"op": "encode", "n": 3, "canonical_zero": false, "args": [3]}
+{"op": "encode", "n": 3, "canonical_zero": false, "args": [-3]}
+{"op": "encode", "n": 3, "canonical_zero": false, "args": [4]}
+{"op": "encode", "n": 3, "canonical_zero": false, "args": [-4]}
+{"op": "encode", "n": 3, "canonical_zero": false, "args": [1]}
+{"op": "decode", "n": 3, "canonical_zero": false, "args": [0]}
+{"op": "decode", "n": 3, "canonical_zero": false, "args": [7]}
+{"op": "decode", "n": 3, "canonical_zero": false, "args": [4]}
+{"op": "decode", "n": 3, "canonical_zero": false, "args": [3]}
+{"op": "decode", "n": 3, "canonical_zero": false, "args": [-1]}
+{"op": "decode", "n": 3, "canonical_zero": false, "args": [-2]}
+{"op": "decode", "n": 3, "canonical_zero": false, "args": [13]}
+{"op": "decode", "n": 3, "canonical_zero": false, "args": [5]}
+{"op": "residue", "n": 3, "canonical_zero": false, "args": [0]}
+{"op": "residue", "n": 3, "canonical_zero": false, "args": [7]}
+{"op": "residue", "n": 3, "canonical_zero": false, "args": [6]}
+{"op": "residue", "n": 3, "canonical_zero": false, "args": [-1]}
+{"op": "residue", "n": 3, "canonical_zero": false, "args": [15]}
+{"op": "residue", "n": 3, "canonical_zero": false, "args": [8584355227501]}
+{"op": "mask", "n": 3, "canonical_zero": false, "args": []}
+{"op": "sign_bit", "n": 3, "canonical_zero": false, "args": []}
+{"op": "ctz", "n": 8, "canonical_zero": true, "args": [0]}
+{"op": "ctz", "n": 8, "canonical_zero": true, "args": [255]}
+{"op": "ctz", "n": 8, "canonical_zero": true, "args": [1]}
+{"op": "ctz", "n": 8, "canonical_zero": true, "args": [128]}
+{"op": "ctz", "n": 8, "canonical_zero": true, "args": [256]}
+{"op": "ctz", "n": 8, "canonical_zero": true, "args": [-8]}
+{"op": "ctz", "n": 8, "canonical_zero": true, "args": [220]}
+{"op": "is_negative", "n": 8, "canonical_zero": true, "args": [0]}
+{"op": "is_negative", "n": 8, "canonical_zero": true, "args": [255]}
+{"op": "is_negative", "n": 8, "canonical_zero": true, "args": [128]}
+{"op": "is_negative", "n": 8, "canonical_zero": true, "args": [127]}
+{"op": "is_negative", "n": 8, "canonical_zero": true, "args": [-1]}
+{"op": "is_negative", "n": 8, "canonical_zero": true, "args": [256]}
+{"op": "is_negative", "n": 8, "canonical_zero": true, "args": [384]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [0]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [-1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [127]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [-127]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [128]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [-128]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [-44]}
+{"op": "decode", "n": 8, "canonical_zero": true, "args": [0]}
+{"op": "decode", "n": 8, "canonical_zero": true, "args": [255]}
+{"op": "decode", "n": 8, "canonical_zero": true, "args": [128]}
+{"op": "decode", "n": 8, "canonical_zero": true, "args": [127]}
+{"op": "decode", "n": 8, "canonical_zero": true, "args": [-1]}
+{"op": "decode", "n": 8, "canonical_zero": true, "args": [-2]}
+{"op": "decode", "n": 8, "canonical_zero": true, "args": [261]}
+{"op": "decode", "n": 8, "canonical_zero": true, "args": [83]}
+{"op": "residue", "n": 8, "canonical_zero": true, "args": [0]}
+{"op": "residue", "n": 8, "canonical_zero": true, "args": [255]}
+{"op": "residue", "n": 8, "canonical_zero": true, "args": [254]}
+{"op": "residue", "n": 8, "canonical_zero": true, "args": [-1]}
+{"op": "residue", "n": 8, "canonical_zero": true, "args": [263]}
+{"op": "residue", "n": 8, "canonical_zero": true, "args": [142534488060516]}
+{"op": "mask", "n": 8, "canonical_zero": true, "args": []}
+{"op": "sign_bit", "n": 8, "canonical_zero": true, "args": []}
+{"op": "ctz", "n": 8, "canonical_zero": false, "args": [0]}
+{"op": "ctz", "n": 8, "canonical_zero": false, "args": [255]}
+{"op": "ctz", "n": 8, "canonical_zero": false, "args": [1]}
+{"op": "ctz", "n": 8, "canonical_zero": false, "args": [128]}
+{"op": "ctz", "n": 8, "canonical_zero": false, "args": [256]}
+{"op": "ctz", "n": 8, "canonical_zero": false, "args": [-8]}
+{"op": "ctz", "n": 8, "canonical_zero": false, "args": [113]}
+{"op": "is_negative", "n": 8, "canonical_zero": false, "args": [0]}
+{"op": "is_negative", "n": 8, "canonical_zero": false, "args": [255]}
+{"op": "is_negative", "n": 8, "canonical_zero": false, "args": [128]}
+{"op": "is_negative", "n": 8, "canonical_zero": false, "args": [127]}
+{"op": "is_negative", "n": 8, "canonical_zero": false, "args": [-1]}
+{"op": "is_negative", "n": 8, "canonical_zero": false, "args": [256]}
+{"op": "is_negative", "n": 8, "canonical_zero": false, "args": [384]}
+{"op": "encode", "n": 8, "canonical_zero": false, "args": [0]}
+{"op": "encode", "n": 8, "canonical_zero": false, "args": [1]}
+{"op": "encode", "n": 8, "canonical_zero": false, "args": [-1]}
+{"op": "encode", "n": 8, "canonical_zero": false, "args": [127]}
+{"op": "encode", "n": 8, "canonical_zero": false, "args": [-127]}
+{"op": "encode", "n": 8, "canonical_zero": false, "args": [128]}
+{"op": "encode", "n": 8, "canonical_zero": false, "args": [-128]}
+{"op": "encode", "n": 8, "canonical_zero": false, "args": [5]}
+{"op": "decode", "n": 8, "canonical_zero": false, "args": [0]}
+{"op": "decode", "n": 8, "canonical_zero": false, "args": [255]}
+{"op": "decode", "n": 8, "canonical_zero": false, "args": [128]}
+{"op": "decode", "n": 8, "canonical_zero": false, "args": [127]}
+{"op": "decode", "n": 8, "canonical_zero": false, "args": [-1]}
+{"op": "decode", "n": 8, "canonical_zero": false, "args": [-2]}
+{"op": "decode", "n": 8, "canonical_zero": false, "args": [261]}
+{"op": "decode", "n": 8, "canonical_zero": false, "args": [109]}
+{"op": "residue", "n": 8, "canonical_zero": false, "args": [0]}
+{"op": "residue", "n": 8, "canonical_zero": false, "args": [255]}
+{"op": "residue", "n": 8, "canonical_zero": false, "args": [254]}
+{"op": "residue", "n": 8, "canonical_zero": false, "args": [-1]}
+{"op": "residue", "n": 8, "canonical_zero": false, "args": [263]}
+{"op": "residue", "n": 8, "canonical_zero": false, "args": [281367349872491]}
+{"op": "mask", "n": 8, "canonical_zero": false, "args": []}
+{"op": "sign_bit", "n": 8, "canonical_zero": false, "args": []}
+{"op": "ctz", "n": 16, "canonical_zero": false, "args": [0]}
+{"op": "ctz", "n": 16, "canonical_zero": false, "args": [65535]}
+{"op": "ctz", "n": 16, "canonical_zero": false, "args": [1]}
+{"op": "ctz", "n": 16, "canonical_zero": false, "args": [32768]}
+{"op": "ctz", "n": 16, "canonical_zero": false, "args": [65536]}
+{"op": "ctz", "n": 16, "canonical_zero": false, "args": [-8]}
+{"op": "ctz", "n": 16, "canonical_zero": false, "args": [61356]}
+{"op": "is_negative", "n": 16, "canonical_zero": false, "args": [0]}
+{"op": "is_negative", "n": 16, "canonical_zero": false, "args": [65535]}
+{"op": "is_negative", "n": 16, "canonical_zero": false, "args": [32768]}
+{"op": "is_negative", "n": 16, "canonical_zero": false, "args": [32767]}
+{"op": "is_negative", "n": 16, "canonical_zero": false, "args": [-1]}
+{"op": "is_negative", "n": 16, "canonical_zero": false, "args": [65536]}
+{"op": "is_negative", "n": 16, "canonical_zero": false, "args": [98304]}
+{"op": "encode", "n": 16, "canonical_zero": false, "args": [0]}
+{"op": "encode", "n": 16, "canonical_zero": false, "args": [1]}
+{"op": "encode", "n": 16, "canonical_zero": false, "args": [-1]}
+{"op": "encode", "n": 16, "canonical_zero": false, "args": [32767]}
+{"op": "encode", "n": 16, "canonical_zero": false, "args": [-32767]}
+{"op": "encode", "n": 16, "canonical_zero": false, "args": [32768]}
+{"op": "encode", "n": 16, "canonical_zero": false, "args": [-32768]}
+{"op": "encode", "n": 16, "canonical_zero": false, "args": [3253]}
+{"op": "decode", "n": 16, "canonical_zero": false, "args": [0]}
+{"op": "decode", "n": 16, "canonical_zero": false, "args": [65535]}
+{"op": "decode", "n": 16, "canonical_zero": false, "args": [32768]}
+{"op": "decode", "n": 16, "canonical_zero": false, "args": [32767]}
+{"op": "decode", "n": 16, "canonical_zero": false, "args": [-1]}
+{"op": "decode", "n": 16, "canonical_zero": false, "args": [-2]}
+{"op": "decode", "n": 16, "canonical_zero": false, "args": [65541]}
+{"op": "decode", "n": 16, "canonical_zero": false, "args": [10399]}
+{"op": "residue", "n": 16, "canonical_zero": false, "args": [0]}
+{"op": "residue", "n": 16, "canonical_zero": false, "args": [65535]}
+{"op": "residue", "n": 16, "canonical_zero": false, "args": [65534]}
+{"op": "residue", "n": 16, "canonical_zero": false, "args": [-1]}
+{"op": "residue", "n": 16, "canonical_zero": false, "args": [65543]}
+{"op": "residue", "n": 16, "canonical_zero": false, "args": [40765995364200719]}
+{"op": "mask", "n": 16, "canonical_zero": false, "args": []}
+{"op": "sign_bit", "n": 16, "canonical_zero": false, "args": []}
+{"op": "ctz", "n": 31, "canonical_zero": true, "args": [0]}
+{"op": "ctz", "n": 31, "canonical_zero": true, "args": [2147483647]}
+{"op": "ctz", "n": 31, "canonical_zero": true, "args": [1]}
+{"op": "ctz", "n": 31, "canonical_zero": true, "args": [1073741824]}
+{"op": "ctz", "n": 31, "canonical_zero": true, "args": [2147483648]}
+{"op": "ctz", "n": 31, "canonical_zero": true, "args": [-8]}
+{"op": "ctz", "n": 31, "canonical_zero": true, "args": [1289816074]}
+{"op": "is_negative", "n": 31, "canonical_zero": true, "args": [0]}
+{"op": "is_negative", "n": 31, "canonical_zero": true, "args": [2147483647]}
+{"op": "is_negative", "n": 31, "canonical_zero": true, "args": [1073741824]}
+{"op": "is_negative", "n": 31, "canonical_zero": true, "args": [1073741823]}
+{"op": "is_negative", "n": 31, "canonical_zero": true, "args": [-1]}
+{"op": "is_negative", "n": 31, "canonical_zero": true, "args": [2147483648]}
+{"op": "is_negative", "n": 31, "canonical_zero": true, "args": [3221225472]}
+{"op": "encode", "n": 31, "canonical_zero": true, "args": [0]}
+{"op": "encode", "n": 31, "canonical_zero": true, "args": [1]}
+{"op": "encode", "n": 31, "canonical_zero": true, "args": [-1]}
+{"op": "encode", "n": 31, "canonical_zero": true, "args": [1073741823]}
+{"op": "encode", "n": 31, "canonical_zero": true, "args": [-1073741823]}
+{"op": "encode", "n": 31, "canonical_zero": true, "args": [1073741824]}
+{"op": "encode", "n": 31, "canonical_zero": true, "args": [-1073741824]}
+{"op": "encode", "n": 31, "canonical_zero": true, "args": [-748807]}
+{"op": "decode", "n": 31, "canonical_zero": true, "args": [0]}
+{"op": "decode", "n": 31, "canonical_zero": true, "args": [2147483647]}
+{"op": "decode", "n": 31, "canonical_zero": true, "args": [1073741824]}
+{"op": "decode", "n": 31, "canonical_zero": true, "args": [1073741823]}
+{"op": "decode", "n": 31, "canonical_zero": true, "args": [-1]}
+{"op": "decode", "n": 31, "canonical_zero": true, "args": [-2]}
+{"op": "decode", "n": 31, "canonical_zero": true, "args": [2147483653]}
+{"op": "decode", "n": 31, "canonical_zero": true, "args": [1433459288]}
+{"op": "residue", "n": 31, "canonical_zero": true, "args": [0]}
+{"op": "residue", "n": 31, "canonical_zero": true, "args": [2147483647]}
+{"op": "residue", "n": 31, "canonical_zero": true, "args": [2147483646]}
+{"op": "residue", "n": 31, "canonical_zero": true, "args": [-1]}
+{"op": "residue", "n": 31, "canonical_zero": true, "args": [2147483655]}
+{"op": "residue", "n": 31, "canonical_zero": true, "args": [2110437020011195703773]}
+{"op": "mask", "n": 31, "canonical_zero": true, "args": []}
+{"op": "sign_bit", "n": 31, "canonical_zero": true, "args": []}
+{"op": "ctz", "n": 32, "canonical_zero": true, "args": [0]}
+{"op": "ctz", "n": 32, "canonical_zero": true, "args": [4294967295]}
+{"op": "ctz", "n": 32, "canonical_zero": true, "args": [1]}
+{"op": "ctz", "n": 32, "canonical_zero": true, "args": [2147483648]}
+{"op": "ctz", "n": 32, "canonical_zero": true, "args": [4294967296]}
+{"op": "ctz", "n": 32, "canonical_zero": true, "args": [-8]}
+{"op": "ctz", "n": 32, "canonical_zero": true, "args": [2177011330]}
+{"op": "is_negative", "n": 32, "canonical_zero": true, "args": [0]}
+{"op": "is_negative", "n": 32, "canonical_zero": true, "args": [4294967295]}
+{"op": "is_negative", "n": 32, "canonical_zero": true, "args": [2147483648]}
+{"op": "is_negative", "n": 32, "canonical_zero": true, "args": [2147483647]}
+{"op": "is_negative", "n": 32, "canonical_zero": true, "args": [-1]}
+{"op": "is_negative", "n": 32, "canonical_zero": true, "args": [4294967296]}
+{"op": "is_negative", "n": 32, "canonical_zero": true, "args": [6442450944]}
+{"op": "encode", "n": 32, "canonical_zero": true, "args": [0]}
+{"op": "encode", "n": 32, "canonical_zero": true, "args": [1]}
+{"op": "encode", "n": 32, "canonical_zero": true, "args": [-1]}
+{"op": "encode", "n": 32, "canonical_zero": true, "args": [2147483647]}
+{"op": "encode", "n": 32, "canonical_zero": true, "args": [-2147483647]}
+{"op": "encode", "n": 32, "canonical_zero": true, "args": [2147483648]}
+{"op": "encode", "n": 32, "canonical_zero": true, "args": [-2147483648]}
+{"op": "encode", "n": 32, "canonical_zero": true, "args": [1489660444]}
+{"op": "decode", "n": 32, "canonical_zero": true, "args": [0]}
+{"op": "decode", "n": 32, "canonical_zero": true, "args": [4294967295]}
+{"op": "decode", "n": 32, "canonical_zero": true, "args": [2147483648]}
+{"op": "decode", "n": 32, "canonical_zero": true, "args": [2147483647]}
+{"op": "decode", "n": 32, "canonical_zero": true, "args": [-1]}
+{"op": "decode", "n": 32, "canonical_zero": true, "args": [-2]}
+{"op": "decode", "n": 32, "canonical_zero": true, "args": [4294967301]}
+{"op": "decode", "n": 32, "canonical_zero": true, "args": [594026171]}
+{"op": "residue", "n": 32, "canonical_zero": true, "args": [0]}
+{"op": "residue", "n": 32, "canonical_zero": true, "args": [4294967295]}
+{"op": "residue", "n": 32, "canonical_zero": true, "args": [4294967294]}
+{"op": "residue", "n": 32, "canonical_zero": true, "args": [-1]}
+{"op": "residue", "n": 32, "canonical_zero": true, "args": [4294967303]}
+{"op": "residue", "n": 32, "canonical_zero": true, "args": [2420729780665843061546]}
+{"op": "mask", "n": 32, "canonical_zero": true, "args": []}
+{"op": "sign_bit", "n": 32, "canonical_zero": true, "args": []}
+{"op": "ctz", "n": 32, "canonical_zero": false, "args": [0]}
+{"op": "ctz", "n": 32, "canonical_zero": false, "args": [4294967295]}
+{"op": "ctz", "n": 32, "canonical_zero": false, "args": [1]}
+{"op": "ctz", "n": 32, "canonical_zero": false, "args": [2147483648]}
+{"op": "ctz", "n": 32, "canonical_zero": false, "args": [4294967296]}
+{"op": "ctz", "n": 32, "canonical_zero": false, "args": [-8]}
+{"op": "ctz", "n": 32, "canonical_zero": false, "args": [2402205139]}
+{"op": "is_negative", "n": 32, "canonical_zero": false, "args": [0]}
+{"op": "is_negative", "n": 32, "canonical_zero": false, "args": [4294967295]}
+{"op": "is_negative", "n": 32, "canonical_zero": false, "args": [2147483648]}
+{"op": "is_negative", "n": 32, "canonical_zero": false, "args": [2147483647]}
+{"op": "is_negative", "n": 32, "canonical_zero": false, "args": [-1]}
+{"op": "is_negative", "n": 32, "canonical_zero": false, "args": [4294967296]}
+{"op": "is_negative", "n": 32, "canonical_zero": false, "args": [6442450944]}
+{"op": "encode", "n": 32, "canonical_zero": false, "args": [0]}
+{"op": "encode", "n": 32, "canonical_zero": false, "args": [1]}
+{"op": "encode", "n": 32, "canonical_zero": false, "args": [-1]}
+{"op": "encode", "n": 32, "canonical_zero": false, "args": [2147483647]}
+{"op": "encode", "n": 32, "canonical_zero": false, "args": [-2147483647]}
+{"op": "encode", "n": 32, "canonical_zero": false, "args": [2147483648]}
+{"op": "encode", "n": 32, "canonical_zero": false, "args": [-2147483648]}
+{"op": "encode", "n": 32, "canonical_zero": false, "args": [549028589]}
+{"op": "decode", "n": 32, "canonical_zero": false, "args": [0]}
+{"op": "decode", "n": 32, "canonical_zero": false, "args": [4294967295]}
+{"op": "decode", "n": 32, "canonical_zero": false, "args": [2147483648]}
+{"op": "decode", "n": 32, "canonical_zero": false, "args": [2147483647]}
+{"op": "decode", "n": 32, "canonical_zero": false, "args": [-1]}
+{"op": "decode", "n": 32, "canonical_zero": false, "args": [-2]}
+{"op": "decode", "n": 32, "canonical_zero": false, "args": [4294967301]}
+{"op": "decode", "n": 32, "canonical_zero": false, "args": [1935333575]}
+{"op": "residue", "n": 32, "canonical_zero": false, "args": [0]}
+{"op": "residue", "n": 32, "canonical_zero": false, "args": [4294967295]}
+{"op": "residue", "n": 32, "canonical_zero": false, "args": [4294967294]}
+{"op": "residue", "n": 32, "canonical_zero": false, "args": [-1]}
+{"op": "residue", "n": 32, "canonical_zero": false, "args": [4294967303]}
+{"op": "residue", "n": 32, "canonical_zero": false, "args": [3514247168702259233260]}
+{"op": "mask", "n": 32, "canonical_zero": false, "args": []}
+{"op": "sign_bit", "n": 32, "canonical_zero": false, "args": []}
+{"op": "ctz", "n": 64, "canonical_zero": true, "args": [0]}
+{"op": "ctz", "n": 64, "canonical_zero": true, "args": [18446744073709551615]}
+{"op": "ctz", "n": 64, "canonical_zero": true, "args": [1]}
+{"op": "ctz", "n": 64, "canonical_zero": true, "args": [9223372036854775808]}
+{"op": "ctz", "n": 64, "canonical_zero": true, "args": [18446744073709551616]}
+{"op": "ctz", "n": 64, "canonical_zero": true, "args": [-8]}
+{"op": "ctz", "n": 64, "canonical_zero": true, "args": [2295092602715288810]}
+{"op": "is_negative", "n": 64, "canonical_zero": true, "args": [0]}
+{"op": "is_negative", "n": 64, "canonical_zero": true, "args": [18446744073709551615]}
+{"op": "is_negative", "n": 64, "canonical_zero": true, "args": [9223372036854775808]}
+{"op": "is_negative", "n": 64, "canonical_zero": true, "args": [9223372036854775807]}
+{"op": "is_negative", "n": 64, "canonical_zero": true, "args": [-1]}
+{"op": "is_negative", "n": 64, "canonical_zero": true, "args": [18446744073709551616]}
+{"op": "is_negative", "n": 64, "canonical_zero": true, "args": [27670116110564327424]}
+{"op": "encode", "n": 64, "canonical_zero": true, "args": [0]}
+{"op": "encode", "n": 64, "canonical_zero": true, "args": [1]}
+{"op": "encode", "n": 64, "canonical_zero": true, "args": [-1]}
+{"op": "encode", "n": 64, "canonical_zero": true, "args": [9223372036854775807]}
+{"op": "encode", "n": 64, "canonical_zero": true, "args": [-9223372036854775807]}
+{"op": "encode", "n": 64, "canonical_zero": true, "args": [9223372036854775808]}
+{"op": "encode", "n": 64, "canonical_zero": true, "args": [-9223372036854775808]}
+{"op": "encode", "n": 64, "canonical_zero": true, "args": [3176098485106486100]}
+{"op": "decode", "n": 64, "canonical_zero": true, "args": [0]}
+{"op": "decode", "n": 64, "canonical_zero": true, "args": [18446744073709551615]}
+{"op": "decode", "n": 64, "canonical_zero": true, "args": [9223372036854775808]}
+{"op": "decode", "n": 64, "canonical_zero": true, "args": [9223372036854775807]}
+{"op": "decode", "n": 64, "canonical_zero": true, "args": [-1]}
+{"op": "decode", "n": 64, "canonical_zero": true, "args": [-2]}
+{"op": "decode", "n": 64, "canonical_zero": true, "args": [18446744073709551621]}
+{"op": "decode", "n": 64, "canonical_zero": true, "args": [4842156672053696465]}
+{"op": "residue", "n": 64, "canonical_zero": true, "args": [0]}
+{"op": "residue", "n": 64, "canonical_zero": true, "args": [18446744073709551615]}
+{"op": "residue", "n": 64, "canonical_zero": true, "args": [18446744073709551614]}
+{"op": "residue", "n": 64, "canonical_zero": true, "args": [-1]}
+{"op": "residue", "n": 64, "canonical_zero": true, "args": [18446744073709551623]}
+{"op": "residue", "n": 64, "canonical_zero": true, "args": [10947330842988837861452095618436]}
+{"op": "mask", "n": 64, "canonical_zero": true, "args": []}
+{"op": "sign_bit", "n": 64, "canonical_zero": true, "args": []}
+{"op": "fold", "n": 2, "canonical_zero": true, "args": [0, 1]}
+{"op": "nfold", "n": 3, "canonical_zero": false, "args": [0, 1]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [1, 1]}
+{"op": "nfold", "n": 16, "canonical_zero": false, "args": [1, 1]}
+{"op": "fold", "n": 31, "canonical_zero": true, "args": [2, 1]}
+{"op": "nfold", "n": 32, "canonical_zero": false, "args": [2, 1]}
+{"op": "fold", "n": 64, "canonical_zero": true, "args": [3, 1]}
+{"op": "nfold", "n": 2, "canonical_zero": false, "args": [3, 1]}
+{"op": "fold", "n": 3, "canonical_zero": true, "args": [86, 1]}
+{"op": "nfold", "n": 8, "canonical_zero": false, "args": [86, 1]}
+{"op": "fold", "n": 16, "canonical_zero": true, "args": [0, 2]}
+{"op": "nfold", "n": 31, "canonical_zero": false, "args": [0, 2]}
+{"op": "fold", "n": 32, "canonical_zero": true, "args": [3, 2]}
+{"op": "nfold", "n": 64, "canonical_zero": false, "args": [3, 2]}
+{"op": "fold", "n": 2, "canonical_zero": true, "args": [4, 2]}
+{"op": "nfold", "n": 3, "canonical_zero": false, "args": [4, 2]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [5, 2]}
+{"op": "nfold", "n": 16, "canonical_zero": false, "args": [5, 2]}
+{"op": "fold", "n": 31, "canonical_zero": true, "args": [1306, 2]}
+{"op": "nfold", "n": 32, "canonical_zero": false, "args": [1306, 2]}
+{"op": "fold", "n": 64, "canonical_zero": true, "args": [0, 3]}
+{"op": "nfold", "n": 2, "canonical_zero": false, "args": [0, 3]}
+{"op": "fold", "n": 3, "canonical_zero": true, "args": [7, 3]}
+{"op": "nfold", "n": 8, "canonical_zero": false, "args": [7, 3]}
+{"op": "fold", "n": 16, "canonical_zero": true, "args": [8, 3]}
+{"op": "nfold", "n": 31, "canonical_zero": false, "args": [8, 3]}
+{"op": "fold", "n": 32, "canonical_zero": true, "args": [9, 3]}
+{"op": "nfold", "n": 64, "canonical_zero": false, "args": [9, 3]}
+{"op": "fold", "n": 2, "canonical_zero": true, "args": [16, 3]}
+{"op": "nfold", "n": 3, "canonical_zero": false, "args": [16, 3]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [0, 8]}
+{"op": "nfold", "n": 16, "canonical_zero": false, "args": [0, 8]}
+{"op": "fold", "n": 31, "canonical_zero": true, "args": [255, 8]}
+{"op": "nfold", "n": 32, "canonical_zero": false, "args": [255, 8]}
+{"op": "fold", "n": 64, "canonical_zero": true, "args": [256, 8]}
+{"op": "nfold", "n": 2, "canonical_zero": false, "args": [256, 8]}
+{"op": "fold", "n": 3, "canonical_zero": true, "args": [257, 8]}
+{"op": "nfold", "n": 8, "canonical_zero": false, "args": [257, 8]}
+{"op": "fold", "n": 16, "canonical_zero": true, "args": [270457, 8]}
+{"op": "nfold", "n": 31, "canonical_zero": false, "args": [270457, 8]}
+{"op": "fold", "n": 32, "canonical_zero": true, "args": [0, 16]}
+{"op": "nfold", "n": 64, "canonical_zero": false, "args": [0, 16]}
+{"op": "fold", "n": 2, "canonical_zero": true, "args": [65535, 16]}
+{"op": "nfold", "n": 3, "canonical_zero": false, "args": [65535, 16]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [65536, 16]}
+{"op": "nfold", "n": 16, "canonical_zero": false, "args": [65536, 16]}
+{"op": "fold", "n": 31, "canonical_zero": true, "args": [65537, 16]}
+{"op": "nfold", "n": 32, "canonical_zero": false, "args": [65537, 16]}
+{"op": "fold", "n": 64, "canonical_zero": true, "args": [429465353440, 16]}
+{"op": "nfold", "n": 2, "canonical_zero": false, "args": [429465353440, 16]}
+{"op": "fold", "n": 3, "canonical_zero": true, "args": [0, 31]}
+{"op": "nfold", "n": 8, "canonical_zero": false, "args": [0, 31]}
+{"op": "fold", "n": 16, "canonical_zero": true, "args": [2147483647, 31]}
+{"op": "nfold", "n": 31, "canonical_zero": false, "args": [2147483647, 31]}
+{"op": "fold", "n": 32, "canonical_zero": true, "args": [2147483648, 31]}
+{"op": "nfold", "n": 64, "canonical_zero": false, "args": [2147483648, 31]}
+{"op": "fold", "n": 2, "canonical_zero": true, "args": [2147483649, 31]}
+{"op": "nfold", "n": 3, "canonical_zero": false, "args": [2147483649, 31]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [514785152186585830301, 31]}
+{"op": "nfold", "n": 16, "canonical_zero": false, "args": [514785152186585830301, 31]}
+{"op": "fold", "n": 31, "canonical_zero": true, "args": [0, 32]}
+{"op": "nfold", "n": 32, "canonical_zero": false, "args": [0, 32]}
+{"op": "fold", "n": 64, "canonical_zero": true, "args": [4294967295, 32]}
+{"op": "nfold", "n": 2, "canonical_zero": false, "args": [4294967295, 32]}
+{"op": "fold", "n": 3, "canonical_zero": true, "args": [4294967296, 32]}
+{"op": "nfold", "n": 8, "canonical_zero": false, "args": [4294967296, 32]}
+{"op": "fold", "n": 16, "canonical_zero": true, "args": [4294967297, 32]}
+{"op": "nfold", "n": 31, "canonical_zero": false, "args": [4294967297, 32]}
+{"op": "fold", "n": 32, "canonical_zero": true, "args": [2047458790652747491065, 32]}
+{"op": "nfold", "n": 64, "canonical_zero": false, "args": [2047458790652747491065, 32]}
+{"op": "fold", "n": 2, "canonical_zero": true, "args": [0, 64]}
+{"op": "nfold", "n": 3, "canonical_zero": false, "args": [0, 64]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [18446744073709551615, 64]}
+{"op": "nfold", "n": 16, "canonical_zero": false, "args": [18446744073709551615, 64]}
+{"op": "fold", "n": 31, "canonical_zero": true, "args": [18446744073709551616, 64]}
+{"op": "nfold", "n": 32, "canonical_zero": false, "args": [18446744073709551616, 64]}
+{"op": "fold", "n": 64, "canonical_zero": true, "args": [18446744073709551617, 64]}
+{"op": "nfold", "n": 2, "canonical_zero": false, "args": [18446744073709551617, 64]}
+{"op": "fold", "n": 3, "canonical_zero": true, "args": [6029359600612108093326983866804406296638, 64]}
+{"op": "nfold", "n": 8, "canonical_zero": false, "args": [6029359600612108093326983866804406296638, 64]}
+{"op": "fold", "n": 16, "canonical_zero": true, "args": [0, 1023]}
+{"op": "nfold", "n": 31, "canonical_zero": false, "args": [0, 1023]}
+{"op": "fold", "n": 32, "canonical_zero": true, "args": [89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737062188883946712432742638151109800623047059726541476042502884419075341171231440736956555270413618581675255342293149119973622969239858152417678164812112068607, 1023]}
+{"op": "nfold", "n": 64, "canonical_zero": false, "args": [89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737062188883946712432742638151109800623047059726541476042502884419075341171231440736956555270413618581675255342293149119973622969239858152417678164812112068607, 1023]}
+{"op": "fold", "n": 2, "canonical_zero": true, "args": [89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737062188883946712432742638151109800623047059726541476042502884419075341171231440736956555270413618581675255342293149119973622969239858152417678164812112068608, 1023]}
+{"op": "nfold", "n": 3, "canonical_zero": false, "args": [89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737062188883946712432742638151109800623047059726541476042502884419075341171231440736956555270413618581675255342293149119973622969239858152417678164812112068608, 1023]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737062188883946712432742638151109800623047059726541476042502884419075341171231440736956555270413618581675255342293149119973622969239858152417678164812112068609, 1023]}
+{"op": "nfold", "n": 16, "canonical_zero": false, "args": [89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737062188883946712432742638151109800623047059726541476042502884419075341171231440736956555270413618581675255342293149119973622969239858152417678164812112068609, 1023]}
+{"op": "fold", "n": 31, "canonical_zero": true, "args": [33551409130666094009245824973660232879176470711284426540998562572578364085676524677844801168025596613943917340150512558115010947400673522548751495090168021839162853737196940206371669870259824505766056104174363400630474144553678190048705420677868269646636283642959841718736301359006969340694452341367102042240, 1023]}
+{"op": "nfold", "n": 32, "canonical_zero": false, "args": [33551409130666094009245824973660232879176470711284426540998562572578364085676524677844801168025596613943917340150512558115010947400673522548751495090168021839162853737196940206371669870259824505766056104174363400630474144553678190048705420677868269646636283642959841718736301359006969340694452341367102042240, 1023]}
+{"op": "fold", "n": 64, "canonical_zero": true, "args": [0, 1024]}
+{"op": "nfold", "n": 2, "canonical_zero": false, "args": [0, 1024]}
+{"op": "fold", "n": 3, "canonical_zero": true, "args": [179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137215, 1024]}
+{"op": "nfold", "n": 8, "canonical_zero": false, "args": [179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137215, 1024]}
+{"op": "fold", "n": 16, "canonical_zero": true, "args": [64586618248342188714638808389914125660574934660212685669362194899465885279358555684713484303585462305252167335858387154596897328295239236349151020438434092480400709198065885155371534487945017010930664031218387017538874223097629034625470516840350242734143777911646062534804497970466801251951517994572475324128, 1024]}
+{"op": "nfold", "n": 31, "canonical_zero": false, "args": [64586618248342188714638808389914125660574934660212685669362194899465885279358555684713484303585462305252167335858387154596897328295239236349151020438434092480400709198065885155371534487945017010930664031218387017538874223097629034625470516840350242734143777911646062534804497970466801251951517994572475324128, 1024]}
+{"op": "fold", "n": 32, "canonical_zero": true, "args": [1765072970025471070, 40]}
+{"op": "nfold", "n": 64, "canonical_zero": false, "args": [1765072970025471070, 40]}
+{"op": "fold", "n": 2, "canonical_zero": true, "args": [85499116636848245489692805944122383102385556264452144642339051003449952768024028251254885456222505307221124099229232325538162421082356322951432319433620461423856645966167829294007853332869284448611286053100838944455025469785231223494541851007918113625631606024754168570763127529779299325999828087610308492448, 40]}
+{"op": "nfold", "n": 3, "canonical_zero": false, "args": [85499116636848245489692805944122383102385556264452144642339051003449952768024028251254885456222505307221124099229232325538162421082356322951432319433620461423856645966167829294007853332869284448611286053100838944455025469785231223494541851007918113625631606024754168570763127529779299325999828087610308492448, 40]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [5925, 57]}
+{"op": "nfold", "n": 16, "canonical_zero": false, "args": [5925, 57]}
+{"op": "fold", "n": 31, "canonical_zero": true, "args": [1660, 44]}
+{"op": "nfold", "n": 32, "canonical_zero": false, "args": [1660, 44]}
+{"op": "fold", "n": 64, "canonical_zero": true, "args": [1566594134690769904512944996344249577712159955276571257057344967564376806956349753687744866, 25]}
+{"op": "nfold", "n": 2, "canonical_zero": false, "args": [1566594134690769904512944996344249577712159955276571257057344967564376806956349753687744866, 25]}
+{"op": "fold", "n": 3, "canonical_zero": true, "args": [38273928249833574614420622141061503993313185674831058651084701574063032319312785920187361098635274734965705292961713842705854109955606746854397452148222959641903052019325202941412763661899202056997157829883750812861351700062395862281819466744722797344521102291542648055273618408677887211556361609932899830346, 12]}
+{"op": "nfold", "n": 8, "canonical_zero": false, "args": [38273928249833574614420622141061503993313185674831058651084701574063032319312785920187361098635274734965705292961713842705854109955606746854397452148222959641903052019325202941412763661899202056997157829883750812861351700062395862281819466744722797344521102291542648055273618408677887211556361609932899830346, 12]}
+{"op": "fold", "n": 16, "canonical_zero": true, "args": [17262, 12]}
+{"op": "nfold", "n": 31, "canonical_zero": false, "args": [17262, 12]}
+{"op": "fold", "n": 32, "canonical_zero": true, "args": [44103, 55]}
+{"op": "nfold", "n": 64, "canonical_zero": false, "args": [44103, 55]}
+{"op": "fold", "n": 2, "canonical_zero": true, "args": [637055640454367599500060737397147576772168781315173516494866110539746107366726753338045824, 29]}
+{"op": "nfold", "n": 3, "canonical_zero": false, "args": [637055640454367599500060737397147576772168781315173516494866110539746107366726753338045824, 29]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [318853350419577657793576413985512065061097803924941423740484685531701154334509513825128985, 2]}
+{"op": "nfold", "n": 16, "canonical_zero": false, "args": [318853350419577657793576413985512065061097803924941423740484685531701154334509513825128985, 2]}
+{"op": "fold", "n": 31, "canonical_zero": true, "args": [4351068698277754106, 30]}
+{"op": "nfold", "n": 32, "canonical_zero": false, "args": [4351068698277754106, 30]}
+{"op": "fold", "n": 64, "canonical_zero": true, "args": [790244577607659539998678155016110326218077166562571302220302371900366006537903139078441731, 40]}
+{"op": "nfold", "n": 2, "canonical_zero": false, "args": [790244577607659539998678155016110326218077166562571302220302371900366006537903139078441731, 40]}
+{"op": "fold", "n": 3, "canonical_zero": true, "args": [56352, 42]}
+{"op": "nfold", "n": 8, "canonical_zero": false, "args": [56352, 42]}
+{"op": "fold", "n": 16, "canonical_zero": true, "args": [56424307228069703918518022006740070581224294275686932250216524677812746051187630270289115161197162568449081880790584999348578023937362527646592643293624846610529635306775271001305523792932828394004577027714213383289266373003253027495286639052109595872131634861302206301317915451472558218645959363647687534176, 4]}
+{"op": "nfold", "n": 31, "canonical_zero": false, "args": [56424307228069703918518022006740070581224294275686932250216524677812746051187630270289115161197162568449081880790584999348578023937362527646592643293624846610529635306775271001305523792932828394004577027714213383289266373003253027495286639052109595872131634861302206301317915451472558218645959363647687534176, 4]}
+{"op": "fold", "n": 32, "canonical_zero": true, "args": [5672513402486775626386717636055524185665308112650551666534890777689816068182356643432363169982523152602736426467681250076146580847186833332042582757413986671601574737761075090893914263413454406133118429015659530292061926289085136425405241665402515412261489083619955547318169154977953384029692045859901149501, 3]}
+{"op": "nfold", "n": 64, "canonical_zero": false, "args": [5672513402486775626386717636055524185665308112650551666534890777689816068182356643432363169982523152602736426467681250076146580847186833332042582757413986671601574737761075090893914263413454406133118429015659530292061926289085136425405241665402515412261489083619955547318169154977953384029692045859901149501, 3]}
+{"op": "fold", "n": 2, "canonical_zero": true, "args": [1415320752931222500, 38]}
+{"op": "nfold", "n": 3, "canonical_zero": false, "args": [1415320752931222500, 38]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [14496467248765868872, 33]}
+{"op": "nfold", "n": 16, "canonical_zero": false, "args": [14496467248765868872, 33]}
+{"op": "fold", "n": 31, "canonical_zero": true, "args": [284269839473194703855882068268226446209345830894537540879156610220376680608041164733638832166913420458329307313145701316787702461236178202213555523806831872661994586574507652375199317582879523894586275653386369006878012726310861256373267966314372890776930060684786578285380183011708374920258223961396721473, 34]}
+{"op": "nfold", "n": 32, "canonical_zero": false, "args": [284269839473194703855882068268226446209345830894537540879156610220376680608041164733638832166913420458329307313145701316787702461236178202213555523806831872661994586574507652375199317582879523894586275653386369006878012726310861256373267966314372890776930060684786578285380183011708374920258223961396721473, 34]}
+{"op": "fold", "n": 64, "canonical_zero": true, "args": [87764306256131729622182103282971100060850388910946279009926929332031510669026905405797058798728076489231266141841064697046886359783513366955880412968686407550064816217757761186791818416768661695587408776270605544309452397094346857452834272032770519556887765080535565498546435436064630131962396785223036230245, 67]}
+{"op": "nfold", "n": 2, "canonical_zero": false, "args": [87764306256131729622182103282971100060850388910946279009926929332031510669026905405797058798728076489231266141841064697046886359783513366955880412968686407550064816217757761186791818416768661695587408776270605544309452397094346857452834272032770519556887765080535565498546435436064630131962396785223036230245, 67]}
+{"op": "fold", "n": 3, "canonical_zero": true, "args": [45191, 15]}
+{"op": "nfold", "n": 8, "canonical_zero": false, "args": [45191, 15]}
+{"op": "add", "n": 64, "canonical_zero": true, "args": [179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137215, 179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137215]}
+{"op": "add", "n": 64, "canonical_zero": false, "args": [-179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137215, 0]}
+{"op": "decode", "n": 16, "canonical_zero": true, "args": [-179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137215]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137215, 1024]}
+{"op": "nfold", "n": 8, "canonical_zero": true, "args": [179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137215, 1024]}
+{"op": "mul", "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": "ADD", "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": "Add", "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": "", "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": "n", "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": "canonical_zero", "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": "__init__", "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": "Ring", "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": "fold ", "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": 5, "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": null, "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": 8, "args": [1, 2]}
+{"op": "add", "n": 8, "canonical_zero": true}
+{"op": "add", "n": 1, "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": 0, "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": -8, "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": 65, "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": 128, "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": true, "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": false, "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": 8.0, "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": "8", "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": null, "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": [8], "canonical_zero": true, "args": [1, 2]}
+{"op": "add", "n": 8, "canonical_zero": 1, "args": [1, 2]}
+{"op": "add", "n": 8, "canonical_zero": 0, "args": [1, 2]}
+{"op": "add", "n": 8, "canonical_zero": "true", "args": [1, 2]}
+{"op": "add", "n": 8, "canonical_zero": null, "args": [1, 2]}
+{"op": "add", "n": 8, "canonical_zero": [], "args": [1, 2]}
+{"op": "add", "n": 8, "canonical_zero": {}, "args": [1, 2]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": "1,2"}
+{"op": "add", "n": 8, "canonical_zero": true, "args": {"a": 1}}
+{"op": "add", "n": 8, "canonical_zero": true, "args": null}
+{"op": "add", "n": 8, "canonical_zero": true, "args": 3}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [1]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [1, 2, 3]}
+{"op": "neg", "n": 8, "canonical_zero": true, "args": []}
+{"op": "neg", "n": 8, "canonical_zero": true, "args": [1, 2]}
+{"op": "mask", "n": 8, "canonical_zero": true, "args": [1]}
+{"op": "sign_bit", "n": 8, "canonical_zero": true, "args": [0]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [1]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [5]}
+{"op": "nfold", "n": 8, "canonical_zero": true, "args": [5, 2, 1]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [1.5, 1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [1.5]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [2.0, 1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [2.0]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [true, 1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [true]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [false, 1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [false]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": ["5", 1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": ["5"]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [null, 1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [null]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [[1], 1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [[1]]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [{"v": 1}, 1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [{"v": 1}]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137216, 1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137216]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [-179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137216, 1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [-179769313486231590772930519078902473361797697894230657273430081157732675805500963132708477322407536021120113879871393357658789768814416622492847430639474124377767893424865485276302219601246094119453082952085005768838150682342462881473913110540827237163350510684586298239947245938479716304835356329624224137216]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [719077253944926363091722076315609893447190791576922629093720324630930703222003852530833909289630144084480455519485573430635159075257666489971389722557896497511071573699461941105208878404984376477812331808340023075352602729369851525895652442163308948653402042738345192959788983753918865219341425318496896548864, 1]}
+{"op": "encode", "n": 8, "canonical_zero": true, "args": [719077253944926363091722076315609893447190791576922629093720324630930703222003852530833909289630144084480455519485573430635159075257666489971389722557896497511071573699461941105208878404984376477812331808340023075352602729369851525895652442163308948653402042738345192959788983753918865219341425318496896548864]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [5, 0]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [5, -1]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [-1, 3]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [5, 1025]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [5, true]}
+{"op": "nfold", "n": 8, "canonical_zero": true, "args": [5, 0]}
+{"op": "nfold", "n": 8, "canonical_zero": true, "args": [-5, 2]}
+{"op": "nfold", "n": 8, "canonical_zero": true, "args": [5, 1025]}
+{"op": "fold", "n": 1, "canonical_zero": true, "args": [5, 3]}
+{"op": "nfold", "n": 8, "canonical_zero": null, "args": [5, 3]}
+[]
+["add", 8, true, [1, 2]]
+"add"
+42
+null
+true
+{}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [1, 2], "note": "extra keys are ignored"}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [5, 250]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [5, 250]}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [200, 100]}
+{"op": "add", "n": 8, "canonical_zero": false, "args": [1, 255]}
+{"op": "add", "n": 8, "canonical_zero": true, "args": [261, 1]}
+{"op": "sub", "n": 8, "canonical_zero": true, "args": [3, 7]}
+{"op": "sub", "n": 3, "canonical_zero": false, "args": [5, 5]}
+{"op": "sub", "n": 8, "canonical_zero": false, "args": [5, 0]}
+{"op": "neg", "n": 8, "canonical_zero": true, "args": [300]}
+{"op": "rot", "n": 8, "canonical_zero": true, "args": [3, 7]}
+{"op": "encode", "n": 2, "canonical_zero": false, "args": [-1]}
+{"op": "residue", "n": 8, "canonical_zero": false, "args": [300]}
+{"op": "norm", "n": 8, "canonical_zero": false, "args": [511]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [255, 8]}
+{"op": "fold", "n": 32, "canonical_zero": false, "args": [256, 8]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [7, 1]}
+{"op": "fold", "n": 8, "canonical_zero": true, "args": [1267650600228229401496703205376, 7]}
+{"op": "nfold", "n": 8, "canonical_zero": true, "args": [2, 1]}
+{"op": "nfold", "n": 16, "canonical_zero": false, "args": [256, 8]}
+{"op": "nfold", "n": 8, "canonical_zero": true, "args": [1267650600228229401496703205376, 7]}
+{"op": "mask", "n": 8, "canonical_zero": true, "args": [0]}

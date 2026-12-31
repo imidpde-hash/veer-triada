@@ -1,0 +1,6649 @@
+{
+ "root": "triada_app",
+ "files": [
+  {
+   "path": "export_golden.py",
+   "bytes": 2770,
+   "sha256": "4b033d3ef328b4f7ceab1593d979980de77ac6f0d082f1129ff7b1cd90f368e6",
+   "language": "python",
+   "functions": [
+    {
+     "name": "case",
+     "args": [
+      "name",
+      "source",
+      "make",
+      "n",
+      "live",
+      "ring",
+      "limit"
+     ],
+     "line": 22
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 29
+    }
+   ],
+   "classes": [],
+   "imports": [
+    "json",
+    "pathlib",
+    "random",
+    "triada.isa",
+    "triada.programs",
+    "triada.ring"
+   ],
+   "identifiers": [
+    "LIVE",
+    "OUT",
+    "RESEARCH",
+    "ROOT",
+    "SEED",
+    "_",
+    "a",
+    "b",
+    "c",
+    "case",
+    "cases",
+    "data",
+    "edges",
+    "golden",
+    "limit",
+    "live",
+    "m64",
+    "main",
+    "make",
+    "n",
+    "name",
+    "pairs",
+    "r",
+    "r64",
+    "ring",
+    "ring64",
+    "rng",
+    "source",
+    "trap"
+   ]
+  },
+  {
+   "path": "netlist_re.py",
+   "bytes": 10011,
+   "sha256": "8043a22a95cdc4f1f15e1d7b9b0342dbc284c7b36bdc3529efe67b6f96d8913c",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_module",
+     "args": [
+      "path"
+     ],
+     "line": 45
+    },
+    {
+     "name": "_graph",
+     "args": [
+      "module"
+     ],
+     "line": 52
+    },
+    {
+     "name": "_order",
+     "args": [
+      "cells"
+     ],
+     "line": 78
+    },
+    {
+     "name": "_longest",
+     "args": [
+      "cells",
+      "order",
+      "driver",
+      "sinks",
+      "wl",
+      "wc"
+     ],
+     "line": 96
+    },
+    {
+     "name": "analyse",
+     "args": [
+      "name",
+      "build"
+     ],
+     "line": 108
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 136
+    }
+   ],
+   "classes": [],
+   "imports": [
+    "hashlib",
+    "json",
+    "pathlib",
+    "sys",
+    "time"
+   ],
+   "identifiers": [
+    "BLOCKS",
+    "CORE_BUILD",
+    "F1_BUILD",
+    "FF_DATA_PINS",
+    "OUT",
+    "RATIOS",
+    "REPORT",
+    "ROOT",
+    "_",
+    "_graph",
+    "_longest",
+    "_module",
+    "_order",
+    "analyse",
+    "b",
+    "best",
+    "blocks",
+    "build",
+    "c",
+    "cell",
+    "cells",
+    "cmax",
+    "conns",
+    "data",
+    "dc",
+    "dl",
+    "done",
+    "driver",
+    "ends",
+    "ffs",
+    "gates",
+    "gcells",
+    "gdriver",
+    "gffs",
+    "glevels",
+    "gmod",
+    "gorder",
+    "gsinks",
+    "i",
+    "ice",
+    "ins",
+    "k",
+    "kind",
+    "kinds",
+    "l",
+    "lines",
+    "lmax",
+    "m",
+    "main",
+    "mod",
+    "mods",
+    "module",
+    "n",
+    "name",
+    "net",
+    "order",
+    "out",
+    "outs",
+    "p",
+    "path",
+    "paths",
+    "pin",
+    "prev",
+    "r",
+    "res",
+    "seen",
+    "sinks",
+    "stack",
+    "start",
+    "t0",
+    "title",
+    "top",
+    "v",
+    "wc",
+    "wl"
+   ]
+  },
+  {
+   "path": "pcb_sweep.py",
+   "bytes": 6735,
+   "sha256": "52361713fcaaef94c935fa00258a883ebd8f6f848babecda984e8a14ed38f3ab",
+   "language": "python",
+   "functions": [
+    {
+     "name": "main",
+     "args": [],
+     "line": 25
+    },
+    {
+     "name": "write_report",
+     "args": [
+      "s",
+      "entry"
+     ],
+     "line": 51
+    }
+   ],
+   "classes": [],
+   "imports": [
+    "json",
+    "os",
+    "pathlib",
+    "sys",
+    "testlog"
+   ],
+   "identifiers": [
+    "EMU",
+    "OUT",
+    "REPORT",
+    "ROOT",
+    "TAG",
+    "bad",
+    "c",
+    "code",
+    "entry",
+    "example",
+    "k",
+    "lines",
+    "main",
+    "names",
+    "r",
+    "s",
+    "status",
+    "summary",
+    "t",
+    "tsx",
+    "write_report",
+    "x"
+   ]
+  },
+  {
+   "path": "testlog.py",
+   "bytes": 10772,
+   "sha256": "0b50262929913beb0a4dd41c728c70274b8fd66446320c9265a1c8708a5ae327",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_git",
+     "args": [],
+     "line": 38
+    },
+    {
+     "name": "_stamp",
+     "args": [],
+     "line": 45
+    },
+    {
+     "name": "_new_id",
+     "args": [],
+     "line": 49
+    },
+    {
+     "name": "_context",
+     "args": [],
+     "line": 53
+    },
+    {
+     "name": "_append",
+     "args": [
+      "entry"
+     ],
+     "line": 63
+    },
+    {
+     "name": "entries",
+     "args": [],
+     "line": 69
+    },
+    {
+     "name": "_key",
+     "args": [
+      "e"
+     ],
+     "line": 75
+    },
+    {
+     "name": "open_failures",
+     "args": [
+      "items"
+     ],
+     "line": 79
+    },
+    {
+     "name": "add",
+     "args": [
+      "name",
+      "status",
+      "summary",
+      "params",
+      "source",
+      "extra"
+     ],
+     "line": 93
+    },
+    {
+     "name": "resolve",
+     "args": [
+      "ids",
+      "note"
+     ],
+     "line": 100
+    },
+    {
+     "name": "run",
+     "args": [
+      "name",
+      "cmd",
+      "params",
+      "timeout",
+      "cwd",
+      "echo"
+     ],
+     "line": 106
+    },
+    {
+     "name": "write_index",
+     "args": [],
+     "line": 148
+    },
+    {
+     "name": "_params",
+     "args": [
+      "e"
+     ],
+     "line": 177
+    },
+    {
+     "name": "_cell",
+     "args": [
+      "e"
+     ],
+     "line": 181
+    },
+    {
+     "name": "_params_arg",
+     "args": [
+      "items"
+     ],
+     "line": 186
+    },
+    {
+     "name": "main",
+     "args": [
+      "argv"
+     ],
+     "line": 194
+    },
+    {
+     "name": "kill",
+     "args": [],
+     "line": 117
+    }
+   ],
+   "classes": [],
+   "imports": [
+    "argparse",
+    "json",
+    "os",
+    "pathlib",
+    "platform",
+    "subprocess",
+    "sys",
+    "threading",
+    "time"
+   ],
+   "identifiers": [
+    "DIR",
+    "JOURNAL",
+    "LOGS",
+    "LOG_LIMIT",
+    "ROOT",
+    "TAIL_LINES",
+    "_",
+    "__all__",
+    "_append",
+    "_cell",
+    "_context",
+    "_git",
+    "_key",
+    "_new_id",
+    "_params",
+    "_params_arg",
+    "_stamp",
+    "add",
+    "args",
+    "argv",
+    "c",
+    "cmd",
+    "code",
+    "command",
+    "commit",
+    "counts",
+    "cut",
+    "cwd",
+    "e",
+    "echo",
+    "entries",
+    "entry",
+    "env",
+    "extra",
+    "f",
+    "i",
+    "ids",
+    "item",
+    "items",
+    "k",
+    "kill",
+    "line",
+    "lines",
+    "log_path",
+    "main",
+    "n",
+    "name",
+    "note",
+    "open_failures",
+    "opened",
+    "out",
+    "p",
+    "params",
+    "parser",
+    "proc",
+    "resolve",
+    "resolved",
+    "resolves",
+    "run",
+    "run_id",
+    "runs",
+    "s",
+    "size",
+    "source",
+    "started",
+    "status",
+    "sub",
+    "summary",
+    "t0",
+    "text",
+    "timed_out",
+    "timeout",
+    "timer",
+    "v",
+    "write_index",
+    "x"
+   ]
+  },
+  {
+   "path": "testpanel.py",
+   "bytes": 9727,
+   "sha256": "50604c1119b1f352a7f60fda6c87dd9b26d96c3e07ae70934188a50acafc5822",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_kill",
+     "args": [
+      "proc"
+     ],
+     "line": 50
+    },
+    {
+     "name": "_pump",
+     "args": [
+      "job_id",
+      "cmd"
+     ],
+     "line": 57
+    },
+    {
+     "name": "start",
+     "args": [
+      "job_id"
+     ],
+     "line": 75
+    },
+    {
+     "name": "cancel",
+     "args": [],
+     "line": 88
+    },
+    {
+     "name": "snapshot",
+     "args": [],
+     "line": 98
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 193
+    },
+    {
+     "name": "_send",
+     "args": [
+      "self",
+      "code",
+      "body",
+      "ctype"
+     ],
+     "line": 158
+    },
+    {
+     "name": "_json",
+     "args": [
+      "self",
+      "obj",
+      "code"
+     ],
+     "line": 166
+    },
+    {
+     "name": "do_GET",
+     "args": [
+      "self"
+     ],
+     "line": 169
+    },
+    {
+     "name": "do_POST",
+     "args": [
+      "self"
+     ],
+     "line": 178
+    },
+    {
+     "name": "log_message",
+     "args": [
+      "self",
+      "fmt"
+     ],
+     "line": 189
+    }
+   ],
+   "classes": [
+    {
+     "name": "Handler",
+     "line": 157
+    }
+   ],
+   "imports": [
+    "http.server",
+    "json",
+    "os",
+    "pathlib",
+    "subprocess",
+    "sys",
+    "testlog",
+    "threading",
+    "urllib.parse"
+   ],
+   "identifiers": [
+    "APP",
+    "EMU",
+    "Handler",
+    "JOBS",
+    "LOCK",
+    "PAGE",
+    "PORT",
+    "PY",
+    "STATE",
+    "TAIL_LINES",
+    "_json",
+    "_kill",
+    "_pump",
+    "_send",
+    "body",
+    "cancel",
+    "cmd",
+    "code",
+    "ctype",
+    "data",
+    "do_GET",
+    "do_POST",
+    "env",
+    "fmt",
+    "job",
+    "job_id",
+    "k",
+    "line",
+    "log_message",
+    "main",
+    "obj",
+    "ok",
+    "proc",
+    "self",
+    "server",
+    "snapshot",
+    "start",
+    "url",
+    "v",
+    "why"
+   ]
+  },
+  {
+   "path": "tests/test_isa.py",
+   "bytes": 2272,
+   "sha256": "7058bbac1bd30b16b974529cfcefc0daa012d601803a62f3326b04d6863eb889",
+   "language": "python",
+   "functions": [
+    {
+     "name": "setUpClass",
+     "args": [
+      "cls"
+     ],
+     "line": 11
+    },
+    {
+     "name": "test_reference_step_counts",
+     "args": [
+      "self"
+     ],
+     "line": 15
+    },
+    {
+     "name": "test_figure8_matches_pipeline",
+     "args": [
+      "self"
+     ],
+     "line": 22
+    },
+    {
+     "name": "test_kilburn_matches_pipeline",
+     "args": [
+      "self"
+     ],
+     "line": 27
+    },
+    {
+     "name": "test_negative_zero_trap",
+     "args": [
+      "self"
+     ],
+     "line": 32
+    },
+    {
+     "name": "test_new_instructions",
+     "args": [
+      "self"
+     ],
+     "line": 37
+    },
+    {
+     "name": "test_syntax_errors",
+     "args": [
+      "self"
+     ],
+     "line": 45
+    },
+    {
+     "name": "test_missing_memory_cell",
+     "args": [
+      "self"
+     ],
+     "line": 50
+    },
+    {
+     "name": "run",
+     "args": [
+      "src",
+      "x"
+     ],
+     "line": 38
+    }
+   ],
+   "classes": [
+    {
+     "name": "ISATest",
+     "line": 9
+    }
+   ],
+   "imports": [
+    "triada.isa",
+    "triada.lpd",
+    "triada.programs",
+    "triada.ring",
+    "unittest"
+   ],
+   "identifiers": [
+    "ISATest",
+    "answer",
+    "cls",
+    "n",
+    "raw",
+    "res",
+    "run",
+    "self",
+    "setUpClass",
+    "src",
+    "steps",
+    "test_figure8_matches_pipeline",
+    "test_kilburn_matches_pipeline",
+    "test_missing_memory_cell",
+    "test_negative_zero_trap",
+    "test_new_instructions",
+    "test_reference_step_counts",
+    "test_syntax_errors",
+    "x"
+   ]
+  },
+  {
+   "path": "tests/test_laws.py",
+   "bytes": 9580,
+   "sha256": "36fb07d16db39a1ce3929c6383451ef970f7d4636173051b908d0cf37e4b207b",
+   "language": "python",
+   "functions": [
+    {
+     "name": "canon",
+     "args": [
+      "x"
+     ],
+     "line": 25
+    },
+    {
+     "name": "setUp",
+     "args": [
+      "self"
+     ],
+     "line": 31
+    },
+    {
+     "name": "words",
+     "args": [
+      "self",
+      "count"
+     ],
+     "line": 34
+    },
+    {
+     "name": "test_add_is_addition_modulo_m",
+     "args": [
+      "self"
+     ],
+     "line": 38
+    },
+    {
+     "name": "test_commutative_associative",
+     "args": [
+      "self"
+     ],
+     "line": 43
+    },
+    {
+     "name": "test_identity_and_inverse",
+     "args": [
+      "self"
+     ],
+     "line": 49
+    },
+    {
+     "name": "test_negative_zero_never_appears",
+     "args": [
+      "self"
+     ],
+     "line": 55
+    },
+    {
+     "name": "test_rotation_group",
+     "args": [
+      "self"
+     ],
+     "line": 72
+    },
+    {
+     "name": "test_rotation_is_multiplication_and_distributes",
+     "args": [
+      "self"
+     ],
+     "line": 80
+    },
+    {
+     "name": "test_residue_homomorphism",
+     "args": [
+      "self"
+     ],
+     "line": 86
+    },
+    {
+     "name": "test_ctz_laws",
+     "args": [
+      "self"
+     ],
+     "line": 92
+    },
+    {
+     "name": "setUp",
+     "args": [
+      "self"
+     ],
+     "line": 102
+    },
+    {
+     "name": "test_fold_homomorphism_and_shift",
+     "args": [
+      "self"
+     ],
+     "line": 105
+    },
+    {
+     "name": "test_nfold_negates_under_shift",
+     "args": [
+      "self"
+     ],
+     "line": 113
+    },
+    {
+     "name": "test_fold_range",
+     "args": [
+      "self"
+     ],
+     "line": 121
+    },
+    {
+     "name": "setUp",
+     "args": [
+      "self"
+     ],
+     "line": 129
+    },
+    {
+     "name": "test_crt_roundtrip_and_homomorphism",
+     "args": [
+      "self"
+     ],
+     "line": 133
+    },
+    {
+     "name": "test_single_channel_error_always_detected",
+     "args": [
+      "self"
+     ],
+     "line": 143
+    },
+    {
+     "name": "setUpClass",
+     "args": [
+      "cls"
+     ],
+     "line": 158
+    },
+    {
+     "name": "setUp",
+     "args": [
+      "self"
+     ],
+     "line": 161
+    },
+    {
+     "name": "test_semiprimes",
+     "args": [
+      "self"
+     ],
+     "line": 164
+    },
+    {
+     "name": "test_prime_powers_and_powers_of_two_times_odd",
+     "args": [
+      "self"
+     ],
+     "line": 173
+    },
+    {
+     "name": "test_primes_have_answer_one",
+     "args": [
+      "self"
+     ],
+     "line": 185
+    },
+    {
+     "name": "test_sieve_finds_planted_small_factor",
+     "args": [
+      "self"
+     ],
+     "line": 190
+    },
+    {
+     "name": "test_no_false_hits_on_numbers_without_small_factors",
+     "args": [
+      "self"
+     ],
+     "line": 199
+    }
+   ],
+   "classes": [
+    {
+     "name": "RingLaws",
+     "line": 30
+    },
+    {
+     "name": "FoldLaws",
+     "line": 101
+    },
+    {
+     "name": "RnsLaws",
+     "line": 128
+    },
+    {
+     "name": "PipelineByConstruction",
+     "line": 154
+    }
+   ],
+   "imports": [
+    "math",
+    "random",
+    "triada.lpd",
+    "triada.ring",
+    "triada.rns",
+    "triada.sieve",
+    "unittest"
+   ],
+   "identifiers": [
+    "CASES",
+    "FoldLaws",
+    "M",
+    "M0",
+    "N",
+    "PRIMES16",
+    "PipelineByConstruction",
+    "R",
+    "RingLaws",
+    "RnsLaws",
+    "SEED",
+    "_",
+    "a",
+    "b",
+    "big",
+    "c",
+    "canon",
+    "ch",
+    "checked",
+    "cls",
+    "count",
+    "e",
+    "i",
+    "j",
+    "k",
+    "limit",
+    "m",
+    "n",
+    "out",
+    "p",
+    "q",
+    "q1",
+    "q2",
+    "r",
+    "ra",
+    "rb",
+    "res",
+    "self",
+    "setUp",
+    "setUpClass",
+    "sieve",
+    "special",
+    "test_add_is_addition_modulo_m",
+    "test_commutative_associative",
+    "test_crt_roundtrip_and_homomorphism",
+    "test_ctz_laws",
+    "test_fold_homomorphism_and_shift",
+    "test_fold_range",
+    "test_identity_and_inverse",
+    "test_negative_zero_never_appears",
+    "test_nfold_negates_under_shift",
+    "test_no_false_hits_on_numbers_without_small_factors",
+    "test_prime_powers_and_powers_of_two_times_odd",
+    "test_primes_have_answer_one",
+    "test_residue_homomorphism",
+    "test_rotation_group",
+    "test_rotation_is_multiplication_and_distributes",
+    "test_semiprimes",
+    "test_sieve_finds_planted_small_factor",
+    "test_single_channel_error_always_detected",
+    "words",
+    "x",
+    "y"
+   ]
+  },
+  {
+   "path": "tests/test_lpd.py",
+   "bytes": 2168,
+   "sha256": "f42f740da68c5f9641a5b2dba5cceb67d6eeea80baff63fca8d801dcf1bdca10",
+   "language": "python",
+   "functions": [
+    {
+     "name": "brute",
+     "args": [
+      "n"
+     ],
+     "line": 7
+    },
+    {
+     "name": "setUpClass",
+     "args": [
+      "cls"
+     ],
+     "line": 18
+    },
+    {
+     "name": "test_reference_numbers",
+     "args": [
+      "self"
+     ],
+     "line": 21
+    },
+    {
+     "name": "test_exhaustive_small",
+     "args": [
+      "self"
+     ],
+     "line": 38
+    },
+    {
+     "name": "test_domain",
+     "args": [
+      "self"
+     ],
+     "line": 42
+    },
+    {
+     "name": "test_center_check_catches_bit_flips",
+     "args": [
+      "self"
+     ],
+     "line": 47
+    },
+    {
+     "name": "test_is_prime_matches_trial_division",
+     "args": [
+      "self"
+     ],
+     "line": 57
+    },
+    {
+     "name": "test_seed_reproducible",
+     "args": [
+      "self"
+     ],
+     "line": 61
+    }
+   ],
+   "classes": [
+    {
+     "name": "LargestProperDivisorTest",
+     "line": 16
+    }
+   ],
+   "imports": [
+    "random",
+    "triada.lpd",
+    "unittest"
+   ],
+   "identifiers": [
+    "LargestProperDivisorTest",
+    "_",
+    "a",
+    "answer",
+    "b",
+    "bad",
+    "bit",
+    "brute",
+    "cases",
+    "checks",
+    "cls",
+    "k",
+    "n",
+    "p",
+    "path",
+    "res",
+    "rng",
+    "self",
+    "setUpClass",
+    "test_center_check_catches_bit_flips",
+    "test_domain",
+    "test_exhaustive_small",
+    "test_is_prime_matches_trial_division",
+    "test_reference_numbers",
+    "test_seed_reproducible",
+    "v"
+   ]
+  },
+  {
+   "path": "tests/test_ring.py",
+   "bytes": 2509,
+   "sha256": "24ea9b2818eca670b991b1fa3dfdbadc74eeb8de264175d2f1797fcf324aba58",
+   "language": "python",
+   "functions": [
+    {
+     "name": "test_add_exhaustive_6bit",
+     "args": [
+      "self"
+     ],
+     "line": 8
+    },
+    {
+     "name": "test_signed_semantics_8bit",
+     "args": [
+      "self"
+     ],
+     "line": 17
+    },
+    {
+     "name": "test_negative_zero_trap",
+     "args": [
+      "self"
+     ],
+     "line": 24
+    },
+    {
+     "name": "test_rot_is_multiplication_by_power_of_two",
+     "args": [
+      "self"
+     ],
+     "line": 30
+    },
+    {
+     "name": "test_rot_right_halves_even_numbers",
+     "args": [
+      "self"
+     ],
+     "line": 36
+    },
+    {
+     "name": "test_encode_decode",
+     "args": [
+      "self"
+     ],
+     "line": 41
+    },
+    {
+     "name": "test_ctz",
+     "args": [
+      "self"
+     ],
+     "line": 48
+    },
+    {
+     "name": "test_fold_matches_modulo",
+     "args": [
+      "self"
+     ],
+     "line": 56
+    },
+    {
+     "name": "test_fold_32bit",
+     "args": [
+      "self"
+     ],
+     "line": 62
+    },
+    {
+     "name": "test_fold_rejects_bad_arguments",
+     "args": [
+      "self"
+     ],
+     "line": 69
+    }
+   ],
+   "classes": [
+    {
+     "name": "RingTest",
+     "line": 7
+    },
+    {
+     "name": "FoldTest",
+     "line": 55
+    }
+   ],
+   "imports": [
+    "random",
+    "triada.ring",
+    "unittest"
+   ],
+   "identifiers": [
+    "FoldTest",
+    "RingTest",
+    "_",
+    "a",
+    "b",
+    "canon",
+    "k",
+    "m",
+    "r",
+    "raw",
+    "rng",
+    "s",
+    "self",
+    "test_add_exhaustive_6bit",
+    "test_ctz",
+    "test_encode_decode",
+    "test_fold_32bit",
+    "test_fold_matches_modulo",
+    "test_fold_rejects_bad_arguments",
+    "test_negative_zero_trap",
+    "test_rot_is_multiplication_by_power_of_two",
+    "test_rot_right_halves_even_numbers",
+    "test_signed_semantics_8bit",
+    "v",
+    "x",
+    "y"
+   ]
+  },
+  {
+   "path": "tests/test_rns.py",
+   "bytes": 1997,
+   "sha256": "d8ba7884fb4adb96e459ef16cd8bde48ecb307da2f4a00e3c988d4ff14448528",
+   "language": "python",
+   "functions": [
+    {
+     "name": "test_moduli_n16",
+     "args": [
+      "self"
+     ],
+     "line": 8
+    },
+    {
+     "name": "test_reference_numbers",
+     "args": [
+      "self"
+     ],
+     "line": 13
+    },
+    {
+     "name": "test_roundtrip_exhaustive_n4",
+     "args": [
+      "self"
+     ],
+     "line": 19
+    },
+    {
+     "name": "test_operations_n16",
+     "args": [
+      "self"
+     ],
+     "line": 26
+    },
+    {
+     "name": "test_single_error_detected_exhaustive_n4",
+     "args": [
+      "self"
+     ],
+     "line": 36
+    },
+    {
+     "name": "test_overflow_detected",
+     "args": [
+      "self"
+     ],
+     "line": 48
+    },
+    {
+     "name": "test_redundant_modulus_for_odd_n",
+     "args": [
+      "self"
+     ],
+     "line": 55
+    }
+   ],
+   "classes": [
+    {
+     "name": "RNSTest",
+     "line": 7
+    }
+   ],
+   "imports": [
+    "random",
+    "triada.rns",
+    "unittest"
+   ],
+   "identifiers": [
+    "RNSTest",
+    "_",
+    "a",
+    "b",
+    "j",
+    "m",
+    "orig",
+    "r",
+    "ra",
+    "rb",
+    "rng",
+    "s",
+    "self",
+    "test_moduli_n16",
+    "test_operations_n16",
+    "test_overflow_detected",
+    "test_redundant_modulus_for_odd_n",
+    "test_reference_numbers",
+    "test_roundtrip_exhaustive_n4",
+    "test_single_error_detected_exhaustive_n4",
+    "v",
+    "x"
+   ]
+  },
+  {
+   "path": "tests/test_sieve.py",
+   "bytes": 1484,
+   "sha256": "9900fc713d8a651a5cb8b058e731dfedebe270f9b200a31dc88df7cbcaefae7c",
+   "language": "python",
+   "functions": [
+    {
+     "name": "setUpClass",
+     "args": [
+      "cls"
+     ],
+     "line": 9
+    },
+    {
+     "name": "test_coverage_k16",
+     "args": [
+      "self"
+     ],
+     "line": 13
+    },
+    {
+     "name": "test_coverage_k31",
+     "args": [
+      "self"
+     ],
+     "line": 17
+    },
+    {
+     "name": "test_routes",
+     "args": [
+      "self"
+     ],
+     "line": 22
+    },
+    {
+     "name": "test_divisors_match_modulo",
+     "args": [
+      "self"
+     ],
+     "line": 27
+    },
+    {
+     "name": "test_trap_67_times_257",
+     "args": [
+      "self"
+     ],
+     "line": 33
+    },
+    {
+     "name": "test_order_of_two",
+     "args": [
+      "self"
+     ],
+     "line": 38
+    }
+   ],
+   "classes": [
+    {
+     "name": "SieveTest",
+     "line": 7
+    }
+   ],
+   "imports": [
+    "random",
+    "triada.sieve",
+    "unittest"
+   ],
+   "identifiers": [
+    "SieveTest",
+    "_",
+    "cls",
+    "k",
+    "kind",
+    "modulus",
+    "n",
+    "p",
+    "rng",
+    "self",
+    "setUpClass",
+    "test_coverage_k16",
+    "test_coverage_k31",
+    "test_divisors_match_modulo",
+    "test_order_of_two",
+    "test_routes",
+    "test_trap_67_times_257"
+   ]
+  },
+  {
+   "path": "tests/test_timing.py",
+   "bytes": 1075,
+   "sha256": "9b95f50abc5bd32044c93c958350924d6e2fa11b395c01d9747c597471b9bc72",
+   "language": "python",
+   "functions": [
+    {
+     "name": "test_instruction_times",
+     "args": [
+      "self"
+     ],
+     "line": 7
+    },
+    {
+     "name": "test_nuclear_trigger_budget",
+     "args": [
+      "self"
+     ],
+     "line": 13
+    },
+    {
+     "name": "test_kilburn_on_ring_1948",
+     "args": [
+      "self"
+     ],
+     "line": 21
+    }
+   ],
+   "classes": [
+    {
+     "name": "TimingTest",
+     "line": 6
+    }
+   ],
+   "imports": [
+    "triada.timing",
+    "unittest"
+   ],
+   "identifiers": [
+    "TimingTest",
+    "b",
+    "k",
+    "self",
+    "test_instruction_times",
+    "test_kilburn_on_ring_1948",
+    "test_nuclear_trigger_budget",
+    "v"
+   ]
+  },
+  {
+   "path": "tests_rtl/test_blocks.py",
+   "bytes": 3337,
+   "sha256": "5d89fa4dcc626376b3c937e110dbcfc6d82f51785b40a7ea8a0db6ed54b9d3b4",
+   "language": "python",
+   "functions": [
+    {
+     "name": "run",
+     "args": [
+      "dut",
+      "vectors",
+      "step"
+     ],
+     "line": 15
+    },
+    {
+     "name": "bench",
+     "args": [
+      "ctx"
+     ],
+     "line": 19
+    },
+    {
+     "name": "test_ring_adder_negative_zero",
+     "args": [
+      "self"
+     ],
+     "line": 30
+    },
+    {
+     "name": "test_rotator_and_ctz",
+     "args": [
+      "self"
+     ],
+     "line": 41
+    },
+    {
+     "name": "test_folds",
+     "args": [
+      "self"
+     ],
+     "line": 57
+    },
+    {
+     "name": "test_to_rns_reference",
+     "args": [
+      "self"
+     ],
+     "line": 68
+    },
+    {
+     "name": "test_sieve_reference_and_trap",
+     "args": [
+      "self"
+     ],
+     "line": 77
+    },
+    {
+     "name": "test_center_check",
+     "args": [
+      "self"
+     ],
+     "line": 89
+    },
+    {
+     "name": "step_rot",
+     "args": [
+      "c",
+      "v"
+     ],
+     "line": 45
+    },
+    {
+     "name": "step_ctz",
+     "args": [
+      "c",
+      "a"
+     ],
+     "line": 50
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "x"
+     ],
+     "line": 62
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "x"
+     ],
+     "line": 71
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "n"
+     ],
+     "line": 80
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "v"
+     ],
+     "line": 92
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "v"
+     ],
+     "line": 34
+    }
+   ],
+   "classes": [
+    {
+     "name": "BlocksTest",
+     "line": 29
+    }
+   ],
+   "imports": [
+    "amaranth.sim",
+    "random",
+    "triada.lpd",
+    "triada.ring",
+    "triada.rns",
+    "triada.sieve",
+    "triada_rtl.blocks",
+    "unittest"
+   ],
+   "identifiers": [
+    "BlocksTest",
+    "_",
+    "a",
+    "bad",
+    "bench",
+    "c",
+    "canonical",
+    "ctx",
+    "ctz",
+    "dut",
+    "engine",
+    "expected",
+    "got",
+    "hits",
+    "i",
+    "k",
+    "ks",
+    "n",
+    "p",
+    "plan",
+    "r",
+    "rng",
+    "rot",
+    "run",
+    "self",
+    "sim",
+    "smallest",
+    "step",
+    "step_ctz",
+    "step_rot",
+    "test_center_check",
+    "test_folds",
+    "test_ring_adder_negative_zero",
+    "test_rotator_and_ctz",
+    "test_sieve_reference_and_trap",
+    "test_to_rns_reference",
+    "v",
+    "vectors",
+    "x"
+   ]
+  },
+  {
+   "path": "tests_rtl/test_cases.py",
+   "bytes": 3682,
+   "sha256": "46c1217dc17a3d70691aa768b59e1e2664aa48544b22a29683e696de833f7068",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_weighted_sum",
+     "args": [
+      "residue",
+      "p",
+      "width"
+     ],
+     "line": 12
+    },
+    {
+     "name": "test_independent_lists_match_model",
+     "args": [
+      "self"
+     ],
+     "line": 18
+    },
+    {
+     "name": "test_known_numbers",
+     "args": [
+      "self"
+     ],
+     "line": 25
+    },
+    {
+     "name": "test_every_reachable_comparator_is_hit",
+     "args": [
+      "self"
+     ],
+     "line": 33
+    },
+    {
+     "name": "test_every_block_has_cases",
+     "args": [
+      "self"
+     ],
+     "line": 59
+    },
+    {
+     "name": "test_cheap_cases_are_consistent",
+     "args": [
+      "self"
+     ],
+     "line": 62
+    }
+   ],
+   "classes": [
+    {
+     "name": "SievePrimesTest",
+     "line": 17
+    },
+    {
+     "name": "ComparatorCoverageTest",
+     "line": 32
+    },
+    {
+     "name": "ShapesTest",
+     "line": 58
+    }
+   ],
+   "imports": [
+    "random",
+    "triada.ring",
+    "triada.sieve",
+    "triada_rtl.cases",
+    "triada_rtl.verify",
+    "unittest"
+   ],
+   "identifiers": [
+    "ComparatorCoverageTest",
+    "K",
+    "ShapesTest",
+    "SievePrimesTest",
+    "_",
+    "_weighted_sum",
+    "all_ones",
+    "certain",
+    "covered",
+    "expected",
+    "feasible",
+    "hit",
+    "inputs",
+    "j",
+    "k",
+    "kind",
+    "lengths",
+    "n",
+    "name",
+    "note",
+    "p",
+    "plan",
+    "reach",
+    "residue",
+    "s",
+    "self",
+    "test_cheap_cases_are_consistent",
+    "test_every_block_has_cases",
+    "test_every_reachable_comparator_is_hit",
+    "test_independent_lists_match_model",
+    "test_known_numbers",
+    "total",
+    "v",
+    "values",
+    "w",
+    "weights",
+    "width"
+   ]
+  },
+  {
+   "path": "tests_rtl/test_core.py",
+   "bytes": 3864,
+   "sha256": "54702765390c4170014b0319443ea27c47a513d2a17970efa79bc1171a4bb62a",
+   "language": "python",
+   "functions": [
+    {
+     "name": "check",
+     "args": [
+      "test",
+      "program",
+      "cases",
+      "canonical_zero"
+     ],
+     "line": 18
+    },
+    {
+     "name": "test_assemble",
+     "args": [
+      "self"
+     ],
+     "line": 27
+    },
+    {
+     "name": "test_programs_from_research",
+     "args": [
+      "self"
+     ],
+     "line": 37
+    },
+    {
+     "name": "test_lockstep",
+     "args": [
+      "self"
+     ],
+     "line": 43
+    },
+    {
+     "name": "test_negative_zero_trap",
+     "args": [
+      "self"
+     ],
+     "line": 47
+    },
+    {
+     "name": "test_fault",
+     "args": [
+      "self"
+     ],
+     "line": 51
+    },
+    {
+     "name": "test_random_programs",
+     "args": [
+      "self"
+     ],
+     "line": 55
+    },
+    {
+     "name": "test_netlist_after_synthesis",
+     "args": [
+      "self"
+     ],
+     "line": 61
+    },
+    {
+     "name": "test_control_catches_wrong_zero",
+     "args": [
+      "self"
+     ],
+     "line": 78
+    }
+   ],
+   "classes": [
+    {
+     "name": "CoreTest",
+     "line": 26
+    }
+   ],
+   "imports": [
+    "random",
+    "triada.isa",
+    "triada.programs",
+    "triada.ring",
+    "triada_rtl.core",
+    "triada_rtl.core_verify",
+    "triada_rtl.coresim",
+    "triada_rtl.seqsim",
+    "triada_rtl.synth",
+    "triada_rtl.toolchain",
+    "unittest"
+   ],
+   "identifiers": [
+    "CoreTest",
+    "FIGURE8",
+    "KILBURN",
+    "N",
+    "RING",
+    "_",
+    "bad",
+    "canonical_zero",
+    "case",
+    "cases",
+    "check",
+    "count",
+    "d",
+    "data",
+    "datas",
+    "expected",
+    "got",
+    "image",
+    "kind",
+    "o",
+    "out",
+    "outcomes",
+    "program",
+    "rng",
+    "self",
+    "steps",
+    "test",
+    "test_assemble",
+    "test_control_catches_wrong_zero",
+    "test_fault",
+    "test_lockstep",
+    "test_negative_zero_trap",
+    "test_netlist_after_synthesis",
+    "test_programs_from_research",
+    "test_random_programs",
+    "w"
+   ]
+  },
+  {
+   "path": "tests_rtl/test_formal.py",
+   "bytes": 6128,
+   "sha256": "3e98917fbe6df12b371fe0d82d79942646f70f2cd184971e8b6f3caa8abeabf9",
+   "language": "python",
+   "functions": [
+    {
+     "name": "test_outcomes",
+     "args": [
+      "self"
+     ],
+     "line": 36
+    },
+    {
+     "name": "setUpClass",
+     "args": [
+      "cls"
+     ],
+     "line": 53
+    },
+    {
+     "name": "test_spec_proved",
+     "args": [
+      "self"
+     ],
+     "line": 67
+    },
+    {
+     "name": "test_spec_negative_control",
+     "args": [
+      "self"
+     ],
+     "line": 70
+    },
+    {
+     "name": "test_netlists_proved",
+     "args": [
+      "self"
+     ],
+     "line": 76
+    },
+    {
+     "name": "test_broken_netlist_fails",
+     "args": [
+      "self"
+     ],
+     "line": 81
+    },
+    {
+     "name": "test_timeout",
+     "args": [
+      "self"
+     ],
+     "line": 93
+    }
+   ],
+   "classes": [
+    {
+     "name": "ClassifyTest",
+     "line": 35
+    },
+    {
+     "name": "ProofTest",
+     "line": 51
+    }
+   ],
+   "imports": [
+    "amaranth.back",
+    "json",
+    "re",
+    "shutil",
+    "triada_rtl.blocks",
+    "triada_rtl.formal",
+    "triada_rtl.toolchain",
+    "unittest"
+   ],
+   "identifiers": [
+    "ClassifyTest",
+    "FAIL_LOG",
+    "NAME",
+    "OK_LOG",
+    "ProofTest",
+    "SPEC8",
+    "SPEC8_NO_CANON",
+    "STEM",
+    "a",
+    "b",
+    "bad",
+    "c",
+    "cell",
+    "cls",
+    "data",
+    "detail",
+    "kind",
+    "p",
+    "r",
+    "script",
+    "self",
+    "setUpClass",
+    "status",
+    "swap",
+    "test_broken_netlist_fails",
+    "test_netlists_proved",
+    "test_outcomes",
+    "test_spec_negative_control",
+    "test_spec_proved",
+    "test_timeout"
+   ]
+  },
+  {
+   "path": "tests_rtl/test_gatesim.py",
+   "bytes": 16483,
+   "sha256": "602d7311f3ddde60eb31f2845c7ac1004a3173aeb6318836c169dada3646a6d2",
+   "language": "python",
+   "functions": [
+    {
+     "name": "write_netlist",
+     "args": [
+      "name",
+      "module",
+      "top"
+     ],
+     "line": 48
+    },
+    {
+     "name": "cell",
+     "args": [
+      "kind",
+      "connections",
+      "parameters"
+     ],
+     "line": 57
+    },
+    {
+     "name": "single_cell",
+     "args": [
+      "kind",
+      "pins",
+      "parameters"
+     ],
+     "line": 61
+    },
+    {
+     "name": "truth_table",
+     "args": [
+      "net",
+      "pins"
+     ],
+     "line": 71
+    },
+    {
+     "name": "wide_module",
+     "args": [
+      "width"
+     ],
+     "line": 78
+    },
+    {
+     "name": "two_ports",
+     "args": [
+      "cells",
+      "extra_inputs"
+     ],
+     "line": 99
+    },
+    {
+     "name": "synthesize",
+     "args": [
+      "name",
+      "dut"
+     ],
+     "line": 261
+    },
+    {
+     "name": "test_reference_covers_all_gates",
+     "args": [
+      "self"
+     ],
+     "line": 110
+    },
+    {
+     "name": "test_gates",
+     "args": [
+      "self"
+     ],
+     "line": 113
+    },
+    {
+     "name": "test_lut4",
+     "args": [
+      "self"
+     ],
+     "line": 120
+    },
+    {
+     "name": "test_lut4_default_init",
+     "args": [
+      "self"
+     ],
+     "line": 132
+    },
+    {
+     "name": "test_lut4_undefined_init",
+     "args": [
+      "self"
+     ],
+     "line": 137
+    },
+    {
+     "name": "test_orientation",
+     "args": [
+      "self"
+     ],
+     "line": 145
+    },
+    {
+     "name": "test_round_trip",
+     "args": [
+      "self"
+     ],
+     "line": 150
+    },
+    {
+     "name": "test_out_of_range",
+     "args": [
+      "self"
+     ],
+     "line": 162
+    },
+    {
+     "name": "test_chunks",
+     "args": [
+      "self"
+     ],
+     "line": 171
+    },
+    {
+     "name": "test_empty_run",
+     "args": [
+      "self"
+     ],
+     "line": 188
+    },
+    {
+     "name": "test_bad_inputs",
+     "args": [
+      "self"
+     ],
+     "line": 192
+    },
+    {
+     "name": "assert_build_fails",
+     "args": [
+      "self",
+      "name",
+      "module",
+      "top"
+     ],
+     "line": 209
+    },
+    {
+     "name": "assert_run_fails",
+     "args": [
+      "self",
+      "name",
+      "module"
+     ],
+     "line": 213
+    },
+    {
+     "name": "test_unknown_cell",
+     "args": [
+      "self"
+     ],
+     "line": 218
+    },
+    {
+     "name": "test_unconnected_input",
+     "args": [
+      "self"
+     ],
+     "line": 221
+    },
+    {
+     "name": "test_undriven_net",
+     "args": [
+      "self"
+     ],
+     "line": 224
+    },
+    {
+     "name": "test_two_cells_one_net",
+     "args": [
+      "self"
+     ],
+     "line": 227
+    },
+    {
+     "name": "test_cell_drives_input_port",
+     "args": [
+      "self"
+     ],
+     "line": 231
+    },
+    {
+     "name": "test_cell_drives_constant",
+     "args": [
+      "self"
+     ],
+     "line": 236
+    },
+    {
+     "name": "test_loop",
+     "args": [
+      "self"
+     ],
+     "line": 241
+    },
+    {
+     "name": "test_self_loop",
+     "args": [
+      "self"
+     ],
+     "line": 246
+    },
+    {
+     "name": "test_undefined_constant_input",
+     "args": [
+      "self"
+     ],
+     "line": 249
+    },
+    {
+     "name": "test_undefined_constant_output",
+     "args": [
+      "self"
+     ],
+     "line": 252
+    },
+    {
+     "name": "test_no_top",
+     "args": [
+      "self"
+     ],
+     "line": 257
+    },
+    {
+     "name": "setUpClass",
+     "args": [
+      "cls"
+     ],
+     "line": 273
+    },
+    {
+     "name": "check_kinds",
+     "args": [
+      "self",
+      "kind",
+      "net"
+     ],
+     "line": 277
+    },
+    {
+     "name": "test_ring_adder8_all_pairs",
+     "args": [
+      "self"
+     ],
+     "line": 285
+    },
+    {
+     "name": "test_ctz8_all_words",
+     "args": [
+      "self"
+     ],
+     "line": 300
+    },
+    {
+     "name": "test_corrupted_netlist_is_caught",
+     "args": [
+      "self"
+     ],
+     "line": 308
+    }
+   ],
+   "classes": [
+    {
+     "name": "CellTest",
+     "line": 107
+    },
+    {
+     "name": "PackTest",
+     "line": 142
+    },
+    {
+     "name": "RunTest",
+     "line": 168
+    },
+    {
+     "name": "ErrorTest",
+     "line": 206
+    },
+    {
+     "name": "YosysNetlistTest",
+     "line": 269
+    }
+   ],
+   "imports": [
+    "amaranth.back",
+    "itertools",
+    "json",
+    "random",
+    "triada.ring",
+    "triada_rtl",
+    "triada_rtl.blocks",
+    "triada_rtl.gatesim",
+    "triada_rtl.toolchain",
+    "unittest"
+   ],
+   "identifiers": [
+    "CASES",
+    "CellTest",
+    "ErrorTest",
+    "LUT_PINS",
+    "OUTPUT_PIN",
+    "PackTest",
+    "REFERENCE",
+    "RunTest",
+    "TOP",
+    "YosysNetlistTest",
+    "_",
+    "a",
+    "assert_build_fails",
+    "assert_run_fails",
+    "b",
+    "bad_path",
+    "c",
+    "cases",
+    "cell",
+    "cells",
+    "ch",
+    "check_kinds",
+    "cls",
+    "columns",
+    "connections",
+    "count",
+    "data",
+    "dut",
+    "extra_inputs",
+    "func",
+    "g",
+    "got",
+    "i0",
+    "i1",
+    "i2",
+    "i3",
+    "init",
+    "inits",
+    "inputs",
+    "j",
+    "k",
+    "kind",
+    "mask",
+    "module",
+    "n",
+    "name",
+    "net",
+    "out",
+    "p",
+    "pairs",
+    "param",
+    "parameters",
+    "path",
+    "pins",
+    "ports",
+    "ring",
+    "rng",
+    "row",
+    "rows",
+    "self",
+    "setUpClass",
+    "single_cell",
+    "synthesize",
+    "t",
+    "test_bad_inputs",
+    "test_cell_drives_constant",
+    "test_cell_drives_input_port",
+    "test_chunks",
+    "test_corrupted_netlist_is_caught",
+    "test_ctz8_all_words",
+    "test_empty_run",
+    "test_gates",
+    "test_loop",
+    "test_lut4",
+    "test_lut4_default_init",
+    "test_lut4_undefined_init",
+    "test_no_top",
+    "test_orientation",
+    "test_out_of_range",
+    "test_reference_covers_all_gates",
+    "test_ring_adder8_all_pairs",
+    "test_round_trip",
+    "test_self_loop",
+    "test_two_cells_one_net",
+    "test_unconnected_input",
+    "test_undefined_constant_input",
+    "test_undefined_constant_output",
+    "test_undriven_net",
+    "test_unknown_cell",
+    "title",
+    "top",
+    "truth_table",
+    "two_ports",
+    "types",
+    "u",
+    "v",
+    "values",
+    "vectors",
+    "victim",
+    "w",
+    "want",
+    "wide_module",
+    "width",
+    "write_netlist",
+    "x"
+   ]
+  },
+  {
+   "path": "tests_rtl/test_verify.py",
+   "bytes": 2242,
+   "sha256": "81e4fe17d0f628cca5dc10bf728e14427b3de0a110093d072d5ef54020d00f70",
+   "language": "python",
+   "functions": [
+    {
+     "name": "test_environment_matches_lock",
+     "args": [
+      "self"
+     ],
+     "line": 14
+    },
+    {
+     "name": "test_mutant_is_detected",
+     "args": [
+      "self"
+     ],
+     "line": 23
+    }
+   ],
+   "classes": [
+    {
+     "name": "VerifyPartsTest",
+     "line": 13
+    }
+   ],
+   "imports": [
+    "json",
+    "pathlib",
+    "tempfile",
+    "triada_rtl.gatesim",
+    "triada_rtl.toolchain",
+    "triada_rtl.verify",
+    "unittest"
+   ],
+   "identifiers": [
+    "VerifyPartsTest",
+    "env",
+    "expected",
+    "inputs",
+    "module",
+    "net",
+    "path",
+    "self",
+    "test_environment_matches_lock",
+    "test_mutant_is_detected",
+    "tmp"
+   ]
+  },
+  {
+   "path": "triada/__init__.py",
+   "bytes": 147,
+   "sha256": "c667faa303c57ed770cdeb046ef2999f8766526b486cdbc7baab4ea886b85b7e",
+   "language": "python",
+   "functions": [],
+   "classes": [],
+   "imports": [],
+   "identifiers": [
+    "__version__"
+   ]
+  },
+  {
+   "path": "triada/isa.py",
+   "bytes": 5120,
+   "sha256": "05d18961697235c2867ae9e332696e98cc77bcb1ea1e4519db3c419461ece03b",
+   "language": "python",
+   "functions": [
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "source"
+     ],
+     "line": 32
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "ring",
+      "max_steps"
+     ],
+     "line": 80
+    },
+    {
+     "name": "run",
+     "args": [
+      "self",
+      "program",
+      "data"
+     ],
+     "line": 84
+    }
+   ],
+   "classes": [
+    {
+     "name": "Instruction",
+     "line": 25
+    },
+    {
+     "name": "Program",
+     "line": 31
+    },
+    {
+     "name": "RunResult",
+     "line": 71
+    },
+    {
+     "name": "Machine",
+     "line": 79
+    }
+   ],
+   "imports": [
+    ".ring",
+    "dataclasses"
+   ],
+   "identifiers": [
+    "CONDS",
+    "Instruction",
+    "Machine",
+    "OPS",
+    "Program",
+    "RunResult",
+    "__all__",
+    "__init__",
+    "acc",
+    "add",
+    "answer",
+    "arg",
+    "args",
+    "code",
+    "ctz",
+    "data",
+    "ins",
+    "kind",
+    "limit",
+    "line",
+    "lineno",
+    "max_steps",
+    "mem",
+    "memory",
+    "name",
+    "neg",
+    "op",
+    "pc",
+    "program",
+    "raw",
+    "ring",
+    "rot",
+    "run",
+    "self",
+    "sign",
+    "size",
+    "source",
+    "status",
+    "steps",
+    "text"
+   ]
+  },
+  {
+   "path": "triada/lpd.py",
+   "bytes": 4984,
+   "sha256": "c9dfd38199c3c4b505cee16239296f190ac6fdb76045409b3f50c3f20249a818",
+   "language": "python",
+   "functions": [
+    {
+     "name": "verified",
+     "args": [
+      "self"
+     ],
+     "line": 38
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "K",
+      "seed",
+      "rns_n"
+     ],
+     "line": 45
+    },
+    {
+     "name": "_mul",
+     "args": [
+      "a",
+      "b",
+      "m",
+      "c"
+     ],
+     "line": 51
+    },
+    {
+     "name": "_pow",
+     "args": [
+      "self",
+      "a",
+      "e",
+      "m",
+      "c"
+     ],
+     "line": 55
+    },
+    {
+     "name": "is_prime",
+     "args": [
+      "self",
+      "n",
+      "c"
+     ],
+     "line": 66
+    },
+    {
+     "name": "_rho",
+     "args": [
+      "self",
+      "n",
+      "c"
+     ],
+     "line": 90
+    },
+    {
+     "name": "_factor",
+     "args": [
+      "self",
+      "n",
+      "c"
+     ],
+     "line": 121
+    },
+    {
+     "name": "center_check",
+     "args": [
+      "self",
+      "n",
+      "answer",
+      "spf"
+     ],
+     "line": 129
+    },
+    {
+     "name": "largest_proper_divisor",
+     "args": [
+      "self",
+      "n"
+     ],
+     "line": 136
+    }
+   ],
+   "classes": [
+    {
+     "name": "Counters",
+     "line": 22
+    },
+    {
+     "name": "Result",
+     "line": 29
+    },
+    {
+     "name": "Engine",
+     "line": 42
+    }
+   ],
+   "imports": [
+    ".rns",
+    ".sieve",
+    "dataclasses",
+    "math",
+    "random"
+   ],
+   "identifiers": [
+    "Counters",
+    "DOMAIN_LIMIT",
+    "Engine",
+    "K",
+    "MR_BASES",
+    "Result",
+    "_",
+    "__all__",
+    "__init__",
+    "_factor",
+    "_mul",
+    "_pow",
+    "_rho",
+    "a",
+    "answer",
+    "b",
+    "c",
+    "center_check",
+    "checks",
+    "counters",
+    "d",
+    "e",
+    "g",
+    "gcd",
+    "is_prime",
+    "k",
+    "largest_proper_divisor",
+    "m",
+    "mulmod",
+    "n",
+    "p",
+    "path",
+    "q",
+    "r",
+    "result",
+    "rho_restarts",
+    "rns_n",
+    "s",
+    "seed",
+    "self",
+    "shift",
+    "spf",
+    "step",
+    "verified",
+    "x",
+    "y",
+    "ys"
+   ]
+  },
+  {
+   "path": "triada/programs.py",
+   "bytes": 2831,
+   "sha256": "1057b519bda8a9aa4663bf809692b07fdddd588b406ea63d136a372eed1ea107",
+   "language": "python",
+   "functions": [
+    {
+     "name": "kilburn_data",
+     "args": [
+      "N",
+      "ring"
+     ],
+     "line": 106
+    },
+    {
+     "name": "figure8_data",
+     "args": [
+      "N",
+      "ring"
+     ],
+     "line": 113
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".ring"
+   ],
+   "identifiers": [
+    "FIGURE8_DIVISION",
+    "KILBURN_RING",
+    "N",
+    "__all__",
+    "figure8_data",
+    "kilburn_data",
+    "ring"
+   ]
+  },
+  {
+   "path": "triada/ring.py",
+   "bytes": 3660,
+   "sha256": "ae92256ae4e4f14434e7b0b28de597d2618a262df46e2960ec7063cfc7b213d6",
+   "language": "python",
+   "functions": [
+    {
+     "name": "fold",
+     "args": [
+      "x",
+      "k"
+     ],
+     "line": 74
+    },
+    {
+     "name": "nfold",
+     "args": [
+      "x",
+      "k"
+     ],
+     "line": 88
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "n",
+      "canonical_zero"
+     ],
+     "line": 16
+    },
+    {
+     "name": "norm",
+     "args": [
+      "self",
+      "x"
+     ],
+     "line": 24
+    },
+    {
+     "name": "add",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 30
+    },
+    {
+     "name": "neg",
+     "args": [
+      "self",
+      "a"
+     ],
+     "line": 36
+    },
+    {
+     "name": "sub",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 40
+    },
+    {
+     "name": "rot",
+     "args": [
+      "self",
+      "a",
+      "k"
+     ],
+     "line": 43
+    },
+    {
+     "name": "ctz",
+     "args": [
+      "self",
+      "a"
+     ],
+     "line": 49
+    },
+    {
+     "name": "is_negative",
+     "args": [
+      "self",
+      "a"
+     ],
+     "line": 56
+    },
+    {
+     "name": "encode",
+     "args": [
+      "self",
+      "v"
+     ],
+     "line": 59
+    },
+    {
+     "name": "decode",
+     "args": [
+      "self",
+      "a"
+     ],
+     "line": 65
+    },
+    {
+     "name": "residue",
+     "args": [
+      "self",
+      "a"
+     ],
+     "line": 69
+    }
+   ],
+   "classes": [
+    {
+     "name": "Ring",
+     "line": 13
+    }
+   ],
+   "imports": [],
+   "identifiers": [
+    "Ring",
+    "__all__",
+    "__init__",
+    "a",
+    "add",
+    "b",
+    "canonical_zero",
+    "ctz",
+    "decode",
+    "encode",
+    "fold",
+    "is_negative",
+    "k",
+    "limit",
+    "m",
+    "n",
+    "neg",
+    "nfold",
+    "norm",
+    "residue",
+    "rot",
+    "s",
+    "self",
+    "sign",
+    "sub",
+    "v",
+    "x"
+   ]
+  },
+  {
+   "path": "triada/rns.py",
+   "bytes": 2952,
+   "sha256": "d42c0b52270c1a7ddeacbca02c78453c013f216e7c56e51f190e6308fd63c38d",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_crt",
+     "args": [
+      "moduli"
+     ],
+     "line": 16
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "n",
+      "redundant"
+     ],
+     "line": 23
+    },
+    {
+     "name": "_pick_redundant",
+     "args": [
+      "self"
+     ],
+     "line": 33
+    },
+    {
+     "name": "to_rns",
+     "args": [
+      "self",
+      "x"
+     ],
+     "line": 41
+    },
+    {
+     "name": "from_rns",
+     "args": [
+      "self",
+      "r"
+     ],
+     "line": 46
+    },
+    {
+     "name": "add",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 50
+    },
+    {
+     "name": "sub",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 53
+    },
+    {
+     "name": "mul",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 56
+    },
+    {
+     "name": "consistent",
+     "args": [
+      "self",
+      "r"
+     ],
+     "line": 59
+    }
+   ],
+   "classes": [
+    {
+     "name": "RNS",
+     "line": 22
+    }
+   ],
+   "imports": [
+    "math"
+   ],
+   "identifiers": [
+    "RNS",
+    "__all__",
+    "__init__",
+    "_crt",
+    "_pick_redundant",
+    "a",
+    "add",
+    "b",
+    "consistent",
+    "from_rns",
+    "k",
+    "m",
+    "moduli",
+    "mul",
+    "n",
+    "q",
+    "r",
+    "redundant",
+    "ri",
+    "self",
+    "sub",
+    "to_rns",
+    "total",
+    "w",
+    "weights",
+    "x",
+    "y"
+   ]
+  },
+  {
+   "path": "triada/sieve.py",
+   "bytes": 4027,
+   "sha256": "ac3c1737e9f3518713b46b4aa55c6f66a7ba522b76d692a697b9ba770d5ce61b",
+   "language": "python",
+   "functions": [
+    {
+     "name": "primes_upto",
+     "args": [
+      "n"
+     ],
+     "line": 16
+    },
+    {
+     "name": "_prime_factors",
+     "args": [
+      "n"
+     ],
+     "line": 27
+    },
+    {
+     "name": "order_of_two",
+     "args": [
+      "p"
+     ],
+     "line": 39
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "K",
+      "prime_limit"
+     ],
+     "line": 57
+    },
+    {
+     "name": "residue",
+     "args": [
+      "N",
+      "key"
+     ],
+     "line": 79
+    },
+    {
+     "name": "divisors",
+     "args": [
+      "self",
+      "N"
+     ],
+     "line": 83
+    },
+    {
+     "name": "smallest_hit",
+     "args": [
+      "self",
+      "N"
+     ],
+     "line": 88
+    },
+    {
+     "name": "smallest_certain",
+     "args": [
+      "self",
+      "N"
+     ],
+     "line": 93
+    }
+   ],
+   "classes": [
+    {
+     "name": "FoldSieve",
+     "line": 50
+    }
+   ],
+   "imports": [
+    ".ring",
+    "math"
+   ],
+   "identifiers": [
+    "FoldSieve",
+    "K",
+    "N",
+    "__all__",
+    "__init__",
+    "_prime_factors",
+    "cache",
+    "covered",
+    "d",
+    "divisors",
+    "f",
+    "flags",
+    "hits",
+    "i",
+    "k",
+    "key",
+    "kind",
+    "limit",
+    "n",
+    "o",
+    "odd_primes",
+    "order_of_two",
+    "out",
+    "p",
+    "plan",
+    "prime_limit",
+    "primes_upto",
+    "ps",
+    "q",
+    "residue",
+    "residues",
+    "self",
+    "smallest_certain",
+    "smallest_hit"
+   ]
+  },
+  {
+   "path": "triada/timing.py",
+   "bytes": 1792,
+   "sha256": "433b340a3e0947d94f186ec2d6491094c31f2c66e7a2c4f9dfd8d4ec5fa3f9d1",
+   "language": "python",
+   "functions": [
+    {
+     "name": "nuclear_trigger_budget",
+     "args": [
+      "bit_s",
+      "word_bits",
+      "eights"
+     ],
+     "line": 33
+    },
+    {
+     "name": "beat_s",
+     "args": [
+      "self"
+     ],
+     "line": 16
+    },
+    {
+     "name": "instr_s",
+     "args": [
+      "self"
+     ],
+     "line": 20
+    },
+    {
+     "name": "time",
+     "args": [
+      "self",
+      "instructions"
+     ],
+     "line": 23
+    }
+   ],
+   "classes": [
+    {
+     "name": "Timing",
+     "line": 9
+    }
+   ],
+   "imports": [
+    "dataclasses"
+   ],
+   "identifiers": [
+    "RING_1948",
+    "RING_X1E6",
+    "SSEM_1948",
+    "TRIADA_X1E6",
+    "Timing",
+    "__all__",
+    "beat_s",
+    "beats_per_instr",
+    "bit_s",
+    "bits_per_beat",
+    "eights",
+    "instr_s",
+    "instructions",
+    "name",
+    "nuclear_trigger_budget",
+    "parts",
+    "period",
+    "self",
+    "time",
+    "word_bits"
+   ]
+  },
+  {
+   "path": "triada/verify.py",
+   "bytes": 20451,
+   "sha256": "bfbb8058fcb6209f2ebc735be6dffafd8a761b805163934cc421225fb337d394",
+   "language": "python",
+   "functions": [
+    {
+     "name": "num",
+     "args": [
+      "x",
+      "digits"
+     ],
+     "line": 40
+    },
+    {
+     "name": "dur",
+     "args": [
+      "seconds"
+     ],
+     "line": 47
+    },
+    {
+     "name": "_ctz_reference",
+     "args": [
+      "a",
+      "n"
+     ],
+     "line": 55
+    },
+    {
+     "name": "_spf_table",
+     "args": [
+      "limit"
+     ],
+     "line": 62
+    },
+    {
+     "name": "_lpd_trial",
+     "args": [
+      "n",
+      "primes"
+     ],
+     "line": 72
+    },
+    {
+     "name": "check_ring_n8",
+     "args": [
+      "ctx"
+     ],
+     "line": 84
+    },
+    {
+     "name": "check_ring_n16",
+     "args": [
+      "ctx"
+     ],
+     "line": 109
+    },
+    {
+     "name": "check_ring_n32",
+     "args": [
+      "ctx"
+     ],
+     "line": 123
+    },
+    {
+     "name": "check_fold_exhaustive",
+     "args": [
+      "ctx"
+     ],
+     "line": 147
+    },
+    {
+     "name": "check_fold_random",
+     "args": [
+      "ctx"
+     ],
+     "line": 158
+    },
+    {
+     "name": "check_rns_roundtrip",
+     "args": [
+      "ctx"
+     ],
+     "line": 169
+    },
+    {
+     "name": "check_rns_ops",
+     "args": [
+      "ctx"
+     ],
+     "line": 181
+    },
+    {
+     "name": "check_rrns",
+     "args": [
+      "ctx"
+     ],
+     "line": 211
+    },
+    {
+     "name": "check_sieve",
+     "args": [
+      "ctx"
+     ],
+     "line": 228
+    },
+    {
+     "name": "check_lpd_exhaustive",
+     "args": [
+      "ctx"
+     ],
+     "line": 249
+    },
+    {
+     "name": "check_lpd_random",
+     "args": [
+      "ctx"
+     ],
+     "line": 264
+    },
+    {
+     "name": "check_center_faults",
+     "args": [
+      "ctx"
+     ],
+     "line": 279
+    },
+    {
+     "name": "check_traps",
+     "args": [
+      "ctx"
+     ],
+     "line": 297
+    },
+    {
+     "name": "check_isa_regression",
+     "args": [
+      "ctx"
+     ],
+     "line": 320
+    },
+    {
+     "name": "check_isa_small",
+     "args": [
+      "ctx"
+     ],
+     "line": 340
+    },
+    {
+     "name": "check_timing",
+     "args": [
+      "ctx"
+     ],
+     "line": 358
+    },
+    {
+     "name": "write_report",
+     "args": [
+      "results",
+      "ctx",
+      "total_s"
+     ],
+     "line": 392
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 475
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".",
+    ".__version__",
+    ".isa",
+    ".lpd",
+    ".programs",
+    ".ring",
+    ".rns",
+    ".sieve",
+    ".timing",
+    "collections",
+    "datetime",
+    "math",
+    "pathlib",
+    "platform",
+    "random",
+    "sys",
+    "time"
+   ],
+   "identifiers": [
+    "CHECKS",
+    "EXPECTED_ISA",
+    "EXPECTED_SIEVE",
+    "K",
+    "PATHS",
+    "REPORT",
+    "ROOT",
+    "SEED",
+    "_",
+    "_ctz_reference",
+    "_lpd_trial",
+    "_spf_table",
+    "a",
+    "answer",
+    "b",
+    "bad",
+    "binary_missed",
+    "bit",
+    "cases",
+    "check",
+    "check_center_faults",
+    "check_fold_exhaustive",
+    "check_fold_random",
+    "check_isa_regression",
+    "check_isa_small",
+    "check_lpd_exhaustive",
+    "check_lpd_random",
+    "check_ring_n16",
+    "check_ring_n32",
+    "check_ring_n8",
+    "check_rns_ops",
+    "check_rns_roundtrip",
+    "check_rrns",
+    "check_sieve",
+    "check_timing",
+    "check_traps",
+    "checks",
+    "ctx",
+    "cyc",
+    "d",
+    "details",
+    "digits",
+    "dur",
+    "engine",
+    "ex",
+    "ex_total",
+    "expected",
+    "f",
+    "f8",
+    "f8_steps",
+    "flip_answer",
+    "got",
+    "hi",
+    "i",
+    "j",
+    "k",
+    "kil",
+    "kil_steps",
+    "kind",
+    "lim",
+    "limit",
+    "lines",
+    "lo",
+    "m",
+    "machine",
+    "main",
+    "mark",
+    "modulus",
+    "n",
+    "naive",
+    "neg",
+    "note",
+    "num",
+    "odd_below",
+    "ok",
+    "orig",
+    "out",
+    "overflow",
+    "p",
+    "path",
+    "paths",
+    "primes",
+    "r",
+    "ra",
+    "raw",
+    "rb",
+    "res",
+    "results",
+    "rnd",
+    "rnd_total",
+    "rng",
+    "rows",
+    "s",
+    "scale",
+    "seconds",
+    "spf",
+    "started",
+    "steps",
+    "t",
+    "t0",
+    "title",
+    "total_s",
+    "unit",
+    "v",
+    "want",
+    "want_count",
+    "want_first",
+    "write_report",
+    "x",
+    "y"
+   ]
+  },
+  {
+   "path": "triada_rtl/__init__.py",
+   "bytes": 152,
+   "sha256": "90caa512c95e930a4b3ef4cb942d57de5036b1b4808bd904b835a1e49d34f089",
+   "language": "python",
+   "functions": [],
+   "classes": [],
+   "imports": [],
+   "identifiers": [
+    "__version__"
+   ]
+  },
+  {
+   "path": "triada_rtl/blocks.py",
+   "bytes": 10792,
+   "sha256": "e565c4182621b5e846b9d0c769b7263a8bd5cdc8eed0eca63955dad8617b7ff2",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_sum_tree",
+     "args": [
+      "values"
+     ],
+     "line": 22
+    },
+    {
+     "name": "_reduce",
+     "args": [
+      "value",
+      "bound",
+      "modulus"
+     ],
+     "line": 32
+    },
+    {
+     "name": "fold_expr",
+     "args": [
+      "x",
+      "width",
+      "k"
+     ],
+     "line": 40
+    },
+    {
+     "name": "nfold_expr",
+     "args": [
+      "x",
+      "width",
+      "k"
+     ],
+     "line": 56
+    },
+    {
+     "name": "residue_expr",
+     "args": [
+      "x",
+      "width",
+      "modulus"
+     ],
+     "line": 74
+    },
+    {
+     "name": "_residue_width",
+     "args": [
+      "modulus"
+     ],
+     "line": 85
+    },
+    {
+     "name": "_divisible_expr",
+     "args": [
+      "r",
+      "p"
+     ],
+     "line": 89
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "n",
+      "canonical_zero"
+     ],
+     "line": 99
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 103
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "n",
+      "canonical_zero"
+     ],
+     "line": 116
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 120
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "n",
+      "canonical_zero"
+     ],
+     "line": 132
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 136
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "n"
+     ],
+     "line": 151
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 155
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "width",
+      "k"
+     ],
+     "line": 167
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 171
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "width",
+      "k"
+     ],
+     "line": 180
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 184
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "width",
+      "ks"
+     ],
+     "line": 193
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 201
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "width",
+      "n"
+     ],
+     "line": 212
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 216
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "K",
+      "width"
+     ],
+     "line": 226
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 236
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "width",
+      "n"
+     ],
+     "line": 257
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 264
+    }
+   ],
+   "classes": [
+    {
+     "name": "RingAdder",
+     "line": 96
+    },
+    {
+     "name": "Negator",
+     "line": 113
+    },
+    {
+     "name": "Rotator",
+     "line": 129
+    },
+    {
+     "name": "Ctz",
+     "line": 148
+    },
+    {
+     "name": "Fold",
+     "line": 164
+    },
+    {
+     "name": "NFold",
+     "line": 177
+    },
+    {
+     "name": "FoldBank",
+     "line": 190
+    },
+    {
+     "name": "ToRNS",
+     "line": 209
+    },
+    {
+     "name": "FoldSieve",
+     "line": 223
+    },
+    {
+     "name": "CenterCheck",
+     "line": 254
+    }
+   ],
+   "imports": [
+    "amaranth.hdl",
+    "amaranth.lib",
+    "amaranth.lib.wiring",
+    "triada.rns",
+    "triada.sieve"
+   ],
+   "identifiers": [
+    "CenterCheck",
+    "Ctz",
+    "Fold",
+    "FoldBank",
+    "FoldSieve",
+    "K",
+    "NFold",
+    "Negator",
+    "RingAdder",
+    "Rotator",
+    "ToRNS",
+    "__all__",
+    "__init__",
+    "_divisible_expr",
+    "_reduce",
+    "_residue_width",
+    "_sum_tree",
+    "b",
+    "bound",
+    "canonical_zero",
+    "chunk",
+    "chunk_max",
+    "chunks",
+    "elaborate",
+    "expr",
+    "flags",
+    "fold_expr",
+    "high",
+    "i",
+    "idx",
+    "inverted",
+    "j",
+    "k",
+    "kind",
+    "ks",
+    "m",
+    "mask",
+    "members",
+    "mod",
+    "modulus",
+    "n",
+    "neg",
+    "neg_max",
+    "nfold_expr",
+    "offset",
+    "p",
+    "platform",
+    "pos",
+    "pos_max",
+    "product",
+    "r",
+    "ra",
+    "residue_expr",
+    "residues",
+    "result",
+    "rn",
+    "rotated",
+    "rs",
+    "s",
+    "self",
+    "size",
+    "smallest",
+    "stage",
+    "t",
+    "total",
+    "value",
+    "values",
+    "w",
+    "weights",
+    "width",
+    "wrapped",
+    "x"
+   ]
+  },
+  {
+   "path": "triada_rtl/cases.py",
+   "bytes": 9829,
+   "sha256": "9a9e732d7371388cf58891628a047ed5002427954149e49792c343c0d6d78dee",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_columns",
+     "args": [
+      "rows",
+      "names"
+     ],
+     "line": 23
+    },
+    {
+     "name": "_near_multiples",
+     "args": [
+      "rng",
+      "m",
+      "count"
+     ],
+     "line": 27
+    },
+    {
+     "name": "ring_adder32",
+     "args": [
+      "rng"
+     ],
+     "line": 36
+    },
+    {
+     "name": "negator32",
+     "args": [
+      "rng"
+     ],
+     "line": 45
+    },
+    {
+     "name": "rotator32",
+     "args": [
+      "rng"
+     ],
+     "line": 53
+    },
+    {
+     "name": "ctz32",
+     "args": [
+      "rng"
+     ],
+     "line": 61
+    },
+    {
+     "name": "_fold_values",
+     "args": [
+      "rng",
+      "m"
+     ],
+     "line": 70
+    },
+    {
+     "name": "fold32_k16",
+     "args": [
+      "rng"
+     ],
+     "line": 75
+    },
+    {
+     "name": "nfold32_k16",
+     "args": [
+      "rng"
+     ],
+     "line": 81
+    },
+    {
+     "name": "to_rns32",
+     "args": [
+      "rng"
+     ],
+     "line": 87
+    },
+    {
+     "name": "covered_primes",
+     "args": [
+      "K",
+      "limit"
+     ],
+     "line": 98
+    },
+    {
+     "name": "sieve_comparator_values",
+     "args": [
+      "plan"
+     ],
+     "line": 112
+    },
+    {
+     "name": "fold_sieve32",
+     "args": [
+      "rng"
+     ],
+     "line": 141
+    },
+    {
+     "name": "center_check32",
+     "args": [
+      "rng"
+     ],
+     "line": 161
+    }
+   ],
+   "classes": [],
+   "imports": [
+    "triada.lpd",
+    "triada.ring",
+    "triada.rns",
+    "triada.sieve"
+   ],
+   "identifiers": [
+    "CASES",
+    "EDGES",
+    "K",
+    "M32",
+    "_",
+    "__all__",
+    "_columns",
+    "_fold_values",
+    "_near_multiples",
+    "a",
+    "b",
+    "binary",
+    "center_check32",
+    "certain",
+    "channels",
+    "count",
+    "covered",
+    "covered_primes",
+    "ctz32",
+    "engine",
+    "expected",
+    "first",
+    "first_uncovered",
+    "flags",
+    "fold32_k16",
+    "fold_sieve32",
+    "found",
+    "hits",
+    "i",
+    "j",
+    "k",
+    "kind",
+    "layers",
+    "limit",
+    "m",
+    "model",
+    "n",
+    "name",
+    "names",
+    "negator32",
+    "nfold32_k16",
+    "ok",
+    "out",
+    "p",
+    "plan",
+    "primes",
+    "q",
+    "r",
+    "res",
+    "residues",
+    "ring",
+    "ring_adder32",
+    "rng",
+    "rotator32",
+    "row",
+    "rows",
+    "s",
+    "sieve_comparator_values",
+    "smallest",
+    "t",
+    "to_rns32",
+    "v",
+    "values",
+    "w",
+    "want",
+    "weights",
+    "x"
+   ]
+  },
+  {
+   "path": "triada_rtl/center_proof.py",
+   "bytes": 9878,
+   "sha256": "a74af7834706b708f2e0800aaef98acc79bdf6efa7fdc77a954458b7ff906d2c",
+   "language": "python",
+   "functions": [
+    {
+     "name": "esc",
+     "args": [
+      "name"
+     ],
+     "line": 36
+    },
+    {
+     "name": "variant",
+     "args": [
+      "cut_wires",
+      "stem"
+     ],
+     "line": 41
+    },
+    {
+     "name": "_header",
+     "args": [
+      "ports"
+     ],
+     "line": 51
+    },
+    {
+     "name": "spec_drivers",
+     "args": [
+      "ports",
+      "wrong"
+     ],
+     "line": 56
+    },
+    {
+     "name": "spec_consumers",
+     "args": [
+      "ports",
+      "wrong"
+     ],
+     "line": 72
+    },
+    {
+     "name": "prove",
+     "args": [
+      "stem",
+      "spec_text",
+      "ports",
+      "only",
+      "timeout_s",
+      "label"
+     ],
+     "line": 93
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 110
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".formal",
+    ".toolchain",
+    "shutil",
+    "sys",
+    "time"
+   ],
+   "identifiers": [
+    "ARTIFACT",
+    "CUT",
+    "MODULI",
+    "NAME",
+    "PROD_WIDTH",
+    "REPORT",
+    "_",
+    "_header",
+    "a",
+    "b",
+    "controls_ok",
+    "cut_wires",
+    "d",
+    "decl",
+    "drv",
+    "esc",
+    "i",
+    "k",
+    "kind",
+    "label",
+    "lines",
+    "m",
+    "main",
+    "mm",
+    "name",
+    "only",
+    "outs",
+    "p",
+    "pairs",
+    "ports",
+    "prove",
+    "proved",
+    "r",
+    "residues",
+    "rn",
+    "rows",
+    "runs",
+    "script",
+    "spec_consumers",
+    "spec_drivers",
+    "spec_text",
+    "src",
+    "stem",
+    "t0",
+    "text",
+    "timeout_s",
+    "use",
+    "variant",
+    "w",
+    "want",
+    "wrong"
+   ]
+  },
+  {
+   "path": "triada_rtl/core.py",
+   "bytes": 8447,
+   "sha256": "c9f2367d368265ffcb78c3ebe8ade648a6684d91d8b25cfde03131bf6eeb7d09",
+   "language": "python",
+   "functions": [
+    {
+     "name": "assemble",
+     "args": [
+      "program",
+      "cells"
+     ],
+     "line": 56
+    },
+    {
+     "name": "address",
+     "args": [
+      "self",
+      "name"
+     ],
+     "line": 45
+    },
+    {
+     "name": "memory",
+     "args": [
+      "self",
+      "data"
+     ],
+     "line": 48
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "image",
+      "canonical_zero"
+     ],
+     "line": 85
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 96
+    }
+   ],
+   "classes": [
+    {
+     "name": "Image",
+     "line": 37
+    },
+    {
+     "name": "Core",
+     "line": 84
+    }
+   ],
+   "imports": [
+    ".blocks",
+    "amaranth.hdl",
+    "amaranth.lib",
+    "amaranth.lib.memory",
+    "amaranth.lib.wiring",
+    "dataclasses",
+    "triada.isa"
+   ],
+   "identifiers": [
+    "ARG_BITS",
+    "CONDS",
+    "Core",
+    "Image",
+    "MAX_FOLD_K",
+    "OPCODES",
+    "WORD",
+    "__all__",
+    "__init__",
+    "active",
+    "add",
+    "addr",
+    "address",
+    "arg",
+    "assemble",
+    "canonical_zero",
+    "cells",
+    "cond",
+    "ctz",
+    "data",
+    "elaborate",
+    "execute",
+    "fetch",
+    "fold_ks",
+    "folded",
+    "image",
+    "img",
+    "in_range",
+    "ins",
+    "k",
+    "m",
+    "memory",
+    "name",
+    "names",
+    "neg",
+    "nfold_ks",
+    "op",
+    "operand",
+    "peek",
+    "platform",
+    "program",
+    "ram",
+    "rom",
+    "rot",
+    "self",
+    "unknown",
+    "value",
+    "words",
+    "write"
+   ]
+  },
+  {
+   "path": "triada_rtl/core_verify.py",
+   "bytes": 23404,
+   "sha256": "57e96fb67c3a0c6fbc576406863634ca6cbcd4d50503778d28bf16b24cf967ce",
+   "language": "python",
+   "functions": [
+    {
+     "name": "num",
+     "args": [
+      "x"
+     ],
+     "line": 40
+    },
+    {
+     "name": "compare",
+     "args": [
+      "program",
+      "cases",
+      "outcomes",
+      "canonical_zero",
+      "cells"
+     ],
+     "line": 44
+    },
+    {
+     "name": "_check",
+     "args": [
+      "program",
+      "cases",
+      "canonical_zero",
+      "image"
+     ],
+     "line": 66
+    },
+    {
+     "name": "random_program",
+     "args": [
+      "rng"
+     ],
+     "line": 74
+    },
+    {
+     "name": "all_ops_program",
+     "args": [],
+     "line": 99
+    },
+    {
+     "name": "check_kilburn_all",
+     "args": [
+      "state"
+     ],
+     "line": 121
+    },
+    {
+     "name": "check_figure8_all",
+     "args": [
+      "state"
+     ],
+     "line": 127
+    },
+    {
+     "name": "_research",
+     "args": [
+      "program",
+      "make",
+      "table"
+     ],
+     "line": 133
+    },
+    {
+     "name": "check_figure8_research",
+     "args": [
+      "state"
+     ],
+     "line": 145
+    },
+    {
+     "name": "check_kilburn_research",
+     "args": [
+      "state"
+     ],
+     "line": 149
+    },
+    {
+     "name": "check_lockstep",
+     "args": [
+      "state"
+     ],
+     "line": 153
+    },
+    {
+     "name": "check_random_programs",
+     "args": [
+      "state"
+     ],
+     "line": 167
+    },
+    {
+     "name": "check_negative_zero_trap",
+     "args": [
+      "state"
+     ],
+     "line": 189
+    },
+    {
+     "name": "check_fault",
+     "args": [
+      "state"
+     ],
+     "line": 203
+    },
+    {
+     "name": "controls",
+     "args": [
+      "state"
+     ],
+     "line": 222
+    },
+    {
+     "name": "synthesis",
+     "args": [],
+     "line": 246
+    },
+    {
+     "name": "run_netlist",
+     "args": [
+      "net",
+      "image",
+      "datas",
+      "limit"
+     ],
+     "line": 262
+    },
+    {
+     "name": "netlist_datasets",
+     "args": [
+      "rng"
+     ],
+     "line": 288
+    },
+    {
+     "name": "check_netlists",
+     "args": [
+      "synth",
+      "rng"
+     ],
+     "line": 298
+    },
+    {
+     "name": "write_report",
+     "args": [
+      "results",
+      "found",
+      "synth",
+      "total_s",
+      "long_mode",
+      "nets"
+     ],
+     "line": 334
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 406
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".core",
+    ".coresim",
+    ".seqsim",
+    ".synth",
+    ".toolchain",
+    "amaranth",
+    "platform",
+    "random",
+    "sys",
+    "time",
+    "triada.isa",
+    "triada.programs",
+    "triada.ring"
+   ],
+   "identifiers": [
+    "CHECKS",
+    "CORE_RTL",
+    "FIGURE8",
+    "FIGURE8_STEPS",
+    "FOLD_KS",
+    "KILBURN",
+    "KILBURN_STEPS",
+    "LONG",
+    "N",
+    "REPORT",
+    "RING",
+    "SEED",
+    "SPECIALS",
+    "_",
+    "_check",
+    "_research",
+    "acc",
+    "acc0",
+    "after",
+    "all_ops_program",
+    "allops",
+    "answer",
+    "arg",
+    "b",
+    "bad",
+    "bad_lines",
+    "before",
+    "broken",
+    "c",
+    "canonical_zero",
+    "case",
+    "cases",
+    "cells",
+    "check_fault",
+    "check_figure8_all",
+    "check_figure8_research",
+    "check_kilburn_all",
+    "check_kilburn_research",
+    "check_lockstep",
+    "check_negative_zero_trap",
+    "check_netlists",
+    "check_random_programs",
+    "compare",
+    "control",
+    "controls",
+    "count",
+    "cy",
+    "cycles",
+    "d",
+    "data",
+    "datas",
+    "detail",
+    "e",
+    "expected",
+    "extra",
+    "f",
+    "failed",
+    "ffs",
+    "flops",
+    "fn",
+    "found",
+    "g",
+    "got",
+    "h",
+    "hits",
+    "i",
+    "image",
+    "ins",
+    "k",
+    "kind",
+    "label",
+    "lane",
+    "lanes",
+    "length",
+    "limit",
+    "lines",
+    "long_mode",
+    "m",
+    "main",
+    "make",
+    "mark",
+    "memory",
+    "mems",
+    "missing",
+    "n",
+    "name",
+    "names",
+    "net",
+    "net_bad",
+    "net_control",
+    "netlist_datasets",
+    "nets",
+    "num",
+    "o",
+    "ok",
+    "op",
+    "ops",
+    "other",
+    "out",
+    "outcomes",
+    "program",
+    "programs",
+    "q",
+    "r",
+    "random_program",
+    "ref_acc",
+    "ref_mem",
+    "rest",
+    "results",
+    "rng",
+    "rows",
+    "run_netlist",
+    "runs",
+    "s",
+    "seconds",
+    "source",
+    "state",
+    "status",
+    "statuses",
+    "steps",
+    "sums",
+    "synth",
+    "synthesis",
+    "t",
+    "t0",
+    "table",
+    "title",
+    "total",
+    "total_bad",
+    "total_cases",
+    "total_cmp",
+    "total_cycles",
+    "total_s",
+    "v",
+    "values",
+    "w",
+    "what",
+    "with_zero",
+    "words",
+    "write_report",
+    "x",
+    "z"
+   ]
+  },
+  {
+   "path": "triada_rtl/coresim.py",
+   "bytes": 3775,
+   "sha256": "3f6a3cc972041f5e88297c4beba22fc39a670449bc3e53269bdd6039100e4355",
+   "language": "python",
+   "functions": [
+    {
+     "name": "image_for",
+     "args": [
+      "program",
+      "cases",
+      "cells"
+     ],
+     "line": 37
+    },
+    {
+     "name": "run_core",
+     "args": [
+      "program",
+      "cases",
+      "canonical_zero",
+      "cells",
+      "image"
+     ],
+     "line": 44
+    },
+    {
+     "name": "reference",
+     "args": [
+      "program",
+      "data",
+      "steps",
+      "canonical_zero",
+      "cells"
+     ],
+     "line": 89
+    },
+    {
+     "name": "read_memory",
+     "args": [
+      "ctx"
+     ],
+     "line": 50
+    },
+    {
+     "name": "bench",
+     "args": [
+      "ctx"
+     ],
+     "line": 57
+    }
+   ],
+   "classes": [
+    {
+     "name": "Case",
+     "line": 22
+    },
+    {
+     "name": "Outcome",
+     "line": 29
+    }
+   ],
+   "imports": [
+    ".core",
+    "amaranth.sim",
+    "dataclasses",
+    "triada.isa",
+    "triada.ring"
+   ],
+   "identifiers": [
+    "Case",
+    "Outcome",
+    "__all__",
+    "acc",
+    "bench",
+    "canonical_zero",
+    "case",
+    "cases",
+    "cells",
+    "checkpoints",
+    "ctx",
+    "data",
+    "dut",
+    "i",
+    "image",
+    "image_for",
+    "limit",
+    "marks",
+    "memory",
+    "name",
+    "names",
+    "outcomes",
+    "program",
+    "r",
+    "read_memory",
+    "reference",
+    "run_core",
+    "sim",
+    "snapshots",
+    "status",
+    "steps",
+    "t",
+    "value"
+   ]
+  },
+  {
+   "path": "triada_rtl/exhaustive.py",
+   "bytes": 9590,
+   "sha256": "65606351e317f8bfd7b622a7227efc973aadb526e3019de4b1a508509330bc62",
+   "language": "python",
+   "functions": [
+    {
+     "name": "lowered",
+     "args": [
+      "name",
+      "component"
+     ],
+     "line": 38
+    },
+    {
+     "name": "_low_columns",
+     "args": [],
+     "line": 46
+    },
+    {
+     "name": "_residue_masks",
+     "args": [
+      "m",
+      "width"
+     ],
+     "line": 59
+    },
+    {
+     "name": "_multiples_mask",
+     "args": [
+      "p"
+     ],
+     "line": 70
+    },
+    {
+     "name": "_evaluate",
+     "args": [
+      "net",
+      "columns"
+     ],
+     "line": 77
+    },
+    {
+     "name": "check",
+     "args": [
+      "net",
+      "in_port",
+      "out_port",
+      "width",
+      "expected",
+      "flip_cell"
+     ],
+     "line": 85
+    },
+    {
+     "name": "run_job",
+     "args": [
+      "job"
+     ],
+     "line": 119
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 148
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".blocks",
+    ".gatesim",
+    ".sieve_proof",
+    ".toolchain",
+    "concurrent.futures",
+    "copy",
+    "json",
+    "os",
+    "sys",
+    "time",
+    "triada.sieve"
+   ],
+   "identifiers": [
+    "CHUNK",
+    "DEFAULT",
+    "L",
+    "LOG2",
+    "MASK",
+    "REPORT",
+    "_evaluate",
+    "_low_columns",
+    "_multiples_mask",
+    "_residue_masks",
+    "args",
+    "bad",
+    "base",
+    "bit",
+    "block",
+    "cells",
+    "check",
+    "checked",
+    "checks",
+    "cols",
+    "columns",
+    "component",
+    "control_ok",
+    "controls",
+    "count",
+    "cyc",
+    "diff",
+    "expected",
+    "flip",
+    "flip_cell",
+    "got",
+    "i",
+    "in_bits",
+    "in_port",
+    "init",
+    "ins",
+    "j",
+    "job",
+    "jobs",
+    "k",
+    "kind",
+    "lines",
+    "low",
+    "lowered",
+    "m",
+    "main",
+    "masks",
+    "mode",
+    "modulus",
+    "mult",
+    "n",
+    "name",
+    "names",
+    "net",
+    "nets",
+    "ok",
+    "out",
+    "out_bits",
+    "out_port",
+    "p",
+    "pattern",
+    "period",
+    "plan",
+    "pool",
+    "q",
+    "r",
+    "rows",
+    "run_job",
+    "start",
+    "t",
+    "t0",
+    "v",
+    "valid",
+    "want",
+    "width",
+    "width_out",
+    "workers"
+   ]
+  },
+  {
+   "path": "triada_rtl/formal.py",
+   "bytes": 15160,
+   "sha256": "362d271ac6b093dd94eda1dd9c8e021e98a12a68b291cca4fe9eb9c0437e3fef",
+   "language": "python",
+   "functions": [
+    {
+     "name": "sieve_cover",
+     "args": [
+      "K",
+      "limit"
+     ],
+     "line": 102
+    },
+    {
+     "name": "_sieve_spec",
+     "args": [
+      "K"
+     ],
+     "line": 117
+    },
+    {
+     "name": "spec_verilog",
+     "args": [
+      "name"
+     ],
+     "line": 140
+    },
+    {
+     "name": "_ports_json",
+     "args": [
+      "path",
+      "module"
+     ],
+     "line": 147
+    },
+    {
+     "name": "_ports_rtl",
+     "args": [
+      "stem",
+      "name"
+     ],
+     "line": 153
+    },
+    {
+     "name": "_targets",
+     "args": [
+      "name",
+      "ports"
+     ],
+     "line": 162
+    },
+    {
+     "name": "_counterexample",
+     "args": [
+      "log"
+     ],
+     "line": 175
+    },
+    {
+     "name": "_classify",
+     "args": [
+      "code",
+      "log",
+      "expected"
+     ],
+     "line": 184
+    },
+    {
+     "name": "_run",
+     "args": [
+      "script",
+      "expected",
+      "timeout_s",
+      "log_name"
+     ],
+     "line": 200
+    },
+    {
+     "name": "_error",
+     "args": [
+      "detail"
+     ],
+     "line": 216
+    },
+    {
+     "name": "_miter",
+     "args": [
+      "gold",
+      "gate",
+      "pairs"
+     ],
+     "line": 220
+    },
+    {
+     "name": "prove_text",
+     "args": [
+      "name",
+      "spec_text",
+      "timeout_s",
+      "stem"
+     ],
+     "line": 227
+    },
+    {
+     "name": "prove_spec",
+     "args": [
+      "name",
+      "timeout_s",
+      "stem"
+     ],
+     "line": 239
+    },
+    {
+     "name": "_ice40_models",
+     "args": [],
+     "line": 253
+    },
+    {
+     "name": "prove_netlist",
+     "args": [
+      "name",
+      "kind",
+      "timeout_s",
+      "stem"
+     ],
+     "line": 276
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".toolchain",
+    "json",
+    "os",
+    "pathlib",
+    "re",
+    "time",
+    "triada.sieve",
+    "yowasp_yosys"
+   ],
+   "identifiers": [
+    "ICE40_MODELS",
+    "K",
+    "SPECS",
+    "_",
+    "_FAIL",
+    "_SIMPLE",
+    "_SPLIT_BITS",
+    "_SUCCESS",
+    "__all__",
+    "_classify",
+    "_counterexample",
+    "_error",
+    "_ice40_models",
+    "_miter",
+    "_ports_json",
+    "_ports_rtl",
+    "_run",
+    "_sieve_spec",
+    "_targets",
+    "a",
+    "b",
+    "cell",
+    "certain",
+    "choice",
+    "code",
+    "covered",
+    "d",
+    "detail",
+    "direction",
+    "done",
+    "eq",
+    "err",
+    "errors",
+    "expected",
+    "first_gap",
+    "flags",
+    "found",
+    "gate",
+    "gold",
+    "i",
+    "index",
+    "k",
+    "kind",
+    "limit",
+    "line",
+    "lines",
+    "log",
+    "log_name",
+    "log_path",
+    "module",
+    "name",
+    "net_ports",
+    "note",
+    "odd",
+    "out",
+    "p",
+    "pairs",
+    "partial",
+    "parts",
+    "path",
+    "plan",
+    "port",
+    "ports",
+    "prove_netlist",
+    "prove_spec",
+    "prove_text",
+    "result",
+    "rows",
+    "script",
+    "shown",
+    "sieve_cover",
+    "sig",
+    "source",
+    "spec_text",
+    "spec_verilog",
+    "split",
+    "start",
+    "status",
+    "stem",
+    "t0",
+    "text",
+    "timeout_s",
+    "tmp",
+    "trap",
+    "value",
+    "width"
+   ]
+  },
+  {
+   "path": "triada_rtl/gatesim.py",
+   "bytes": 8721,
+   "sha256": "43008957e6f73e3b0042970dc2101396bfe27ed0a0c22141d9c658565cd6bdfa",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_param",
+     "args": [
+      "value"
+     ],
+     "line": 43
+    },
+    {
+     "name": "_lut4",
+     "args": [
+      "m",
+      "init",
+      "i0",
+      "i1",
+      "i2",
+      "i3"
+     ],
+     "line": 51
+    },
+    {
+     "name": "_pack",
+     "args": [
+      "values",
+      "width"
+     ],
+     "line": 60
+    },
+    {
+     "name": "_unpack",
+     "args": [
+      "columns",
+      "count"
+     ],
+     "line": 68
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "path",
+      "top"
+     ],
+     "line": 76
+    },
+    {
+     "name": "_order",
+     "args": [
+      "cells"
+     ],
+     "line": 113
+    },
+    {
+     "name": "run",
+     "args": [
+      "self",
+      "vectors"
+     ],
+     "line": 136
+    },
+    {
+     "name": "_run_chunk",
+     "args": [
+      "self",
+      "vectors"
+     ],
+     "line": 151
+    },
+    {
+     "name": "value",
+     "args": [
+      "net"
+     ],
+     "line": 159
+    }
+   ],
+   "classes": [
+    {
+     "name": "Netlist",
+     "line": 73
+    }
+   ],
+   "imports": [
+    "collections",
+    "json",
+    "pathlib"
+   ],
+   "identifiers": [
+    "CHUNK",
+    "Netlist",
+    "_",
+    "_GATES",
+    "_OUTPUT",
+    "_SKIP",
+    "__all__",
+    "__init__",
+    "_lut4",
+    "_order",
+    "_pack",
+    "_param",
+    "_run_chunk",
+    "_unpack",
+    "args",
+    "bits",
+    "c",
+    "cell",
+    "cells",
+    "column",
+    "columns",
+    "conns",
+    "count",
+    "d",
+    "data",
+    "driver",
+    "half",
+    "i",
+    "i0",
+    "i1",
+    "i2",
+    "i3",
+    "init",
+    "input_nets",
+    "ins",
+    "j",
+    "kind",
+    "lengths",
+    "m",
+    "missing",
+    "mod",
+    "module",
+    "modules",
+    "name",
+    "net",
+    "nets",
+    "order",
+    "out",
+    "p",
+    "part",
+    "path",
+    "pins",
+    "port",
+    "r",
+    "result",
+    "rows",
+    "run",
+    "sel",
+    "self",
+    "start",
+    "t",
+    "text",
+    "top",
+    "tops",
+    "users",
+    "v",
+    "value",
+    "values",
+    "vectors",
+    "w",
+    "waiting",
+    "width"
+   ]
+  },
+  {
+   "path": "triada_rtl/netlist_cec.py",
+   "bytes": 3540,
+   "sha256": "e7df775ed60dc21368199ad12f592ff99eae6d3f936cfc51e6d9761b90a4ff4e",
+   "language": "python",
+   "functions": [
+    {
+     "name": "main",
+     "args": [],
+     "line": 23
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".formal",
+    ".toolchain",
+    "pathlib",
+    "shutil",
+    "sys",
+    "time"
+   ],
+   "identifiers": [
+    "F1_BUILD",
+    "REPORT",
+    "kind",
+    "limit",
+    "lines",
+    "main",
+    "r",
+    "script",
+    "t0"
+   ]
+  },
+  {
+   "path": "triada_rtl/pnr.py",
+   "bytes": 8150,
+   "sha256": "6ee5d5da8bc5e623f556d7824fe87213a7746873892608e978d4897258223af1",
+   "language": "python",
+   "functions": [
+    {
+     "name": "run_nextpnr",
+     "args": [
+      "args",
+      "timeout"
+     ],
+     "line": 36
+    },
+    {
+     "name": "place",
+     "args": [
+      "name",
+      "src"
+     ],
+     "line": 58
+    },
+    {
+     "name": "summarize",
+     "args": [
+      "r"
+     ],
+     "line": 77
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 100
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".toolchain",
+    "concurrent.futures",
+    "json",
+    "os",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "sys",
+    "tempfile",
+    "time"
+   ],
+   "identifiers": [
+    "BLOCKS",
+    "DATA",
+    "DEVICE",
+    "F1_BUILD",
+    "PACKAGE",
+    "PNR",
+    "REPORT",
+    "SEED",
+    "args",
+    "c",
+    "cand",
+    "clk",
+    "code",
+    "cp",
+    "env",
+    "err",
+    "exe",
+    "fmax",
+    "io",
+    "jobs",
+    "k",
+    "lc",
+    "lines",
+    "log",
+    "logic",
+    "main",
+    "n",
+    "name",
+    "out",
+    "path",
+    "place",
+    "pool",
+    "proc",
+    "r",
+    "rep",
+    "result",
+    "results",
+    "route",
+    "rows",
+    "run_nextpnr",
+    "s",
+    "seg",
+    "src",
+    "summarize",
+    "t0",
+    "tail",
+    "timeout",
+    "tmp",
+    "total",
+    "util",
+    "v",
+    "want",
+    "workers",
+    "worst"
+   ]
+  },
+  {
+   "path": "triada_rtl/redundancy.py",
+   "bytes": 8957,
+   "sha256": "1ea80a48af8c931bc5d6d04ca832a26b7c5528cf3606198e87002a33c38305ad",
+   "language": "python",
+   "functions": [
+    {
+     "name": "picks_f1",
+     "args": [
+      "net"
+     ],
+     "line": 33
+    },
+    {
+     "name": "plan",
+     "args": [
+      "net",
+      "index"
+     ],
+     "line": 40
+    },
+    {
+     "name": "_low_columns",
+     "args": [],
+     "line": 67
+    },
+    {
+     "name": "_eval",
+     "args": [
+      "net",
+      "order",
+      "nets"
+     ],
+     "line": 78
+    },
+    {
+     "name": "scan",
+     "args": [
+      "args"
+     ],
+     "line": 85
+    },
+    {
+     "name": "screen",
+     "args": [
+      "net",
+      "path",
+      "index",
+      "count"
+     ],
+     "line": 111
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 122
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".gatesim",
+    ".toolchain",
+    "collections",
+    "concurrent.futures",
+    "json",
+    "os",
+    "random",
+    "sys",
+    "time"
+   ],
+   "identifiers": [
+    "CHUNK",
+    "DEFAULT",
+    "LOG2",
+    "MASK",
+    "MUTANTS",
+    "REPORT",
+    "SEED",
+    "_",
+    "_eval",
+    "_low_columns",
+    "a",
+    "acc",
+    "args",
+    "b",
+    "bad",
+    "base",
+    "bases",
+    "before",
+    "bit",
+    "bits",
+    "block",
+    "c",
+    "checked",
+    "cols",
+    "count",
+    "diff",
+    "driver",
+    "f",
+    "fan",
+    "fanset",
+    "full",
+    "hard",
+    "i",
+    "in_bits",
+    "index",
+    "init",
+    "ins",
+    "internal",
+    "j",
+    "jobs",
+    "k",
+    "kind",
+    "lines",
+    "low",
+    "main",
+    "n",
+    "need",
+    "net",
+    "nets",
+    "ok",
+    "order",
+    "out",
+    "out_nets",
+    "outputs",
+    "p",
+    "parts",
+    "path",
+    "pattern",
+    "picks",
+    "picks_f1",
+    "plan",
+    "pool",
+    "r",
+    "rng",
+    "rows",
+    "scan",
+    "screen",
+    "stack",
+    "start",
+    "step",
+    "stop",
+    "t",
+    "t0",
+    "target",
+    "touched",
+    "users",
+    "verdict",
+    "workers"
+   ]
+  },
+  {
+   "path": "triada_rtl/seqsim.py",
+   "bytes": 7211,
+   "sha256": "fa727c8d99e206b46bee87a6479d9d57f21cc2f12b51287a7d4da122f103daf0",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_ff_spec",
+     "args": [
+      "kind"
+     ],
+     "line": 26
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "path",
+      "top"
+     ],
+     "line": 54
+    },
+    {
+     "name": "reset",
+     "args": [
+      "self",
+      "lanes"
+     ],
+     "line": 102
+    },
+    {
+     "name": "_eval",
+     "args": [
+      "self",
+      "inputs"
+     ],
+     "line": 106
+    },
+    {
+     "name": "peek",
+     "args": [
+      "self",
+      "inputs"
+     ],
+     "line": 119
+    },
+    {
+     "name": "tick",
+     "args": [
+      "self",
+      "inputs"
+     ],
+     "line": 124
+    }
+   ],
+   "classes": [
+    {
+     "name": "SeqNetlist",
+     "line": 53
+    }
+   ],
+   "imports": [
+    ".gatesim",
+    "collections",
+    "json",
+    "pathlib",
+    "re"
+   ],
+   "identifiers": [
+    "SeqNetlist",
+    "_",
+    "_YOSYS_FF",
+    "__all__",
+    "__init__",
+    "_eval",
+    "_ff_spec",
+    "a",
+    "active",
+    "args",
+    "b",
+    "bits",
+    "c",
+    "ce",
+    "cell",
+    "cells",
+    "clk",
+    "clk_pin",
+    "column",
+    "columns",
+    "conns",
+    "d",
+    "data",
+    "e",
+    "e_level",
+    "enable",
+    "family",
+    "ice40",
+    "init",
+    "inputs",
+    "ins",
+    "kind",
+    "lanes",
+    "m",
+    "mod",
+    "module",
+    "modules",
+    "n",
+    "name",
+    "net",
+    "nets",
+    "new",
+    "nxt",
+    "out",
+    "p",
+    "path",
+    "peek",
+    "pins",
+    "port",
+    "ports",
+    "q",
+    "r",
+    "r_level",
+    "reset",
+    "self",
+    "spec",
+    "tick",
+    "top",
+    "tops",
+    "value",
+    "values"
+   ]
+  },
+  {
+   "path": "triada_rtl/sieve_fit.py",
+   "bytes": 5186,
+   "sha256": "90edb0d5f81ae28a8bfa4f5d320644bc98e45108d515e195bb7a1ca667f202fa",
+   "language": "python",
+   "functions": [
+    {
+     "name": "one",
+     "args": [
+      "K"
+     ],
+     "line": 29
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 55
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".blocks",
+    ".pnr",
+    ".synth",
+    ".toolchain",
+    "concurrent.futures",
+    "json",
+    "re",
+    "shutil",
+    "sys",
+    "time",
+    "triada.sieve"
+   ],
+   "identifiers": [
+    "DATA",
+    "K",
+    "OUT",
+    "REPORT",
+    "best",
+    "c",
+    "code",
+    "err",
+    "fits",
+    "found",
+    "k",
+    "ks",
+    "lines",
+    "log",
+    "main",
+    "name",
+    "need",
+    "one",
+    "out",
+    "plan",
+    "pool",
+    "r",
+    "rep",
+    "rows",
+    "s",
+    "size",
+    "t0",
+    "v"
+   ]
+  },
+  {
+   "path": "triada_rtl/sieve_proof.py",
+   "bytes": 14607,
+   "sha256": "e0f3b5c418d772d701cb60d6ae075e837c36f14b056272aa225e3ea953448ac9",
+   "language": "python",
+   "functions": [
+    {
+     "name": "emit",
+     "args": [
+      "name",
+      "component"
+     ],
+     "line": 35
+    },
+    {
+     "name": "prove_gates",
+     "args": [
+      "name",
+      "spec_text",
+      "timeout_s",
+      "stem"
+     ],
+     "line": 75
+    },
+    {
+     "name": "residue_spec",
+     "args": [
+      "cyc",
+      "k"
+     ],
+     "line": 96
+    },
+    {
+     "name": "div_spec",
+     "args": [
+      "k",
+      "p"
+     ],
+     "line": 104
+    },
+    {
+     "name": "residue_wsum_spec",
+     "args": [
+      "cyc",
+      "k"
+     ],
+     "line": 110
+    },
+    {
+     "name": "div_inv_spec",
+     "args": [
+      "width",
+      "p"
+     ],
+     "line": 125
+    },
+    {
+     "name": "select_spec",
+     "args": [
+      "plan_certain",
+      "idx",
+      "n_hits",
+      "width"
+     ],
+     "line": 137
+    },
+    {
+     "name": "_components",
+     "args": [
+      "plan",
+      "only",
+      "variant"
+     ],
+     "line": 154
+    },
+    {
+     "name": "run_job",
+     "args": [
+      "args"
+     ],
+     "line": 174
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 221
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "k",
+      "p"
+     ],
+     "line": 46
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 50
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "primes",
+      "idx",
+      "certain",
+      "n_hits"
+     ],
+     "line": 59
+    },
+    {
+     "name": "elaborate",
+     "args": [
+      "self",
+      "platform"
+     ],
+     "line": 64
+    }
+   ],
+   "classes": [
+    {
+     "name": "Div",
+     "line": 43
+    },
+    {
+     "name": "Select",
+     "line": 56
+    }
+   ],
+   "imports": [
+    ".blocks",
+    ".formal",
+    ".toolchain",
+    "amaranth.back",
+    "amaranth.hdl",
+    "amaranth.lib",
+    "amaranth.lib.wiring",
+    "concurrent.futures",
+    "os",
+    "sys",
+    "time",
+    "triada.sieve"
+   ],
+   "identifiers": [
+    "Div",
+    "REPORT",
+    "Select",
+    "_",
+    "__init__",
+    "_components",
+    "args",
+    "base",
+    "certain",
+    "component",
+    "control_ok",
+    "controls",
+    "covered",
+    "cyc",
+    "d",
+    "div_inv_spec",
+    "div_spec",
+    "elaborate",
+    "emit",
+    "first",
+    "flags",
+    "i",
+    "idx",
+    "inv",
+    "j",
+    "jobs",
+    "k",
+    "kind",
+    "lim",
+    "limit",
+    "lines",
+    "m",
+    "main",
+    "mask",
+    "method",
+    "miter",
+    "n_hits",
+    "name",
+    "only",
+    "p",
+    "pairs",
+    "plan",
+    "plan_certain",
+    "platform",
+    "pool",
+    "primes",
+    "prove_gates",
+    "proved",
+    "r",
+    "residue_spec",
+    "residue_wsum_spec",
+    "result",
+    "row",
+    "rows",
+    "rows_main",
+    "run_job",
+    "s",
+    "script",
+    "sec",
+    "select_spec",
+    "self",
+    "smallest",
+    "spec",
+    "spec_text",
+    "st",
+    "stage",
+    "stem",
+    "sw",
+    "t",
+    "t0",
+    "terms",
+    "timeout_s",
+    "total",
+    "variant",
+    "w",
+    "what",
+    "width",
+    "workers",
+    "x"
+   ]
+  },
+  {
+   "path": "triada_rtl/synth.py",
+   "bytes": 4577,
+   "sha256": "22a1c7ebadc1484d77859aa49dc0bb11d18379220452ba6e738f93caeacdce46",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_parse_stat",
+     "args": [
+      "text"
+     ],
+     "line": 31
+    },
+    {
+     "name": "sha256",
+     "args": [
+      "path"
+     ],
+     "line": 45
+    },
+    {
+     "name": "yosys_version",
+     "args": [],
+     "line": 49
+    },
+    {
+     "name": "_write",
+     "args": [
+      "path",
+      "text"
+     ],
+     "line": 53
+    },
+    {
+     "name": "synthesize",
+     "args": [
+      "name",
+      "component",
+      "out_dir"
+     ],
+     "line": 57
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".toolchain",
+    "amaranth.back",
+    "hashlib",
+    "re",
+    "shutil",
+    "time"
+   ],
+   "identifiers": [
+    "GATES_ABC",
+    "LUT4_ABC",
+    "VERILOG_DIR",
+    "_CELL",
+    "_TOTAL",
+    "__all__",
+    "_parse_stat",
+    "_write",
+    "artifact",
+    "cells",
+    "component",
+    "generic",
+    "ice40",
+    "k",
+    "line",
+    "m",
+    "name",
+    "out_dir",
+    "path",
+    "sha256",
+    "synthesize",
+    "t0",
+    "text",
+    "total",
+    "v",
+    "yosys_version"
+   ]
+  },
+  {
+   "path": "triada_rtl/toolchain.py",
+   "bytes": 2717,
+   "sha256": "693b10c8d37cbaa47c6ad24dc793835c796ef7a10e7c765662670044c839de93",
+   "language": "python",
+   "functions": [
+    {
+     "name": "yosys_executable",
+     "args": [],
+     "line": 21
+    },
+    {
+     "name": "_kill_tree",
+     "args": [
+      "proc"
+     ],
+     "line": 28
+    },
+    {
+     "name": "run_yosys",
+     "args": [
+      "script",
+      "timeout"
+     ],
+     "line": 36
+    },
+    {
+     "name": "run_yosys_args",
+     "args": [
+      "args",
+      "timeout"
+     ],
+     "line": 40
+    },
+    {
+     "name": "run_yosys_raw",
+     "args": [
+      "args",
+      "timeout"
+     ],
+     "line": 47
+    }
+   ],
+   "classes": [],
+   "imports": [
+    "os",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "sys",
+    "tempfile"
+   ],
+   "identifiers": [
+    "BUILD",
+    "CACHE",
+    "ROOT",
+    "__all__",
+    "_kill_tree",
+    "args",
+    "code",
+    "env",
+    "err",
+    "exe",
+    "out",
+    "path",
+    "proc",
+    "run_yosys",
+    "run_yosys_args",
+    "run_yosys_raw",
+    "script",
+    "timeout",
+    "tmp",
+    "yosys_executable"
+   ]
+  },
+  {
+   "path": "triada_rtl/verify.py",
+   "bytes": 34848,
+   "sha256": "78f1fd427bae1d15f980472e034bc92459dddf4ab36071014071be389fce2cdc",
+   "language": "python",
+   "functions": [
+    {
+     "name": "num",
+     "args": [
+      "x",
+      "digits"
+     ],
+     "line": 50
+    },
+    {
+     "name": "simulate",
+     "args": [
+      "dut",
+      "vectors",
+      "step"
+     ],
+     "line": 56
+    },
+    {
+     "name": "check_ring_adder",
+     "args": [
+      "ctx"
+     ],
+     "line": 75
+    },
+    {
+     "name": "check_negator",
+     "args": [
+      "ctx"
+     ],
+     "line": 101
+    },
+    {
+     "name": "check_rotator",
+     "args": [
+      "ctx"
+     ],
+     "line": 115
+    },
+    {
+     "name": "check_ctz",
+     "args": [
+      "ctx"
+     ],
+     "line": 133
+    },
+    {
+     "name": "_fold_step",
+     "args": [
+      "dut",
+      "ks"
+     ],
+     "line": 151
+    },
+    {
+     "name": "check_fold_exhaustive",
+     "args": [
+      "ctx"
+     ],
+     "line": 162
+    },
+    {
+     "name": "check_fold_random",
+     "args": [
+      "ctx"
+     ],
+     "line": 169
+    },
+    {
+     "name": "check_to_rns",
+     "args": [
+      "ctx"
+     ],
+     "line": 178
+    },
+    {
+     "name": "check_sieve",
+     "args": [
+      "ctx"
+     ],
+     "line": 192
+    },
+    {
+     "name": "check_center",
+     "args": [
+      "ctx"
+     ],
+     "line": 213
+    },
+    {
+     "name": "_invert",
+     "args": [
+      "net",
+      "index"
+     ],
+     "line": 286
+    },
+    {
+     "name": "_output_bits",
+     "args": [
+      "net"
+     ],
+     "line": 295
+    },
+    {
+     "name": "_mutant",
+     "args": [
+      "net"
+     ],
+     "line": 299
+    },
+    {
+     "name": "_mismatches",
+     "args": [
+      "got",
+      "expected"
+     ],
+     "line": 308
+    },
+    {
+     "name": "_internal_score",
+     "args": [
+      "net",
+      "inputs",
+      "expected",
+      "rng"
+     ],
+     "line": 312
+    },
+    {
+     "name": "check_netlist",
+     "args": [
+      "name"
+     ],
+     "line": 327
+    },
+    {
+     "name": "formal_controls",
+     "args": [],
+     "line": 347
+    },
+    {
+     "name": "_norm",
+     "args": [
+      "name"
+     ],
+     "line": 370
+    },
+    {
+     "name": "_file_hash",
+     "args": [
+      "path",
+      "mode"
+     ],
+     "line": 374
+    },
+    {
+     "name": "check_environment",
+     "args": [],
+     "line": 378
+    },
+    {
+     "name": "_md",
+     "args": [
+      "text"
+     ],
+     "line": 412
+    },
+    {
+     "name": "write_report",
+     "args": [
+      "state",
+      "total_s"
+     ],
+     "line": 417
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 567
+    },
+    {
+     "name": "bench",
+     "args": [
+      "ctx"
+     ],
+     "line": 61
+    },
+    {
+     "name": "step32",
+     "args": [
+      "c",
+      "v"
+     ],
+     "line": 89
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "x"
+     ],
+     "line": 152
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "x"
+     ],
+     "line": 182
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "n"
+     ],
+     "line": 196
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "v"
+     ],
+     "line": 217
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "v",
+      "model",
+      "dut"
+     ],
+     "line": 80
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "a",
+      "model",
+      "dut"
+     ],
+     "line": 106
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "v",
+      "model",
+      "dut"
+     ],
+     "line": 123
+    },
+    {
+     "name": "step",
+     "args": [
+      "c",
+      "a",
+      "model",
+      "dut"
+     ],
+     "line": 142
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".",
+    ".__version__",
+    ".blocks",
+    ".cases",
+    ".formal",
+    ".gatesim",
+    ".synth",
+    ".toolchain",
+    "amaranth",
+    "amaranth.sim",
+    "base64",
+    "datetime",
+    "hashlib",
+    "importlib",
+    "json",
+    "pathlib",
+    "platform",
+    "random",
+    "re",
+    "shutil",
+    "sys",
+    "time",
+    "triada.lpd",
+    "triada.ring",
+    "triada.rns",
+    "triada.sieve"
+   ],
+   "identifiers": [
+    "BLOCKS",
+    "CHECKS",
+    "FORMAL",
+    "FORMAL_LIMITS",
+    "FORMAL_SKIPPED",
+    "LOCK",
+    "MUTANTS",
+    "NETLISTS",
+    "REPORT",
+    "SEED",
+    "STATUS",
+    "TITLES",
+    "_",
+    "_DUAL",
+    "_file_hash",
+    "_fold_step",
+    "_internal_score",
+    "_invert",
+    "_md",
+    "_mismatches",
+    "_mutant",
+    "_norm",
+    "_output_bits",
+    "a",
+    "b",
+    "bad",
+    "bad_files",
+    "bench",
+    "bit",
+    "bits",
+    "build",
+    "c",
+    "canonical",
+    "cases",
+    "caught",
+    "cell",
+    "cells",
+    "channels",
+    "check",
+    "check_center",
+    "check_ctz",
+    "check_environment",
+    "check_fold_exhaustive",
+    "check_fold_random",
+    "check_negator",
+    "check_netlist",
+    "check_ring_adder",
+    "check_rotator",
+    "check_sieve",
+    "check_to_rns",
+    "clean",
+    "control",
+    "controls",
+    "controls_ok",
+    "ctx",
+    "d",
+    "data",
+    "detail",
+    "digits",
+    "dist",
+    "dut",
+    "e",
+    "engine",
+    "env",
+    "env_ok",
+    "example",
+    "expected",
+    "extra",
+    "f",
+    "failures",
+    "files",
+    "first",
+    "formal",
+    "formal_bad",
+    "formal_controls",
+    "g",
+    "gate_bad",
+    "gates",
+    "got",
+    "h",
+    "head",
+    "head_expected",
+    "hits",
+    "i",
+    "index",
+    "init",
+    "inputs",
+    "ins",
+    "installed",
+    "internal",
+    "k",
+    "key",
+    "kind",
+    "ks",
+    "line",
+    "lines",
+    "m",
+    "main",
+    "mark",
+    "mismatched",
+    "mode",
+    "model",
+    "module",
+    "mutant",
+    "mutants_missed",
+    "n",
+    "name",
+    "net",
+    "netlist",
+    "not_proved",
+    "note",
+    "num",
+    "ok",
+    "out",
+    "outputs",
+    "p",
+    "path",
+    "per",
+    "picks",
+    "pinned",
+    "plan",
+    "port",
+    "proofs",
+    "r",
+    "reason",
+    "res",
+    "result",
+    "results",
+    "rng",
+    "runs",
+    "s",
+    "score",
+    "sim",
+    "simulate",
+    "sizes",
+    "skip_formal",
+    "spec",
+    "started",
+    "state",
+    "step",
+    "step32",
+    "sums",
+    "t",
+    "t0",
+    "text",
+    "title",
+    "total",
+    "total_s",
+    "v",
+    "vectors",
+    "verdict",
+    "version",
+    "want",
+    "what",
+    "write_report",
+    "wrong",
+    "x"
+   ]
+  }
+ ],
+ "skipped": []
+}

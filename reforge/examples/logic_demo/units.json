@@ -1,0 +1,3 @@
+{"U01": {"module": "shop", "name": "total", "init": 0, "limits": [[-1, 1000000000], [-1, 100000000], [-1, 101]]},
+ "U02": {"module": "shop", "name": "free_shipping", "init": 0, "limits": [null, [0, 20000], null],
+         "facts": ["a[0]", "a[1] >= 10000", "a[2]"]}}

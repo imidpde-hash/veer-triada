@@ -1,0 +1,345 @@
+{
+ "seed": 1,
+ "extended": {
+  "families": {
+   "every 3-input rule": {
+    "runs": 512,
+    "hidden_cases": 1024,
+    "fits_everything_seen": 512,
+    "percent_right": {
+     "swarm_vote": 50.8,
+     "leader": 50.7,
+     "direct_search": 51.0,
+     "most_common_answer": 51.0
+    },
+    "when_all_three_agree": {
+     "percent_of_cases": 85.3,
+     "percent_right": 50.9
+    }
+   },
+   "rules from programs": {
+    "runs": 160,
+    "hidden_cases": 1280,
+    "fits_everything_seen": 153,
+    "percent_right": {
+     "swarm_vote": 77.1,
+     "leader": 79.0,
+     "direct_search": 79.1,
+     "most_common_answer": 65.5
+    },
+    "when_all_three_agree": {
+     "percent_of_cases": 77.3,
+     "percent_right": 85.5
+    }
+   },
+   "random 5-input rules": {
+    "runs": 96,
+    "hidden_cases": 768,
+    "fits_everything_seen": 51,
+    "percent_right": {
+     "swarm_vote": 47.9,
+     "leader": 48.6,
+     "direct_search": 48.6,
+     "most_common_answer": 47.7
+    },
+    "when_all_three_agree": {
+     "percent_of_cases": 53.3,
+     "percent_right": 47.2
+    }
+   }
+  },
+  "per_program_rule": {
+   "all on": {
+    "swarm_vote": 89.1,
+    "leader": 87.5,
+    "direct_search": 87.5,
+    "most_common_answer": 95.3
+   },
+   "any on": {
+    "swarm_vote": 92.2,
+    "leader": 89.1,
+    "direct_search": 89.1,
+    "most_common_answer": 95.3
+   },
+   "majority": {
+    "swarm_vote": 56.2,
+    "leader": 60.9,
+    "direct_search": 56.2,
+    "most_common_answer": 28.1
+   },
+   "at least two": {
+    "swarm_vote": 71.9,
+    "leader": 60.9,
+    "direct_search": 70.3,
+    "most_common_answer": 84.4
+   },
+   "exactly one": {
+    "swarm_vote": 67.2,
+    "leader": 60.9,
+    "direct_search": 62.5,
+    "most_common_answer": 85.9
+   },
+   "parity": {
+    "swarm_vote": 40.6,
+    "leader": 100.0,
+    "direct_search": 100.0,
+    "most_common_answer": 39.1
+   },
+   "all or none": {
+    "swarm_vote": 93.8,
+    "leader": 84.4,
+    "direct_search": 81.2,
+    "most_common_answer": 93.8
+   },
+   "choose b or c by a": {
+    "swarm_vote": 100.0,
+    "leader": 100.0,
+    "direct_search": 100.0,
+    "most_common_answer": 35.9
+   },
+   "a and (b or c)": {
+    "swarm_vote": 98.4,
+    "leader": 93.8,
+    "direct_search": 100.0,
+    "most_common_answer": 59.4
+   },
+   "carry of adder": {
+    "swarm_vote": 100.0,
+    "leader": 100.0,
+    "direct_search": 100.0,
+    "most_common_answer": 37.5
+   },
+   "enable and not fault": {
+    "swarm_vote": 84.4,
+    "leader": 84.4,
+    "direct_search": 84.4,
+    "most_common_answer": 90.6
+   },
+   "alarm with override": {
+    "swarm_vote": 89.1,
+    "leader": 92.2,
+    "direct_search": 89.1,
+    "most_common_answer": 53.1
+   },
+   "a and b, or c and d": {
+    "swarm_vote": 68.8,
+    "leader": 75.0,
+    "direct_search": 56.2,
+    "most_common_answer": 62.5
+   },
+   "two-bit equal": {
+    "swarm_vote": 50.0,
+    "leader": 54.7,
+    "direct_search": 51.6,
+    "most_common_answer": 73.4
+   },
+   "two-bit greater": {
+    "swarm_vote": 73.4,
+    "leader": 81.2,
+    "direct_search": 73.4,
+    "most_common_answer": 65.6
+   },
+   "number over 20": {
+    "swarm_vote": 93.8,
+    "leader": 87.5,
+    "direct_search": 90.6,
+    "most_common_answer": 60.9
+   },
+   "divisible by 3": {
+    "swarm_vote": 40.6,
+    "leader": 40.6,
+    "direct_search": 56.2,
+    "most_common_answer": 78.1
+   },
+   "prime": {
+    "swarm_vote": 68.8,
+    "leader": 54.7,
+    "direct_search": 68.8,
+    "most_common_answer": 62.5
+   },
+   "a, unless b and c": {
+    "swarm_vote": 93.8,
+    "leader": 93.8,
+    "direct_search": 93.8,
+    "most_common_answer": 68.8
+   },
+   "guard, then d or e": {
+    "swarm_vote": 70.3,
+    "leader": 78.1,
+    "direct_search": 70.3,
+    "most_common_answer": 40.6
+   }
+  }
+ },
+ "counting": {
+  "families": {
+   "every 3-input rule": {
+    "runs": 512,
+    "hidden_cases": 1024,
+    "fits_everything_seen": 512,
+    "percent_right": {
+     "swarm_vote": 50.8,
+     "leader": 50.7,
+     "direct_search": 51.0,
+     "most_common_answer": 51.0
+    },
+    "when_all_three_agree": {
+     "percent_of_cases": 85.3,
+     "percent_right": 50.9
+    }
+   },
+   "rules from programs": {
+    "runs": 160,
+    "hidden_cases": 1280,
+    "fits_everything_seen": 155,
+    "percent_right": {
+     "swarm_vote": 85.4,
+     "leader": 86.1,
+     "direct_search": 85.9,
+     "most_common_answer": 65.5
+    },
+    "when_all_three_agree": {
+     "percent_of_cases": 85.2,
+     "percent_right": 91.4
+    }
+   },
+   "random 5-input rules": {
+    "runs": 96,
+    "hidden_cases": 768,
+    "fits_everything_seen": 52,
+    "percent_right": {
+     "swarm_vote": 48.3,
+     "leader": 48.6,
+     "direct_search": 48.6,
+     "most_common_answer": 47.7
+    },
+    "when_all_three_agree": {
+     "percent_of_cases": 52.7,
+     "percent_right": 47.2
+    }
+   }
+  },
+  "per_program_rule": {
+   "all on": {
+    "swarm_vote": 95.3,
+    "leader": 95.3,
+    "direct_search": 95.3,
+    "most_common_answer": 95.3
+   },
+   "any on": {
+    "swarm_vote": 95.3,
+    "leader": 95.3,
+    "direct_search": 95.3,
+    "most_common_answer": 95.3
+   },
+   "majority": {
+    "swarm_vote": 100.0,
+    "leader": 100.0,
+    "direct_search": 100.0,
+    "most_common_answer": 28.1
+   },
+   "at least two": {
+    "swarm_vote": 100.0,
+    "leader": 100.0,
+    "direct_search": 100.0,
+    "most_common_answer": 84.4
+   },
+   "exactly one": {
+    "swarm_vote": 100.0,
+    "leader": 100.0,
+    "direct_search": 100.0,
+    "most_common_answer": 85.9
+   },
+   "parity": {
+    "swarm_vote": 78.1,
+    "leader": 100.0,
+    "direct_search": 100.0,
+    "most_common_answer": 39.1
+   },
+   "all or none": {
+    "swarm_vote": 93.8,
+    "leader": 85.9,
+    "direct_search": 93.8,
+    "most_common_answer": 93.8
+   },
+   "choose b or c by a": {
+    "swarm_vote": 100.0,
+    "leader": 100.0,
+    "direct_search": 100.0,
+    "most_common_answer": 35.9
+   },
+   "a and (b or c)": {
+    "swarm_vote": 98.4,
+    "leader": 93.8,
+    "direct_search": 100.0,
+    "most_common_answer": 59.4
+   },
+   "carry of adder": {
+    "swarm_vote": 100.0,
+    "leader": 100.0,
+    "direct_search": 100.0,
+    "most_common_answer": 37.5
+   },
+   "enable and not fault": {
+    "swarm_vote": 84.4,
+    "leader": 84.4,
+    "direct_search": 84.4,
+    "most_common_answer": 90.6
+   },
+   "alarm with override": {
+    "swarm_vote": 89.1,
+    "leader": 92.2,
+    "direct_search": 89.1,
+    "most_common_answer": 53.1
+   },
+   "a and b, or c and d": {
+    "swarm_vote": 68.8,
+    "leader": 75.0,
+    "direct_search": 56.2,
+    "most_common_answer": 62.5
+   },
+   "two-bit equal": {
+    "swarm_vote": 51.6,
+    "leader": 56.2,
+    "direct_search": 51.6,
+    "most_common_answer": 73.4
+   },
+   "two-bit greater": {
+    "swarm_vote": 73.4,
+    "leader": 81.2,
+    "direct_search": 73.4,
+    "most_common_answer": 65.6
+   },
+   "number over 20": {
+    "swarm_vote": 93.8,
+    "leader": 89.1,
+    "direct_search": 90.6,
+    "most_common_answer": 60.9
+   },
+   "divisible by 3": {
+    "swarm_vote": 53.1,
+    "leader": 46.9,
+    "direct_search": 56.2,
+    "most_common_answer": 78.1
+   },
+   "prime": {
+    "swarm_vote": 68.8,
+    "leader": 54.7,
+    "direct_search": 68.8,
+    "most_common_answer": 62.5
+   },
+   "a, unless b and c": {
+    "swarm_vote": 93.8,
+    "leader": 93.8,
+    "direct_search": 93.8,
+    "most_common_answer": 68.8
+   },
+   "guard, then d or e": {
+    "swarm_vote": 70.3,
+    "leader": 78.1,
+    "direct_search": 70.3,
+    "most_common_answer": 40.6
+   }
+  }
+ }
+}

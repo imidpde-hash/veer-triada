@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Reforge report</title><style>body{font:15px/1.5 system-ui;margin:2rem auto;max-width:980px;padding:0 1rem;color:#17202a}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd2d9;padding:4px 8px;text-align:left}
+svg{width:100%;height:auto}text{font:11px system-ui}input{width:6rem}.wrap{overflow-x:auto}</style>
+<h1>Reforge: veer-triada</h1><svg viewBox="0 0 970 80" role="img" aria-label="Pipeline stages"><rect x="5" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="55" y="44" text-anchor="middle">Intake</text><path d="M105 40h20" stroke="#345"/><rect x="125" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="175" y="44" text-anchor="middle">Analyse</text><path d="M225 40h20" stroke="#345"/><rect x="245" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="295" y="44" text-anchor="middle">Spec</text><path d="M345 40h20" stroke="#345"/><rect x="365" y="20" width="100" height="40" rx="6" fill="#fde8e8" stroke="#345"/><text x="415" y="44" text-anchor="middle">Leak check</text><path d="M465 40h20" stroke="#345"/><rect x="485" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="535" y="44" text-anchor="middle">Design</text><path d="M585 40h20" stroke="#345"/><rect x="605" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="655" y="44" text-anchor="middle">Build</text><path d="M705 40h20" stroke="#345"/><rect x="725" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="775" y="44" text-anchor="middle">Oracle</text><path d="M825 40h20" stroke="#345"/><rect x="845" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="895" y="44" text-anchor="middle">Release</text></svg>
+<h2>Triada check (needs <code>serve</code>)</h2>
+<form id="f">a <input name="a" value="248"> b <input name="b" value="16">
+channel <input name="channel" value="1"> wrong residue <input name="value" value="9"> <button>Check</button></form>
+<pre id="out"></pre><h2>Module graph</h2><p>No imports between Python files found.</p>
+<h2>Molecules</h2><div class="wrap"><table><tr><th>File</th><th>Language</th><th>Bytes</th><th>Functions</th><th>Classes</th></tr><tr><td>veer-triada</td><td>binary</td><td>568056</td><td>0</td><td>0</td></tr></table></div>
+<h2>Compiled files</h2><h3>veer-triada</h3><pre>{
+ &quot;file&quot;: &quot;veer-triada&quot;,
+ &quot;format&quot;: &quot;elf&quot;,
+ &quot;facts&quot;: {
+  &quot;architecture&quot;: &quot;amd64&quot;,
+  &quot;bits&quot;: 64,
+  &quot;exports&quot;: [],
+  &quot;entropy&quot;: 6.2534,
+  &quot;high_entropy_ranges&quot;: 0
+ },
+ &quot;evidence&quot;: {
+  &quot;inspect-native-exports&quot;: &quot;ev_accba571716cd65b0add000207b6399f8a7e723cb7724ddda3fc4b2a454765f8&quot;,
+  &quot;inspect-elf-notes&quot;: &quot;ev_4c0122d0eb6b13ea8b79bf2024f56602429f46eff068a129f9e8a54f30f85824&quot;,
+  &quot;inspect-byte-entropy&quot;: &quot;ev_9053292d27397f16c94373339c0cc0da7d30ac8cbdeed5cf944961d3d6e50a09&quot;,
+  &quot;inspect-rust-binary&quot;: &quot;ev_754e3e8bba3dcdaac1de90bc3b732fcd30600e411460ad2d71aaa23c4942d5cd&quot;,
+  &quot;inspect-go-binary&quot;: &quot;ev_611c145361636b0cfd0d235cf4137e6ef177b1d4fe1cf98f5cbd9612bc21772b&quot;
+ },
+ &quot;unavailable&quot;: {
+  &quot;inspect-binary-layout&quot;: &quot;The initial real-verified pwntools artifact profile supports Linux x64 only.&quot;
+ }
+}</pre>
+<h2>Not opened</h2><ul><li>none</li></ul>
+<script>document.getElementById("f").onsubmit=async e=>{e.preventDefault();const o=document.getElementById("out");
+try{const r=await fetch("/api/check?"+new URLSearchParams(new FormData(e.target)));o.textContent=JSON.stringify(await r.json(),null,2)}
+catch(x){o.textContent="Start the local server first: python -m reforge serve <out folder>"}}</script></html>

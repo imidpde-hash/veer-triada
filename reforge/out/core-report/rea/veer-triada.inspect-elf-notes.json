@@ -1,0 +1,240 @@
+{
+ "evidence_id": "ev_4c0122d0eb6b13ea8b79bf2024f56602429f46eff068a129f9e8a54f30f85824",
+ "subject": {
+  "name": "veer-triada",
+  "digest": {
+   "sha256": "9da073c0e660aa89b62a8ab827e6012a21257b5e77f71afd4afa1a23db6c671b"
+  },
+  "local_path": "<local-path>",
+  "format": "elf",
+  "architecture": "x86_64"
+ },
+ "provider": {
+  "id": "rea-elf-notes",
+  "name": "REA ELF note parser",
+  "version": "1"
+ },
+ "analysis_profile": null,
+ "predicate_type": "rea.analysis",
+ "operation": "inspect_elf_notes",
+ "parameters": {
+  "path": "<local-path>",
+  "max_file_bytes": 67108864,
+  "max_entries": 32
+ },
+ "raw_result": null,
+ "normalized_result": {
+  "artifact": {
+   "path": "<local-path>",
+   "sha256": "9da073c0e660aa89b62a8ab827e6012a21257b5e77f71afd4afa1a23db6c671b",
+   "bytes": 568056
+  },
+  "format": "elf64",
+  "byte_order": "little",
+  "machine": 62,
+  "type": 3,
+  "type_name": "shared",
+  "tables": [
+   {
+    "kind": "program",
+    "index": 11,
+    "name": null,
+    "location": {
+     "offset": 764,
+     "bytes": 68
+    },
+    "alignment": 4
+   },
+   {
+    "kind": "section",
+    "index": 2,
+    "name": ".note.ABI-tag",
+    "location": {
+     "offset": 764,
+     "bytes": 32
+    },
+    "alignment": 4
+   },
+   {
+    "kind": "section",
+    "index": 3,
+    "name": ".note.gnu.build-id",
+    "location": {
+     "offset": 796,
+     "bytes": 36
+    },
+    "alignment": 4
+   }
+  ],
+  "entries": [
+   {
+    "index": 0,
+    "table_kind": "program",
+    "table_index": 11,
+    "location": {
+     "offset": 764,
+     "bytes": 32
+    },
+    "namesz": 4,
+    "descsz": 16,
+    "type": 1,
+    "type_name": "gnu_abi_tag",
+    "owner": "GNU",
+    "owner_bytes_hex": "474e5500",
+    "descriptor": {
+     "location": {
+      "offset": 780,
+      "bytes": 16
+     },
+     "bytes": 16,
+     "sha256": "67fc579de7e859031f4bdebbaf20e4266f2981bb1b8239ff78c685c4e66f91b3",
+     "hex": "00000000030000000200000000000000"
+    },
+    "gnu": {
+     "build_id_hex": null,
+     "abi_tag": {
+      "os": 0,
+      "os_name": "linux",
+      "major": 3,
+      "minor": 2,
+      "subminor": 0
+     },
+     "gold_version": null
+    }
+   },
+   {
+    "index": 1,
+    "table_kind": "program",
+    "table_index": 11,
+    "location": {
+     "offset": 796,
+     "bytes": 36
+    },
+    "namesz": 4,
+    "descsz": 20,
+    "type": 3,
+    "type_name": "gnu_build_id",
+    "owner": "GNU",
+    "owner_bytes_hex": "474e5500",
+    "descriptor": {
+     "location": {
+      "offset": 812,
+      "bytes": 20
+     },
+     "bytes": 20,
+     "sha256": "47bdc54da2f92a06568bbe93203b51274db901dbd97122afb89c55117a517a72",
+     "hex": "2730a1c2b68eab0488c2dc68eb8f37481bbd1059"
+    },
+    "gnu": {
+     "build_id_hex": "2730a1c2b68eab0488c2dc68eb8f37481bbd1059",
+     "abi_tag": null,
+     "gold_version": null
+    }
+   },
+   {
+    "index": 2,
+    "table_kind": "section",
+    "table_index": 2,
+    "location": {
+     "offset": 764,
+     "bytes": 32
+    },
+    "namesz": 4,
+    "descsz": 16,
+    "type": 1,
+    "type_name": "gnu_abi_tag",
+    "owner": "GNU",
+    "owner_bytes_hex": "474e5500",
+    "descriptor": {
+     "location": {
+      "offset": 780,
+      "bytes": 16
+     },
+     "bytes": 16,
+     "sha256": "67fc579de7e859031f4bdebbaf20e4266f2981bb1b8239ff78c685c4e66f91b3",
+     "hex": "00000000030000000200000000000000"
+    },
+    "gnu": {
+     "build_id_hex": null,
+     "abi_tag": {
+      "os": 0,
+      "os_name": "linux",
+      "major": 3,
+      "minor": 2,
+      "subminor": 0
+     },
+     "gold_version": null
+    }
+   },
+   {
+    "index": 3,
+    "table_kind": "section",
+    "table_index": 3,
+    "location": {
+     "offset": 796,
+     "bytes": 36
+    },
+    "namesz": 4,
+    "descsz": 20,
+    "type": 3,
+    "type_name": "gnu_build_id",
+    "owner": "GNU",
+    "owner_bytes_hex": "474e5500",
+    "descriptor": {
+     "location": {
+      "offset": 812,
+      "bytes": 20
+     },
+     "bytes": 20,
+     "sha256": "47bdc54da2f92a06568bbe93203b51274db901dbd97122afb89c55117a517a72",
+     "hex": "2730a1c2b68eab0488c2dc68eb8f37481bbd1059"
+    },
+    "gnu": {
+     "build_id_hex": "2730a1c2b68eab0488c2dc68eb8f37481bbd1059",
+     "abi_tag": null,
+     "gold_version": null
+    }
+   }
+  ],
+  "coverage": {
+   "status": "complete",
+   "examined_tables": 3,
+   "examined_entries": 4
+  },
+  "limitations": [
+   "This workflow does not execute the image, resolve runtime notes, or verify GNU build-id uniqueness against package catalogs.",
+   "PT_NOTE and SHT_NOTE are examined independently; the same file range may appear twice when both tables declare it."
+  ]
+ },
+ "confidence": "observed",
+ "authority": "shipped-artifact",
+ "environment": null,
+ "limitations": [
+  "This workflow does not execute the image, resolve runtime notes, or verify GNU build-id uniqueness against package catalogs.",
+  "PT_NOTE and SHT_NOTE are examined independently; the same file range may appear twice when both tables declare it."
+ ],
+ "relationship_coverage": null,
+ "locations": [
+  {
+   "kind": "artifact-path",
+   "path": "<local-path>"
+  },
+  {
+   "kind": "file-offset-range",
+   "start": 764,
+   "end": 832
+  },
+  {
+   "kind": "file-offset-range",
+   "start": 764,
+   "end": 796
+  },
+  {
+   "kind": "file-offset-range",
+   "start": 796,
+   "end": 832
+  }
+ ],
+ "evidence_links": [],
+ "caller_input_path": "<local-path>"
+}

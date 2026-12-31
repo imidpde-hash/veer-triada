@@ -1,0 +1,2263 @@
+{
+ "root": "hybrid",
+ "files": [
+  {
+   "path": "Cargo.lock",
+   "bytes": 155,
+   "sha256": "7eb3580aad39b5ddd49fd1b6795e2e9e5ffc0807b3d906cde87357f47e2c63e9",
+   "language": "other"
+  },
+  {
+   "path": "Cargo.toml",
+   "bytes": 226,
+   "sha256": "564fff368ab061d8c389652bf1149128ae656a2c7e393c2abb942ebb9e01c21c",
+   "language": "other"
+  },
+  {
+   "path": "Quick-Trace.cmd",
+   "bytes": 204,
+   "sha256": "b434950365a479e9c4d88d3fa5b5fe9aeaa3912fa427ef8e70bf69eb8ac58b83",
+   "language": "other"
+  },
+  {
+   "path": "bridge.py",
+   "bytes": 5265,
+   "sha256": "db5192290897f76a4077558d2910b5afe4305554fa2c4fd759a27132b416e4bf",
+   "language": "python",
+   "functions": [
+    {
+     "name": "valid",
+     "args": [
+      "word"
+     ],
+     "line": 41
+    },
+    {
+     "name": "checked_step",
+     "args": [
+      "model",
+      "batch"
+     ],
+     "line": 135
+    },
+    {
+     "name": "__post_init__",
+     "args": [
+      "self"
+     ],
+     "line": 25
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "mode",
+      "fault"
+     ],
+     "line": 50
+    },
+    {
+     "name": "scores",
+     "args": [
+      "self",
+      "current",
+      "memory",
+      "tick",
+      "limit"
+     ],
+     "line": 62
+    },
+    {
+     "name": "score",
+     "args": [
+      "self",
+      "a",
+      "b",
+      "limit",
+      "fault"
+     ],
+     "line": 77
+    }
+   ],
+   "classes": [
+    {
+     "name": "ArithmeticFault",
+     "line": 13
+    },
+    {
+     "name": "Fault",
+     "line": 18
+    },
+    {
+     "name": "Accumulator",
+     "line": 49
+    }
+   ],
+   "imports": [
+    "copy",
+    "dataclasses",
+    "triada.rns"
+   ],
+   "identifiers": [
+    "Accumulator",
+    "ArithmeticFault",
+    "CHECKED",
+    "Fault",
+    "MODES",
+    "PLAIN",
+    "__init__",
+    "__post_init__",
+    "a",
+    "active",
+    "attempt",
+    "b",
+    "batch",
+    "c",
+    "channel",
+    "checked_step",
+    "current",
+    "delta",
+    "fault",
+    "j",
+    "kind",
+    "limit",
+    "m",
+    "memory",
+    "mode",
+    "model",
+    "monitor",
+    "n",
+    "ok",
+    "position",
+    "prior",
+    "result",
+    "rns",
+    "score",
+    "scores",
+    "self",
+    "snapshot",
+    "tick",
+    "v",
+    "valid",
+    "word",
+    "x",
+    "y"
+   ]
+  },
+  {
+   "path": "compare.py",
+   "bytes": 3186,
+   "sha256": "f77a632e0efdd748d472c3cc1d5eaebf4a7929aebd39b12646e7fb4ca312e09e",
+   "language": "python",
+   "functions": [
+    {
+     "name": "compare",
+     "args": [
+      "reference",
+      "candidate"
+     ],
+     "line": 11
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 70
+    }
+   ],
+   "classes": [],
+   "imports": [
+    "argparse",
+    "json",
+    "pathlib",
+    "sys",
+    "veer.engine"
+   ],
+   "identifiers": [
+    "a",
+    "b",
+    "candidate",
+    "changes",
+    "compare",
+    "field",
+    "first",
+    "i",
+    "indices",
+    "k",
+    "l",
+    "main",
+    "meta",
+    "obj",
+    "parser",
+    "paths",
+    "r",
+    "reference",
+    "result",
+    "same_model",
+    "state",
+    "states",
+    "tick",
+    "x",
+    "y"
+   ]
+  },
+  {
+   "path": "run.py",
+   "bytes": 13210,
+   "sha256": "2074e7be4497f04b910b8f401cf3207d23ca63fbbf90bd1dfe7565bf579b2168",
+   "language": "python",
+   "functions": [
+    {
+     "name": "rust",
+     "args": [
+      "data"
+     ],
+     "line": 21
+    },
+    {
+     "name": "observations",
+     "args": [
+      "text"
+     ],
+     "line": 72
+    },
+    {
+     "name": "fixture",
+     "args": [
+      "index"
+     ],
+     "line": 104
+    },
+    {
+     "name": "future",
+     "args": [
+      "row",
+      "rule",
+      "law"
+     ],
+     "line": 117
+    },
+    {
+     "name": "python_run",
+     "args": [
+      "seed",
+      "batches",
+      "mode",
+      "record",
+      "tick",
+      "slot"
+     ],
+     "line": 198
+    },
+    {
+     "name": "fit",
+     "args": [
+      "text",
+      "seed",
+      "mode",
+      "record",
+      "tick",
+      "slot",
+      "engine",
+      "states"
+     ],
+     "line": 230
+    },
+    {
+     "name": "demo_python",
+     "args": [],
+     "line": 290
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 318
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "mode",
+      "record",
+      "tick",
+      "slot"
+     ],
+     "line": 130
+    },
+    {
+     "name": "prepare",
+     "args": [
+      "self",
+      "learner",
+      "batch"
+     ],
+     "line": 136
+    },
+    {
+     "name": "scores",
+     "args": [
+      "self",
+      "current",
+      "memory",
+      "tick",
+      "limit"
+     ],
+     "line": 145
+    }
+   ],
+   "classes": [
+    {
+     "name": "CheckScores",
+     "line": 127
+    }
+   ],
+   "imports": [
+    "argparse",
+    "json",
+    "os",
+    "pathlib",
+    "platform",
+    "subprocess",
+    "sys",
+    "triada_trace",
+    "veer.engine",
+    "veer_mini"
+   ],
+   "identifiers": [
+    "BIN",
+    "CheckScores",
+    "MODES",
+    "ROOT",
+    "SAMPLE",
+    "_",
+    "__init__",
+    "a",
+    "actual",
+    "args",
+    "arithmetic",
+    "attempt",
+    "audit",
+    "b",
+    "base",
+    "baseline",
+    "batch",
+    "batches",
+    "cmd",
+    "coherent",
+    "count",
+    "current",
+    "data",
+    "decoded",
+    "demo_python",
+    "engine",
+    "ev",
+    "event",
+    "fields",
+    "first",
+    "fit",
+    "fixture",
+    "future",
+    "hits",
+    "hoods",
+    "i",
+    "index",
+    "j",
+    "law",
+    "learner",
+    "limit",
+    "line",
+    "main",
+    "memory",
+    "mode",
+    "model",
+    "n",
+    "name",
+    "observations",
+    "observed",
+    "ok",
+    "ones",
+    "output",
+    "parser",
+    "pred",
+    "prepare",
+    "python_run",
+    "record",
+    "recorded",
+    "release",
+    "report",
+    "res",
+    "result",
+    "results",
+    "retry",
+    "rng",
+    "row",
+    "rows",
+    "rule",
+    "rules",
+    "run",
+    "rust",
+    "scores",
+    "seed",
+    "self",
+    "shadow",
+    "single",
+    "slot",
+    "states",
+    "t",
+    "text",
+    "tick",
+    "trace",
+    "used",
+    "v",
+    "vote",
+    "w",
+    "word",
+    "x"
+   ]
+  },
+  {
+   "path": "triada_trace.py",
+   "bytes": 3398,
+   "sha256": "7a0300b70a626e8611d29f18e06243e318a0fa856e0e1661f1024f4b0191da59",
+   "language": "python",
+   "functions": [
+    {
+     "name": "analyze",
+     "args": [
+      "a",
+      "b",
+      "word",
+      "limit",
+      "used"
+     ],
+     "line": 13
+    },
+    {
+     "name": "from_event",
+     "args": [
+      "event"
+     ],
+     "line": 43
+    },
+    {
+     "name": "audit_row",
+     "args": [
+      "line"
+     ],
+     "line": 51
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 72
+    },
+    {
+     "name": "optional",
+     "args": [
+      "x"
+     ],
+     "line": 58
+    }
+   ],
+   "classes": [],
+   "imports": [
+    "argparse",
+    "json",
+    "pathlib",
+    "sys",
+    "triada.rns"
+   ],
+   "identifiers": [
+    "RNS4",
+    "a",
+    "analyze",
+    "args",
+    "audit_row",
+    "b",
+    "check",
+    "decoded",
+    "different",
+    "event",
+    "fields",
+    "from_event",
+    "i",
+    "limit",
+    "line",
+    "m",
+    "main",
+    "optional",
+    "parser",
+    "path",
+    "paths",
+    "prior",
+    "used",
+    "word",
+    "x",
+    "y"
+   ]
+  },
+  {
+   "path": "veer_mini.py",
+   "bytes": 15017,
+   "sha256": "5c055227da7964565fff77b3a88d90ba9387b72978c9e80cd67a5ceb415f2625",
+   "language": "python",
+   "functions": [
+    {
+     "name": "popcount",
+     "args": [
+      "x"
+     ],
+     "line": 72
+    },
+    {
+     "name": "neighborhoods",
+     "args": [
+      "row",
+      "width"
+     ],
+     "line": 76
+    },
+    {
+     "name": "step",
+     "args": [
+      "rule",
+      "hoods"
+     ],
+     "line": 87
+    },
+    {
+     "name": "show",
+     "args": [
+      "row",
+      "width"
+     ],
+     "line": 95
+    },
+    {
+     "name": "make_reality",
+     "args": [
+      "world_seed",
+      "width"
+     ],
+     "line": 99
+    },
+    {
+     "name": "run",
+     "args": [
+      "seed",
+      "world_seed",
+      "width",
+      "swarm",
+      "replace",
+      "max_tacts",
+      "verbose"
+     ],
+     "line": 116
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 262
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "seed"
+     ],
+     "line": 50
+    },
+    {
+     "name": "next",
+     "args": [
+      "self"
+     ],
+     "line": 53
+    },
+    {
+     "name": "below",
+     "args": [
+      "self",
+      "n"
+     ],
+     "line": 60
+    },
+    {
+     "name": "bits",
+     "args": [
+      "self",
+      "n"
+     ],
+     "line": 68
+    }
+   ],
+   "classes": [
+    {
+     "name": "SplitMix64",
+     "line": 47
+    }
+   ],
+   "imports": [
+    "argparse",
+    "hashlib"
+   ],
+   "identifiers": [
+    "FULL",
+    "MASK64",
+    "RULE_BITS",
+    "SplitMix64",
+    "_",
+    "__init__",
+    "a",
+    "again",
+    "alive",
+    "ap",
+    "below",
+    "best",
+    "best_err",
+    "bits",
+    "c",
+    "chain",
+    "child",
+    "clean",
+    "cmask",
+    "cval",
+    "d",
+    "dead",
+    "density",
+    "exact",
+    "fan_cells",
+    "final_err",
+    "forks",
+    "h",
+    "hidden_rule",
+    "hoods",
+    "horizon",
+    "hp",
+    "i",
+    "k",
+    "law",
+    "limit",
+    "liq_cnt",
+    "liq_mask",
+    "liq_val",
+    "m",
+    "main",
+    "make_reality",
+    "max_tacts",
+    "mem_err",
+    "n",
+    "neighborhoods",
+    "next",
+    "now_err",
+    "nxt",
+    "ok",
+    "ones",
+    "order",
+    "out",
+    "p",
+    "pa",
+    "pb",
+    "popcount",
+    "preds",
+    "r",
+    "r_pred",
+    "r_true",
+    "replace",
+    "res",
+    "rng",
+    "row",
+    "rule",
+    "run",
+    "same",
+    "seed",
+    "self",
+    "show",
+    "state",
+    "step",
+    "streak",
+    "surprise",
+    "swarm",
+    "t",
+    "tact",
+    "top",
+    "v",
+    "verbose",
+    "vit",
+    "votes",
+    "w",
+    "width",
+    "world_seed",
+    "worlds",
+    "x",
+    "z",
+    "zeros"
+   ]
+  },
+  {
+   "path": "verify.py",
+   "bytes": 6199,
+   "sha256": "354dd2e6819f74fe25281f4301900977023aebf36f843f32a45e9bc8347e3acd",
+   "language": "python",
+   "functions": [
+    {
+     "name": "require",
+     "args": [
+      "test",
+      "label"
+     ],
+     "line": 14
+    },
+    {
+     "name": "rejected",
+     "args": [
+      "func"
+     ],
+     "line": 19
+    },
+    {
+     "name": "stats",
+     "args": [
+      "rows",
+      "start",
+      "expected",
+      "future"
+     ],
+     "line": 27
+    },
+    {
+     "name": "matrix_checks",
+     "args": [],
+     "line": 38
+    },
+    {
+     "name": "verify",
+     "args": [],
+     "line": 88
+    }
+   ],
+   "classes": [],
+   "imports": [
+    "bridge",
+    "compare",
+    "csv",
+    "json",
+    "pathlib",
+    "run",
+    "triada_trace",
+    "veer.engine"
+   ],
+   "identifiers": [
+    "_",
+    "acc",
+    "actual",
+    "args",
+    "base",
+    "batch",
+    "batches",
+    "demo",
+    "expected",
+    "func",
+    "future",
+    "idx",
+    "j",
+    "k",
+    "label",
+    "line",
+    "m",
+    "matrix_checks",
+    "mode",
+    "model",
+    "name",
+    "native",
+    "opts",
+    "original",
+    "other",
+    "partial",
+    "py",
+    "r",
+    "recovered",
+    "ref",
+    "rejected",
+    "require",
+    "rng",
+    "rows",
+    "rust_short",
+    "s",
+    "sample",
+    "seed",
+    "start",
+    "stats",
+    "stored",
+    "stream",
+    "summary",
+    "test",
+    "text",
+    "trace",
+    "verify",
+    "wrong",
+    "x"
+   ]
+  },
+  {
+   "path": "bin/veer-triada-linux-x86_64",
+   "bytes": 568056,
+   "sha256": "4eea51f91c8cff1c45a8e8a12255fcd716cfbd592b9aa2b91f49190bbb7e2a51",
+   "language": "binary",
+   "format": "elf"
+  },
+  {
+   "path": "examples/coherent.json",
+   "bytes": 165,
+   "sha256": "c50098f37bcd11315af2e69324cf9fe6e512cbcafc5df0e71154657537c6006a",
+   "language": "other"
+  },
+  {
+   "path": "examples/demo.json",
+   "bytes": 2576,
+   "sha256": "cdc4e6ef3987f9d7592ee213a4ddae10e3a6096c79a5e947ebefc155956a7e0e",
+   "language": "other"
+  },
+  {
+   "path": "examples/laws.txt",
+   "bytes": 316,
+   "sha256": "9b2c4e66c0ef3601737ed0b343ea803c2ee5a82e6d2139cb50f815e4dd91d0a5",
+   "language": "other"
+  },
+  {
+   "path": "examples/observations.csv",
+   "bytes": 3822,
+   "sha256": "385e15d095977d653d7d0b6f3aff8812fefbcec02aef36dbdf82ca6f7c1f4209",
+   "language": "other"
+  },
+  {
+   "path": "examples/range.json",
+   "bytes": 2584,
+   "sha256": "8e1412339802732c5a33a1ec1f93c3dcef5abd77b300c970bfc5355f64a48f98",
+   "language": "other"
+  },
+  {
+   "path": "examples/reference.csv",
+   "bytes": 345631,
+   "sha256": "2b2bf53957e2877667f0971cbcf34e0dd59959c833173a59fd07306d83f06985",
+   "language": "other"
+  },
+  {
+   "path": "examples/scores.csv",
+   "bytes": 112,
+   "sha256": "ed251cf03b95c5f1a6ca8281fe48be313d38e756c28924ff480b20b024f504ec",
+   "language": "other"
+  },
+  {
+   "path": "examples/triada.json",
+   "bytes": 2612,
+   "sha256": "27ae7f8d1d7f50d9559a01b16d24df097f60d3d704bd3382cd7f412b3640ac39",
+   "language": "other"
+  },
+  {
+   "path": "results/coupled.csv",
+   "bytes": 67926,
+   "sha256": "b13ac8c4973d2288cbea50ffb1d3a3a02fc1ae28645d5779ec914ddd99eebf1c",
+   "language": "other"
+  },
+  {
+   "path": "results/matrix.csv",
+   "bytes": 459088,
+   "sha256": "2c2b8f19b26ef356f944e037672588f00d524dc2fb42654d34ca0591d0cedc19",
+   "language": "other"
+  },
+  {
+   "path": "results/operand.csv",
+   "bytes": 67220,
+   "sha256": "1e65bc96e31181dd7c6a5a22c6b8f593f4cf46f762cb85617557e1d2bdebd2f4",
+   "language": "other"
+  },
+  {
+   "path": "src/experiment.rs",
+   "bytes": 9904,
+   "sha256": "59cfbdef7f81045449fdeb1aea5a594dae6ef6ce5ab534992d573ab64c1c89d6",
+   "language": "rust",
+   "functions": [
+    {
+     "name": "json",
+     "line": 15
+    },
+    {
+     "name": "replay",
+     "line": 33
+    },
+    {
+     "name": "transition",
+     "line": 56
+    },
+    {
+     "name": "output",
+     "line": 64
+    },
+    {
+     "name": "fixture",
+     "line": 67
+    },
+    {
+     "name": "future",
+     "line": 91
+    },
+    {
+     "name": "demo",
+     "line": 103
+    },
+    {
+     "name": "fields",
+     "line": 146
+    },
+    {
+     "name": "matrix",
+     "line": 159
+    },
+    {
+     "name": "coupled",
+     "line": 192
+    },
+    {
+     "name": "known_replay",
+     "line": 261
+    },
+    {
+     "name": "refuse_wrong_trace_binding",
+     "line": 287
+    }
+   ],
+   "classes": [
+    {
+     "name": "Run",
+     "line": 9
+    }
+   ],
+   "imports": [],
+   "identifiers": [
+    "Batch",
+    "Change",
+    "Common",
+    "Event",
+    "Fault",
+    "Hybrid",
+    "Learner",
+    "MODS",
+    "Mode",
+    "None",
+    "Option",
+    "Plain",
+    "Range",
+    "Recorded",
+    "Result",
+    "Single",
+    "Some",
+    "String",
+    "Triada",
+    "WIDTH",
+    "Write",
+    "actual",
+    "alarm",
+    "array",
+    "as_ref",
+    "assert",
+    "assert_eq",
+    "audit",
+    "base",
+    "batch",
+    "batches",
+    "bool",
+    "change",
+    "chunk",
+    "chunks_mut",
+    "coherent",
+    "collect",
+    "common",
+    "consistent",
+    "const",
+    "count",
+    "coupled",
+    "crate",
+    "decoded",
+    "demo",
+    "effective",
+    "else",
+    "enumerate",
+    "event",
+    "expected",
+    "false",
+    "fault",
+    "fields",
+    "filter",
+    "first",
+    "first_divergence",
+    "fixture",
+    "fold",
+    "format",
+    "formula",
+    "from",
+    "from_fn",
+    "future",
+    "hits",
+    "hybrid",
+    "impl",
+    "include_str",
+    "into",
+    "is_empty",
+    "is_err",
+    "is_some_and",
+    "iter",
+    "iter_mut",
+    "join",
+    "json",
+    "known_replay",
+    "last",
+    "laws",
+    "limit",
+    "lines",
+    "map_err",
+    "map_or_else",
+    "matches",
+    "matrix",
+    "mismatched_moduli",
+    "mode",
+    "model",
+    "name",
+    "next",
+    "ok_or",
+    "output",
+    "parse",
+    "plain",
+    "position",
+    "pred",
+    "prediction",
+    "probe",
+    "proposed",
+    "push",
+    "range",
+    "reference",
+    "refuse_wrong_trace_binding",
+    "replay",
+    "residues",
+    "retried",
+    "return",
+    "seed",
+    "self",
+    "shadow",
+    "single",
+    "slot",
+    "state_json",
+    "states",
+    "step",
+    "struct",
+    "super",
+    "test",
+    "tests",
+    "tick",
+    "to_owned",
+    "to_string",
+    "trace",
+    "transition",
+    "triada",
+    "trial",
+    "true",
+    "type",
+    "unwrap",
+    "used",
+    "usize",
+    "veer",
+    "with_capacity",
+    "word",
+    "writeln",
+    "wrong"
+   ],
+   "method": "patterns"
+  },
+  {
+   "path": "src/formula.rs",
+   "bytes": 6691,
+   "sha256": "18a42feb0b2056bfe08e5ef2c26bf451e0bf28a3e433fba422c00136d01baa34",
+   "language": "rust",
+   "functions": [
+    {
+     "name": "next",
+     "line": 10
+    },
+    {
+     "name": "below",
+     "line": 17
+    },
+    {
+     "name": "arity",
+     "line": 29
+    },
+    {
+     "name": "evaluate",
+     "line": 38
+    },
+    {
+     "name": "random",
+     "line": 72
+    },
+    {
+     "name": "end",
+     "line": 84
+    },
+    {
+     "name": "splice",
+     "line": 92
+    },
+    {
+     "name": "breed",
+     "line": 99
+    },
+    {
+     "name": "keep",
+     "line": 110
+    },
+    {
+     "name": "combinations",
+     "line": 116
+    },
+    {
+     "name": "nursery",
+     "line": 144
+    },
+    {
+     "name": "propose",
+     "line": 186
+    },
+    {
+     "name": "grammar",
+     "line": 208
+    }
+   ],
+   "classes": [
+    {
+     "name": "Rng",
+     "line": 8
+    }
+   ],
+   "imports": [],
+   "identifiers": [
+    "BTreeMap",
+    "Clone",
+    "DATA",
+    "LEAVES",
+    "OnceLock",
+    "String",
+    "arity",
+    "as_bytes",
+    "assert_eq",
+    "below",
+    "best",
+    "branch",
+    "break",
+    "breed",
+    "bytes",
+    "char",
+    "child",
+    "cloned",
+    "code",
+    "collect",
+    "collections",
+    "combinations",
+    "const",
+    "continue",
+    "copy_within",
+    "count_ones",
+    "crate",
+    "cutoff",
+    "debug_assert_eq",
+    "depth",
+    "derive",
+    "else",
+    "enumerate",
+    "errors",
+    "evaluate",
+    "filter",
+    "format",
+    "get_or_init",
+    "grammar",
+    "impl",
+    "insert",
+    "into_iter",
+    "is_ascii_uppercase",
+    "is_none_or",
+    "iter",
+    "keep",
+    "leaf",
+    "left",
+    "loop",
+    "mask",
+    "match",
+    "names",
+    "next",
+    "nursery",
+    "partition_point",
+    "propose",
+    "push",
+    "random",
+    "repeat",
+    "return",
+    "rows",
+    "self",
+    "size",
+    "skip",
+    "sort",
+    "sort_by",
+    "span",
+    "splice",
+    "stack",
+    "start",
+    "static",
+    "struct",
+    "suffixes",
+    "super",
+    "sync",
+    "tail",
+    "test",
+    "tests",
+    "to_ascii_lowercase",
+    "to_ascii_uppercase",
+    "to_string",
+    "u128",
+    "usize",
+    "values",
+    "while",
+    "wrapping_add",
+    "wrapping_mul",
+    "x94D049BB133111EB",
+    "x9E3779B97F4A7C15",
+    "xBF58476D1CE4E5B9",
+    "xaaaaaaaa",
+    "xcccccccc",
+    "xe220a8397b1dcdaf",
+    "xf0f0f0f0",
+    "xff00ff00",
+    "xffff0000"
+   ],
+   "method": "patterns"
+  },
+  {
+   "path": "src/lib.rs",
+   "bytes": 140,
+   "sha256": "41868fa73f1dccc96d477177ca3da3bf6920f3b0cc690757971c821a9b88543b",
+   "language": "rust",
+   "functions": [],
+   "classes": [],
+   "imports": [],
+   "identifiers": [
+    "Result",
+    "String",
+    "experiment",
+    "forbid",
+    "formula",
+    "result",
+    "triada",
+    "type",
+    "unsafe_code",
+    "veer"
+   ],
+   "method": "patterns"
+  },
+  {
+   "path": "src/main.rs",
+   "bytes": 2607,
+   "sha256": "a3ce03dd5e78baa308e5c07fdeaaddb9168996d9bdc2093e1d98d942139a0b90",
+   "language": "rust",
+   "functions": [
+    {
+     "name": "command",
+     "line": 10
+    },
+    {
+     "name": "main",
+     "line": 54
+    }
+   ],
+   "classes": [],
+   "imports": [],
+   "identifiers": [
+    "BufRead",
+    "BufWriter",
+    "Change",
+    "Error",
+    "Fault",
+    "Hybrid",
+    "Mode",
+    "None",
+    "Read",
+    "Recorded",
+    "Result",
+    "Some",
+    "String",
+    "Write",
+    "_388_608",
+    "_388_609",
+    "args",
+    "as_str",
+    "audit",
+    "audit_row",
+    "batches",
+    "change",
+    "collect",
+    "command",
+    "coupled",
+    "demo",
+    "else",
+    "enumerate",
+    "eprintln",
+    "exit",
+    "experiment",
+    "false",
+    "fault",
+    "first",
+    "fixture",
+    "flush",
+    "forbid",
+    "format",
+    "into",
+    "io_err",
+    "is_some_and",
+    "json",
+    "last",
+    "limit",
+    "line",
+    "lines",
+    "lock",
+    "main",
+    "map_err",
+    "map_or",
+    "match",
+    "matrix",
+    "mode",
+    "parse",
+    "parse_observations",
+    "process",
+    "read_to_string",
+    "replay",
+    "return",
+    "seed",
+    "self",
+    "skip",
+    "slot",
+    "states",
+    "stdin",
+    "stdout",
+    "take",
+    "tick",
+    "to_string",
+    "triada",
+    "true",
+    "unsafe_code",
+    "usize",
+    "veer",
+    "veer_triada",
+    "word",
+    "writeln"
+   ],
+   "method": "patterns"
+  },
+  {
+   "path": "src/triada.rs",
+   "bytes": 10214,
+   "sha256": "6c6c8e4b66e224cb5861602645b69a34dacf0cc2f3619bbbddaa29e32460d4a9",
+   "language": "rust",
+   "functions": [
+    {
+     "name": "residues",
+     "line": 7
+    },
+    {
+     "name": "sum_word",
+     "line": 11
+    },
+    {
+     "name": "decode",
+     "line": 15
+    },
+    {
+     "name": "nullable",
+     "line": 30
+    },
+    {
+     "name": "json",
+     "line": 35
+    },
+    {
+     "name": "analyze",
+     "line": 50
+    },
+    {
+     "name": "audit_row",
+     "line": 74
+    },
+    {
+     "name": "parse",
+     "line": 105
+    },
+    {
+     "name": "json",
+     "line": 147
+    },
+    {
+     "name": "score",
+     "line": 164
+    },
+    {
+     "name": "exhaustive_single_channel",
+     "line": 259
+    },
+    {
+     "name": "no_false_certainty",
+     "line": 280
+    },
+    {
+     "name": "shared_bad_operand_evades_direct_addition",
+     "line": 298
+    },
+    {
+     "name": "independent_check",
+     "line": 309
+    }
+   ],
+   "classes": [
+    {
+     "name": "Audit",
+     "line": 21
+    },
+    {
+     "name": "Mode",
+     "line": 98
+    },
+    {
+     "name": "Change",
+     "line": 116
+    },
+    {
+     "name": "Fault",
+     "line": 130
+    },
+    {
+     "name": "Event",
+     "line": 137
+    }
+   ],
+   "imports": [],
+   "identifiers": [
+    "Audit",
+    "CAPACITY",
+    "Change",
+    "Clone",
+    "Coherent",
+    "Common",
+    "Copy",
+    "Debug",
+    "Display",
+    "Event",
+    "Fault",
+    "Hybrid",
+    "MODS",
+    "Mode",
+    "None",
+    "Option",
+    "PartialEq",
+    "Persistent",
+    "Plain",
+    "Range",
+    "Recorded",
+    "Result",
+    "Self",
+    "Single",
+    "Some",
+    "String",
+    "Triada",
+    "Word",
+    "accepted",
+    "after",
+    "analyze",
+    "assert",
+    "assert_eq",
+    "attempt",
+    "audit",
+    "audit_row",
+    "bool",
+    "bytes",
+    "change",
+    "changed",
+    "collect",
+    "consistent",
+    "const",
+    "contains",
+    "crate",
+    "decode",
+    "decoded",
+    "derive",
+    "else",
+    "enum",
+    "enumerate",
+    "event",
+    "exhaustive_single_channel",
+    "expected",
+    "false",
+    "fault",
+    "filter",
+    "filter_map",
+    "format",
+    "good",
+    "impl",
+    "independent_check",
+    "into",
+    "into_iter",
+    "is_ascii_digit",
+    "is_empty",
+    "is_err",
+    "is_none",
+    "is_some",
+    "is_some_and",
+    "iter",
+    "json",
+    "left",
+    "limit",
+    "line",
+    "map_err",
+    "map_or_else",
+    "match",
+    "matches",
+    "matches_operands",
+    "mismatched_moduli",
+    "mode",
+    "name",
+    "no_false_certainty",
+    "nullable",
+    "number",
+    "operands",
+    "other",
+    "parse",
+    "push",
+    "range_ok",
+    "residues",
+    "result",
+    "retried",
+    "return",
+    "score",
+    "self",
+    "shadow",
+    "shared_bad_operand_evades_direct_addition",
+    "slot",
+    "split",
+    "struct",
+    "sum_word",
+    "super",
+    "test",
+    "tests",
+    "then_some",
+    "tick",
+    "to_owned",
+    "to_string",
+    "to_vec",
+    "trim",
+    "true",
+    "type",
+    "unwrap",
+    "used",
+    "used_ok",
+    "usize",
+    "value",
+    "view",
+    "width",
+    "word"
+   ],
+   "method": "patterns"
+  },
+  {
+   "path": "src/veer.rs",
+   "bytes": 10899,
+   "sha256": "f87c203d662def0286d035a702b3df97195ff92da6828cc49891b446ca8b4b5c",
+   "language": "rust",
+   "functions": [
+    {
+     "name": "parse_observations",
+     "line": 10
+    },
+    {
+     "name": "new",
+     "line": 66
+    },
+    {
+     "name": "raw",
+     "line": 82
+    },
+    {
+     "name": "apply",
+     "line": 85
+    },
+    {
+     "name": "leader",
+     "line": 88
+    },
+    {
+     "name": "laws",
+     "line": 101
+    },
+    {
+     "name": "prediction",
+     "line": 106
+    },
+    {
+     "name": "state_json",
+     "line": 135
+    },
+    {
+     "name": "step",
+     "line": 152
+    },
+    {
+     "name": "atomic_failure",
+     "line": 291
+    },
+    {
+     "name": "thaw",
+     "line": 307
+    },
+    {
+     "name": "bounds",
+     "line": 317
+    }
+   ],
+   "classes": [
+    {
+     "name": "Learner",
+     "line": 52
+    }
+   ],
+   "imports": [],
+   "identifiers": [
+    "Batch",
+    "CAPACITY",
+    "Change",
+    "Clone",
+    "Event",
+    "Fault",
+    "Hybrid",
+    "Learner",
+    "MAX_TICKS",
+    "Mode",
+    "None",
+    "Option",
+    "Persistent",
+    "Result",
+    "Reverse",
+    "SIZE",
+    "Self",
+    "Some",
+    "String",
+    "apply",
+    "array",
+    "assert",
+    "assert_eq",
+    "atomic_failure",
+    "base",
+    "batch",
+    "batches",
+    "below",
+    "best",
+    "bits",
+    "bounds",
+    "breed",
+    "change",
+    "changed",
+    "clean",
+    "collect",
+    "const",
+    "continue",
+    "count",
+    "count_ones",
+    "counts",
+    "crate",
+    "current",
+    "derive",
+    "diff",
+    "effective",
+    "else",
+    "enumerate",
+    "error",
+    "evaluate",
+    "event",
+    "extend",
+    "extended",
+    "fault",
+    "fields",
+    "filter",
+    "first",
+    "fold",
+    "forks",
+    "format",
+    "formula",
+    "freq",
+    "from",
+    "from_fn",
+    "genes",
+    "impl",
+    "induction",
+    "into",
+    "is_empty",
+    "is_err",
+    "is_some",
+    "is_some_and",
+    "iter",
+    "iter_mut",
+    "known_mask",
+    "laws",
+    "leader",
+    "line",
+    "lines",
+    "lock",
+    "locked",
+    "map_err",
+    "mask",
+    "memory",
+    "mode",
+    "model",
+    "next",
+    "ones",
+    "order",
+    "parse",
+    "parse_observations",
+    "prediction",
+    "previous",
+    "proposals",
+    "propose",
+    "push",
+    "random",
+    "remembered",
+    "repeat_n",
+    "result",
+    "return",
+    "score",
+    "seed",
+    "self",
+    "shadow",
+    "slot",
+    "sort_unstable_by",
+    "split",
+    "state_json",
+    "step",
+    "streak",
+    "strength",
+    "struct",
+    "super",
+    "surprise",
+    "tact",
+    "test",
+    "tests",
+    "thaw",
+    "then",
+    "tick",
+    "ticks",
+    "to_owned",
+    "touched",
+    "trailing_zeros",
+    "triada",
+    "type",
+    "unwrap",
+    "usize",
+    "values",
+    "vote",
+    "votes",
+    "while",
+    "witness"
+   ],
+   "method": "patterns"
+  },
+  {
+   "path": "triada/__init__.py",
+   "bytes": 147,
+   "sha256": "c667faa303c57ed770cdeb046ef2999f8766526b486cdbc7baab4ea886b85b7e",
+   "language": "python",
+   "functions": [],
+   "classes": [],
+   "imports": [],
+   "identifiers": [
+    "__version__"
+   ]
+  },
+  {
+   "path": "triada/rns.py",
+   "bytes": 2952,
+   "sha256": "d42c0b52270c1a7ddeacbca02c78453c013f216e7c56e51f190e6308fd63c38d",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_crt",
+     "args": [
+      "moduli"
+     ],
+     "line": 16
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "n",
+      "redundant"
+     ],
+     "line": 23
+    },
+    {
+     "name": "_pick_redundant",
+     "args": [
+      "self"
+     ],
+     "line": 33
+    },
+    {
+     "name": "to_rns",
+     "args": [
+      "self",
+      "x"
+     ],
+     "line": 41
+    },
+    {
+     "name": "from_rns",
+     "args": [
+      "self",
+      "r"
+     ],
+     "line": 46
+    },
+    {
+     "name": "add",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 50
+    },
+    {
+     "name": "sub",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 53
+    },
+    {
+     "name": "mul",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 56
+    },
+    {
+     "name": "consistent",
+     "args": [
+      "self",
+      "r"
+     ],
+     "line": 59
+    }
+   ],
+   "classes": [
+    {
+     "name": "RNS",
+     "line": 22
+    }
+   ],
+   "imports": [
+    "math"
+   ],
+   "identifiers": [
+    "RNS",
+    "__all__",
+    "__init__",
+    "_crt",
+    "_pick_redundant",
+    "a",
+    "add",
+    "b",
+    "consistent",
+    "from_rns",
+    "k",
+    "m",
+    "moduli",
+    "mul",
+    "n",
+    "q",
+    "r",
+    "redundant",
+    "ri",
+    "self",
+    "sub",
+    "to_rns",
+    "total",
+    "w",
+    "weights",
+    "x",
+    "y"
+   ]
+  },
+  {
+   "path": "veer/__init__.py",
+   "bytes": 50,
+   "sha256": "e388d07f5234e207b3995a873d8df433670572cc59ebf71574d2d87d92208d6c",
+   "language": "python",
+   "functions": [],
+   "classes": [],
+   "imports": [],
+   "identifiers": [
+    "VERSION"
+   ]
+  },
+  {
+   "path": "veer/engine.py",
+   "bytes": 7280,
+   "sha256": "f017cd325860825e4abaed72bd6216cc6ba8ac6e638a221790e65abd1849ed8f",
+   "language": "python",
+   "functions": [
+    {
+     "name": "row_bits",
+     "args": [
+      "row"
+     ],
+     "line": 15
+    },
+    {
+     "name": "canonical",
+     "args": [
+      "obj"
+     ],
+     "line": 19
+    },
+    {
+     "name": "digest",
+     "args": [
+      "obj"
+     ],
+     "line": 25
+    },
+    {
+     "name": "indices",
+     "args": [
+      "mask"
+     ],
+     "line": 29
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "mode",
+      "seed",
+      "induction",
+      "arithmetic",
+      "crystallize"
+     ],
+     "line": 36
+    },
+    {
+     "name": "state",
+     "args": [
+      "self"
+     ],
+     "line": 59
+    },
+    {
+     "name": "raw_rules",
+     "args": [
+      "self"
+     ],
+     "line": 75
+    },
+    {
+     "name": "rules",
+     "args": [
+      "self"
+     ],
+     "line": 82
+    },
+    {
+     "name": "leader",
+     "args": [
+      "self"
+     ],
+     "line": 86
+    },
+    {
+     "name": "law",
+     "args": [
+      "self"
+     ],
+     "line": 101
+    },
+    {
+     "name": "raw",
+     "args": [
+      "self"
+     ],
+     "line": 104
+    },
+    {
+     "name": "forks",
+     "args": [
+      "self"
+     ],
+     "line": 107
+    },
+    {
+     "name": "learn",
+     "args": [
+      "self",
+      "batch"
+     ],
+     "line": 115
+    },
+    {
+     "name": "mature",
+     "args": [
+      "self"
+     ],
+     "line": 213
+    }
+   ],
+   "classes": [
+    {
+     "name": "Learner",
+     "line": 33
+    }
+   ],
+   "imports": [
+    ".",
+    ".formula",
+    "hashlib",
+    "json",
+    "veer_mini"
+   ],
+   "identifiers": [
+    "ELITE",
+    "Learner",
+    "REPLACE",
+    "SIZE",
+    "_",
+    "__init__",
+    "a",
+    "arithmetic",
+    "b",
+    "base",
+    "batch",
+    "bits",
+    "canonical",
+    "changed",
+    "child",
+    "cross",
+    "crystallize",
+    "digest",
+    "flag",
+    "forks",
+    "freq",
+    "i",
+    "indices",
+    "induction",
+    "j",
+    "k",
+    "law",
+    "leader",
+    "learn",
+    "mask",
+    "mature",
+    "memory",
+    "mode",
+    "n",
+    "now",
+    "obj",
+    "old_lock",
+    "ones",
+    "order",
+    "out",
+    "p",
+    "previous",
+    "proposals",
+    "proposer",
+    "r",
+    "raw",
+    "raw_rules",
+    "row",
+    "row_bits",
+    "rules",
+    "seed",
+    "self",
+    "slot",
+    "state",
+    "strength",
+    "surprise",
+    "surprise_i",
+    "thawed",
+    "top",
+    "touched",
+    "value",
+    "votes",
+    "w"
+   ]
+  },
+  {
+   "path": "veer/formula.py",
+   "bytes": 4750,
+   "sha256": "7d1e2703c972636d89c0f5199c43a77592a3c95da49c2e855d7f5c2b7b42c26a",
+   "language": "python",
+   "functions": [
+    {
+     "name": "evaluate",
+     "args": [
+      "code"
+     ],
+     "line": 19
+    },
+    {
+     "name": "display",
+     "args": [
+      "code"
+     ],
+     "line": 43
+    },
+    {
+     "name": "random_program",
+     "args": [
+      "rng",
+      "depth",
+      "rich"
+     ],
+     "line": 60
+    },
+    {
+     "name": "subtree_end",
+     "args": [
+      "p",
+      "pos"
+     ],
+     "line": 73
+    },
+    {
+     "name": "splice",
+     "args": [
+      "p",
+      "pos",
+      "branch"
+     ],
+     "line": 81
+    },
+    {
+     "name": "breed",
+     "args": [
+      "a",
+      "b",
+      "rng",
+      "rich"
+     ],
+     "line": 86
+    },
+    {
+     "name": "nursery",
+     "args": [],
+     "line": 95
+    },
+    {
+     "name": "extended_nursery",
+     "args": [],
+     "line": 109
+    },
+    {
+     "name": "suggest_extended",
+     "args": [
+      "mask",
+      "values",
+      "count"
+     ],
+     "line": 131
+    },
+    {
+     "name": "suggest",
+     "args": [
+      "mask",
+      "values",
+      "count"
+     ],
+     "line": 139
+    },
+    {
+     "name": "keep",
+     "args": [
+      "code"
+     ],
+     "line": 113
+    }
+   ],
+   "classes": [],
+   "imports": [
+    "functools",
+    "itertools",
+    "veer_mini"
+   ],
+   "identifiers": [
+    "LEAVES",
+    "LITERALS",
+    "MAX_NODES",
+    "OPS",
+    "TERNARY",
+    "_",
+    "a",
+    "b",
+    "best",
+    "branch",
+    "breed",
+    "by_rule",
+    "c",
+    "child",
+    "children",
+    "code",
+    "count",
+    "depth",
+    "display",
+    "evaluate",
+    "extended_nursery",
+    "i",
+    "j",
+    "keep",
+    "labels",
+    "leaves",
+    "mask",
+    "n",
+    "name",
+    "names",
+    "new",
+    "nursery",
+    "old",
+    "op",
+    "operators",
+    "p",
+    "pending",
+    "pos",
+    "random_program",
+    "ranked",
+    "rich",
+    "rng",
+    "rule",
+    "shift",
+    "size",
+    "splice",
+    "stack",
+    "subtree_end",
+    "suffixes",
+    "suggest",
+    "suggest_extended",
+    "token",
+    "values"
+   ]
+  }
+ ],
+ "skipped": []
+}

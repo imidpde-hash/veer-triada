@@ -1,0 +1,23 @@
+{
+  "selftest": {
+    "ok": true,
+    "got": {
+      "2047": 1,
+      "999999": 0,
+      "1000003": 3,
+      "3215031751": 2,
+      "4759123141": 3
+    }
+  },
+  "limit": 4294967296,
+  "threads": 3,
+  "seconds": 1346.47,
+  "segments": 128,
+  "primes_below_limit": 203280221,
+  "odd_composites_checked": 1607244637,
+  "composites_divisible_by_7_or_61_skipped": 336958790,
+  "strong_pseudoprimes_base2": 2251,
+  "strong_pseudoprimes_base2_and_7": 78,
+  "counterexamples_2_7_61": [],
+  "prime_sample_failures": []
+}

@@ -1,0 +1,20 @@
+{
+  "conflict": {
+    "plan_sha256": "af0202d65347cf1eca33eef5ca3a47180fae8ee4636b12543d245ee72a7dd27e",
+    "result": "PASSED",
+    "result_sha256": "abc9de2daab795c8937be1cc0f97f10b7a92a98ed9f78b5aadf0c438db2dd36a",
+    "verdict": "blocked"
+  },
+  "control": {
+    "plan_sha256": "25ffc0a338a69fb4d6c4e49417fdc8d84edac2a8412a07ba560377012d34e389",
+    "result": "PASSED",
+    "result_sha256": "d36e3076cd514d88c7d3a3e9584527275a0c9586e4ed0b5a9332d20ca0345e6b",
+    "verdict": "better"
+  },
+  "shift": {
+    "plan_sha256": "d7534b70efa2592555168d4a4cc7d4ad78335673b988c7c0ad9b2a56b4fbe47d",
+    "result": "PASSED",
+    "result_sha256": "b3e3ec89320d8ff1a203f68b3cf7ebb6a0e34fbcd04f7359a5e6ec72554d75d0",
+    "verdict": "worse"
+  }
+}

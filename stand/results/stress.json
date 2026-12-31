@@ -1,0 +1,26 @@
+{
+  "three": {
+    "total": 1536,
+    "changed": 1348,
+    "alarms": 0,
+    "differentLaw": 29,
+    "better": 9,
+    "worse": 10
+  },
+  "range": {
+    "total": 1536,
+    "changed": 0,
+    "alarms": 1536,
+    "differentLaw": 0,
+    "better": 0,
+    "worse": 0
+  },
+  "triada": {
+    "total": 1536,
+    "changed": 0,
+    "alarms": 1536,
+    "differentLaw": 0,
+    "better": 0,
+    "worse": 0
+  }
+}

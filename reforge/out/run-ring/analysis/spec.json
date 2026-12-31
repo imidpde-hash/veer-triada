@@ -1,0 +1,1293 @@
+{
+ "goal": "A standalone command-line program that answers one JSON request per run about ones'-complement (end-around-carry) arithmetic on n-bit words, that is arithmetic modulo 2^n - 1 with two representations of zero and a switch that suppresses minus zero, and about reducing a non-negative integer modulo 2^k - 1 or 2^k + 1, giving exactly the results the original gives.",
+ "interface": [
+  {
+   "name": "request",
+   "inputs": "One JSON value on standard input. A valid request is a JSON object with the four keys op (string, one of the op names below, exact and case-sensitive), n (integer word width, 2..64), canonical_zero (JSON boolean) and args (JSON array of integers whose length is fixed per op). Any other keys in the object are ignored.",
+   "outputs": "Exactly one JSON object on standard output, followed by a newline: either {\"ok\": true, \"result\": R} where R is a JSON integer (a JSON boolean for is_negative), or exactly {\"ok\": false} with no other keys. The exit code is 0 in both cases. Nothing is written to standard error."
+  },
+  {
+   "name": "canonical_zero",
+   "inputs": "JSON boolean, required in every request, also for ops it does not influence.",
+   "outputs": "true: whenever norm, add, sub, neg or rot would give minus zero (the all-ones word 2^n - 1) they give 0 instead. false: minus zero is kept as 2^n - 1. No other op is influenced by it."
+  },
+  {
+   "name": "norm",
+   "inputs": "args [a]",
+   "outputs": "word in 0..2^n - 1 (never 2^n - 1 when canonical_zero is true)"
+  },
+  {
+   "name": "add",
+   "inputs": "args [a, b]",
+   "outputs": "word, the end-around-carry sum"
+  },
+  {
+   "name": "sub",
+   "inputs": "args [a, b]",
+   "outputs": "word, the end-around-carry difference a minus b"
+  },
+  {
+   "name": "neg",
+   "inputs": "args [a]",
+   "outputs": "word, the bitwise complement of a"
+  },
+  {
+   "name": "rot",
+   "inputs": "args [a, k], k any integer (negative allowed)",
+   "outputs": "word, a rotated cyclically left by k positions"
+  },
+  {
+   "name": "ctz",
+   "inputs": "args [a]",
+   "outputs": "integer 0..n, number of trailing zero bits"
+  },
+  {
+   "name": "is_negative",
+   "inputs": "args [a]",
+   "outputs": "JSON boolean, whether the top bit of the word is set"
+  },
+  {
+   "name": "encode",
+   "inputs": "args [v], a signed integer",
+   "outputs": "word holding v in ones'-complement, or {\"ok\": false} when v does not fit"
+  },
+  {
+   "name": "decode",
+   "inputs": "args [a]",
+   "outputs": "signed integer in -(2^(n-1) - 1)..2^(n-1) - 1"
+  },
+  {
+   "name": "residue",
+   "inputs": "args [a]",
+   "outputs": "integer 0..2^n - 2, the value of the word modulo 2^n - 1"
+  },
+  {
+   "name": "mask",
+   "inputs": "args [] (empty)",
+   "outputs": "the integer 2^n - 1"
+  },
+  {
+   "name": "sign_bit",
+   "inputs": "args [] (empty)",
+   "outputs": "the integer 2^(n-1)"
+  },
+  {
+   "name": "fold",
+   "inputs": "args [x, k], x >= 0, 1 <= k <= 1024",
+   "outputs": "integer x mod (2^k - 1)"
+  },
+  {
+   "name": "nfold",
+   "inputs": "args [x, k], x >= 0, 1 <= k <= 1024",
+   "outputs": "integer x mod (2^k + 1)"
+  }
+ ],
+ "functions": [
+  {
+   "name": "norm",
+   "purpose": "Bring any integer into the n-bit word range, applying the minus-zero rule of the chosen mode."
+  },
+  {
+   "name": "add",
+   "purpose": "Add two words the way a ones'-complement adder with end-around carry does: a carry out of the top bit is added back into the lowest bit, so the sum is taken modulo 2^n - 1."
+  },
+  {
+   "name": "sub",
+   "purpose": "Subtract the second word from the first in the same arithmetic."
+  },
+  {
+   "name": "neg",
+   "purpose": "Negate a word in ones'-complement by inverting every bit (no plus one)."
+  },
+  {
+   "name": "rot",
+   "purpose": "Rotate a word cyclically, which multiplies it by 2^k modulo 2^n - 1. Negative k rotates right."
+  },
+  {
+   "name": "ctz",
+   "purpose": "Count trailing zero bits of a word, with n for the plus-zero word."
+  },
+  {
+   "name": "is_negative",
+   "purpose": "Tell whether the sign (top) bit of a word is set."
+  },
+  {
+   "name": "encode",
+   "purpose": "Turn a signed integer into its n-bit ones'-complement word."
+  },
+  {
+   "name": "decode",
+   "purpose": "Turn an n-bit ones'-complement word back into a signed integer, reading both zeros as 0."
+  },
+  {
+   "name": "residue",
+   "purpose": "Give the residue modulo 2^n - 1 that a word stands for, so that both zeros map to 0."
+  },
+  {
+   "name": "mask",
+   "purpose": "Report the all-ones word 2^n - 1, which is both the modulus and minus zero."
+  },
+  {
+   "name": "sign_bit",
+   "purpose": "Report the value of the top bit, 2^(n-1)."
+  },
+  {
+   "name": "fold",
+   "purpose": "Reduce a non-negative integer modulo 2^k - 1 (the cyclic, ones'-complement modulus), independent of any word width."
+  },
+  {
+   "name": "nfold",
+   "purpose": "Reduce a non-negative integer modulo 2^k + 1 (the negacyclic modulus), independent of any word width."
+  }
+ ],
+ "behaviour": [
+  "Notation used below: M = 2^n - 1 (the all-ones word, also called minus zero), S = 2^(n-1) (the top bit). For an integer argument a, a' is a reduced modulo 2^n into 0..2^n - 1 using the non-negative remainder. For a negative a this is the two's-complement pattern of its low n bits, for example with n = 8: -1 gives 255, -2 gives 254, -8 gives 248. Bits at or above position n are discarded, for example with n = 8: 261 gives 5, 256 gives 0.",
+  "The ring ops norm, add, sub, neg, rot, ctz, is_negative, decode and residue accept every integer argument within the harness limit, including negative values and values wider than n bits, and never fail for them. They first replace each word argument a by a'. A negative argument is therefore read as a bit pattern, not as a signed number: with n = 8, add of -1 and 1 treats -1 as 255 (minus zero), not as the ones'-complement -1 (254).",
+  "mask gives M and sign_bit gives S. With n = 64, mask gives 18446744073709551615.",
+  "norm: the result is a', except that when canonical_zero is true and a' = M the result is 0. With n = 8: norm of -1 is 255 when canonical_zero is false and 0 when true, norm of 511 is 255 (false) or 0 (true), norm of 256 is 0.",
+  "add with canonical_zero true: the result is (a' + b') mod M, a value in 0..M - 1. With n = 8: 5 + 250 gives 0, 255 + 255 gives 0, 200 + 100 gives 45.",
+  "add with canonical_zero false: the result is 0 only when a' = 0 and b' = 0. Otherwise it is the unique value in 1..M that is congruent to a' + b' modulo M. Equivalently: s = a' + b', and if s > M the result is s - M (end-around carry), otherwise s. With n = 8: 5 + 250 gives 255 (minus zero), 255 + 255 gives 255, 255 + 0 gives 255, 0 + 0 gives 0, 1 + 255 gives 1, 200 + 100 gives 45.",
+  "sub with canonical_zero true: the result is (a' - b') mod M, in 0..M - 1. With n = 8: 3 - 7 gives 251, 0 - 0 gives 0.",
+  "sub with canonical_zero false: the result is 0 only when a' = 0 and b' = M (plus zero minus minus zero). Otherwise it is the unique value in 1..M congruent to a' - b' modulo M. Hence x - x gives M for every x, including 0 - 0 = M, and x - 0 gives a' for a' not 0. With n = 8: 0 - 255 gives 0, 5 - 0 gives 5. With n = 3: 5 - 5 gives 7.",
+  "neg: the result is M - a' (every bit of a' inverted), except that with canonical_zero true a result of M becomes 0. So neg of 0 is M when canonical_zero is false and 0 when true, and neg of M is 0 in both modes. With n = 8: neg of 300 is 211 (300 reads as 44), neg of -1 is 0.",
+  "rot: let r = k mod n taken as the non-negative remainder, so negative k rotates right, k equal to n or any multiple of n gives r = 0 (no movement), and k of any size (for example 10^18 or -10^18) is accepted. The result is a' rotated cyclically left by r bit positions within n bits, after which canonical_zero true turns M into 0. Numerically, for a' other than 0 and M the result is a' * 2^r mod M. 0 stays 0, and M stays M (canonical_zero false) or becomes 0 (true). With n = 8: rot of 1 by -1 gives 128, by 9 gives 2, by 8 gives 1, rot of 3 by 7 gives 129. With n = 64: rot of 1 by -1 gives 9223372036854775808.",
+  "ctz: if a' = 0 the result is n, otherwise it is the number of trailing zero bits of a' (the position of its lowest set bit). Minus zero gives 0. The mode does not matter. With n = 8: ctz of 0 is 8, of 255 is 0, of 256 is 8, of -8 is 3, of 128 is 7.",
+  "is_negative: true exactly when a' >= S (bit n - 1 set), as a JSON boolean. The mode does not matter. Minus zero counts as negative. With n = 8: 255 gives true, 128 gives true, 127 gives false, -1 gives true, 256 gives false, 0 gives false.",
+  "encode: v must satisfy -(S - 1) <= v <= S - 1, otherwise the reply is {\"ok\": false}. For v >= 0 the result is v, for v < 0 it is M + v (that is M minus the magnitude of v). The result is never M, so encode never produces minus zero, and the mode does not matter. With n = 8: -1 gives 254, -127 gives 128, 127 gives 127, 0 gives 0, while 128 and -128 fail. With n = 2 only -1, 0 and 1 are accepted (-1 gives 2) and 2 fails.",
+  "decode: if a' >= S the result is a' - M, otherwise a'. Results lie in -(S - 1)..S - 1. Minus zero decodes to 0, S decodes to -(S - 1). The mode does not matter. With n = 8: 255 gives 0, 128 gives -127, 127 gives 127, -2 gives -1, 261 gives 5.",
+  "decode undoes encode: decode(encode(v)) = v for every v that encode accepts. For v, w and v + w all within -(S - 1)..S - 1, decoding the add of encode(v) and encode(w) gives v + w in both modes.",
+  "residue: the result is a' mod M, in 0..M - 1. Both zeros give 0. The mode does not matter. With n = 8: 255 gives 0, 254 gives 254, 300 gives 44, -1 gives 0.",
+  "In canonical_zero true mode, norm, add, sub, neg and rot never give M. In canonical_zero false mode they can give M (minus zero). In both modes their results lie in 0..M.",
+  "fold: args are [x, k]. The reply is {\"ok\": false} if x < 0, k < 1 or k > 1024. Otherwise the result is x mod (2^k - 1), in 0..2^k - 2. For k = 1 the result is always 0. fold(0, k) = 0, fold(2^k - 1, k) = 0, fold(2^k, k) = 1. n and canonical_zero must still be valid but do not change the result. Examples: fold(255, 8) = 0, fold(256, 8) = 1, fold(7, 1) = 0, fold(2^100, 7) = 4.",
+  "nfold: args are [x, k], with the same validation as fold. The result is x mod (2^k + 1), in 0..2^k (2^k itself can occur). n and canonical_zero do not change the result. Examples: nfold(2, 1) = 2, nfold(3, 1) = 0, nfold(256, 8) = 256, nfold(2^100, 7) = 4, nfold(0, k) = 0.",
+  "Invalid requests give exactly {\"ok\": false}: input that is not a JSON object (array, string, number, null, boolean), a missing key among op, n, canonical_zero, args, an op that is not one of the fourteen names (names are exact and case-sensitive, so ADD or Add fail), n that is not an integer, a boolean or outside 2..64 (n = 1, 0, 65 fail), canonical_zero that is not a JSON boolean (1, 0, the string true, null fail), args that is not an array, an args length other than 2 for add, sub, rot, fold, nfold, 1 for norm, neg, ctz, is_negative, encode, decode, residue and 0 for mask, sign_bit, and any argument that is not an integer (floats such as 1.5 and also 2.0, booleans, strings, null, arrays, objects) or whose absolute value is 2^1024 or more.",
+  "Arguments with absolute value up to 2^1024 - 1 are accepted. With n = 64 and canonical_zero true, add of 2^1024 - 1 and 2^1024 - 1 gives 0, since both read as 2^64 - 1.",
+  "n and canonical_zero are validated for every op, including fold, nfold, mask and sign_bit, even where their value has no effect.",
+  "Each run is deterministic and independent: the same request always gives the same reply, and no state is kept between runs.",
+  "Every request, valid or not, completes in well under one second on a normal desktop machine (observed maximum about 0.16 s per process including interpreter start-up)."
+ ],
+ "constraints": [
+  "Python 3.10 or newer, standard library only, no third-party packages.",
+  "Must not read, load, call or embed the original program.",
+  "Word width n is limited to 2..64 for every request. Wider widths are rejected with {\"ok\": false}.",
+  "Integer arguments are limited to absolute value below 2^1024, and the width k of fold and nfold to 1..1024.",
+  "Never crash, hang or print a traceback: every input, including malformed JSON, empty input and non-object JSON, gives one JSON object on standard output and exit code 0.",
+  "Invalid input of any kind gives exactly {\"ok\": false}, with no message or extra keys.",
+  "Booleans are never accepted where an integer is expected, even though some languages treat them as 0 and 1, and canonical_zero accepts only true or false.",
+  "Integers in the reply are exact (arbitrary precision), never floats or strings."
+ ],
+ "excluded": [
+  "The internal structure of the original: how its operations are built from one another, how its reductions are computed step by step, and what intermediate values it keeps.",
+  "The names of its internal helpers, variables, attributes and files, its module, file and type layout, and its comments and documentation text.",
+  "The exception types and error messages the original raises internally. Only the externally visible {\"ok\": false} reply is part of this specification.",
+  "Any other code of the same project, which served only as context for this analysis."
+ ],
+ "contradictions": [
+  {
+   "improve": "Suppressing minus zero (canonical_zero true) makes every zero test and every equality test on results reliable, because each residue has exactly one word, so loops that wait for zero terminate.",
+   "worsens": "Faithfulness to the historical machine: the minus-zero trap that makes certain old programs hang can no longer be reproduced, and every result of norm, add, sub, neg and rot pays an extra comparison."
+  },
+  {
+   "improve": "Reading every integer as its low n-bit pattern makes the word ops total: they never fail on negative or oversized input, which suits a hardware-like word model.",
+   "worsens": "Caller mistakes are silently hidden, and a signed value such as -1 passed directly is read as minus zero instead of the ones'-complement minus one, so callers must remember to use encode first."
+  },
+  {
+   "improve": "Hard harness limits (n at most 64, arguments below 2^1024, fold width at most 1024) guarantee bounded time and memory, so the program can never hang.",
+   "worsens": "Coverage: the original itself computes happily for wider words, larger integers and larger fold widths, and the harness rejects those requests although they have well-defined answers."
+  },
+  {
+   "improve": "Strict type checking (no booleans, no integral floats, exact keys) makes the oracle reply predictable and identical across implementations.",
+   "worsens": "Convenience and compatibility: inputs such as 2.0 or true that the original library would treat as numbers are refused."
+  }
+ ],
+ "examples": [
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     5,
+     250
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 255
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     5,
+     250
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     255,
+     255
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 255
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     255,
+     255
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     200,
+     100
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 45
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     1,
+     255
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 1
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     0,
+     0
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     -1,
+     1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 1
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     261,
+     1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 6
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 2,
+    "canonical_zero": true,
+    "args": [
+     2,
+     2
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 1
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 64,
+    "canonical_zero": false,
+    "args": [
+     18446744073709551615,
+     18446744073709551615
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 18446744073709551615
+   }
+  },
+  {
+   "input": {
+    "op": "sub",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     0,
+     0
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 255
+   }
+  },
+  {
+   "input": {
+    "op": "sub",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     0,
+     0
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "sub",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     0,
+     255
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "sub",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     3,
+     7
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 251
+   }
+  },
+  {
+   "input": {
+    "op": "sub",
+    "n": 3,
+    "canonical_zero": false,
+    "args": [
+     5,
+     5
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 7
+   }
+  },
+  {
+   "input": {
+    "op": "sub",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     5,
+     0
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 5
+   }
+  },
+  {
+   "input": {
+    "op": "neg",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     0
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 255
+   }
+  },
+  {
+   "input": {
+    "op": "neg",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     0
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "neg",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     255
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "neg",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     300
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 211
+   }
+  },
+  {
+   "input": {
+    "op": "rot",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     1,
+     -1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 128
+   }
+  },
+  {
+   "input": {
+    "op": "rot",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     1,
+     9
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 2
+   }
+  },
+  {
+   "input": {
+    "op": "rot",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     255,
+     3
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 255
+   }
+  },
+  {
+   "input": {
+    "op": "rot",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     255,
+     3
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "rot",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     1,
+     1000000000000000000
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 1
+   }
+  },
+  {
+   "input": {
+    "op": "rot",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     3,
+     7
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 129
+   }
+  },
+  {
+   "input": {
+    "op": "rot",
+    "n": 64,
+    "canonical_zero": true,
+    "args": [
+     1,
+     -1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 9223372036854775808
+   }
+  },
+  {
+   "input": {
+    "op": "ctz",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     0
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 8
+   }
+  },
+  {
+   "input": {
+    "op": "ctz",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     255
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "ctz",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     256
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 8
+   }
+  },
+  {
+   "input": {
+    "op": "ctz",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     -8
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 3
+   }
+  },
+  {
+   "input": {
+    "op": "is_negative",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     255
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": true
+   }
+  },
+  {
+   "input": {
+    "op": "is_negative",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     127
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": false
+   }
+  },
+  {
+   "input": {
+    "op": "is_negative",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     -1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": true
+   }
+  },
+  {
+   "input": {
+    "op": "is_negative",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     256
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": false
+   }
+  },
+  {
+   "input": {
+    "op": "encode",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     -1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 254
+   }
+  },
+  {
+   "input": {
+    "op": "encode",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     -127
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 128
+   }
+  },
+  {
+   "input": {
+    "op": "encode",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     127
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 127
+   }
+  },
+  {
+   "input": {
+    "op": "encode",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     128
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "encode",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     -128
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "encode",
+    "n": 2,
+    "canonical_zero": true,
+    "args": [
+     2
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "encode",
+    "n": 2,
+    "canonical_zero": false,
+    "args": [
+     -1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 2
+   }
+  },
+  {
+   "input": {
+    "op": "decode",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     255
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "decode",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     128
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": -127
+   }
+  },
+  {
+   "input": {
+    "op": "decode",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     -2
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": -1
+   }
+  },
+  {
+   "input": {
+    "op": "decode",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     261
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 5
+   }
+  },
+  {
+   "input": {
+    "op": "residue",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     255
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "residue",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     300
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 44
+   }
+  },
+  {
+   "input": {
+    "op": "residue",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     -1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "norm",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     -1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 255
+   }
+  },
+  {
+   "input": {
+    "op": "norm",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     -1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "norm",
+    "n": 8,
+    "canonical_zero": false,
+    "args": [
+     511
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 255
+   }
+  },
+  {
+   "input": {
+    "op": "mask",
+    "n": 64,
+    "canonical_zero": true,
+    "args": []
+   },
+   "output": {
+    "ok": true,
+    "result": 18446744073709551615
+   }
+  },
+  {
+   "input": {
+    "op": "sign_bit",
+    "n": 8,
+    "canonical_zero": false,
+    "args": []
+   },
+   "output": {
+    "ok": true,
+    "result": 128
+   }
+  },
+  {
+   "input": {
+    "op": "fold",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     255,
+     8
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "fold",
+    "n": 32,
+    "canonical_zero": false,
+    "args": [
+     256,
+     8
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 1
+   }
+  },
+  {
+   "input": {
+    "op": "fold",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     7,
+     1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 0
+   }
+  },
+  {
+   "input": {
+    "op": "fold",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     1267650600228229401496703205376,
+     7
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 4
+   }
+  },
+  {
+   "input": {
+    "op": "nfold",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     2,
+     1
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 2
+   }
+  },
+  {
+   "input": {
+    "op": "nfold",
+    "n": 16,
+    "canonical_zero": false,
+    "args": [
+     256,
+     8
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 256
+   }
+  },
+  {
+   "input": {
+    "op": "nfold",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     1267650600228229401496703205376,
+     7
+    ]
+   },
+   "output": {
+    "ok": true,
+    "result": 4
+   }
+  },
+  {
+   "input": {
+    "op": "fold",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     5,
+     0
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "fold",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     -1,
+     3
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "nfold",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     5,
+     1025
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "fold",
+    "n": 1,
+    "canonical_zero": true,
+    "args": [
+     5,
+     3
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "mul",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     1,
+     2
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 65,
+    "canonical_zero": true,
+    "args": [
+     1,
+     2
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 1,
+    "canonical_zero": true,
+    "args": [
+     1,
+     2
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": 1,
+    "args": [
+     1,
+     2
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     1.5,
+     1
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     true,
+     1
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     1
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "mask",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     0
+    ]
+   },
+   "output": {
+    "ok": false
+   }
+  },
+  {
+   "input": {
+    "op": "add",
+    "n": 8,
+    "canonical_zero": true,
+    "args": [
+     1,
+     2
+    ],
+    "note": "extra keys are ignored"
+   },
+   "output": {
+    "ok": true,
+    "result": 3
+   }
+  },
+  {
+   "input": [
+    "add",
+    8,
+    true,
+    [
+     1,
+     2
+    ]
+   ],
+   "output": {
+    "ok": false
+   }
+  }
+ ]
+}

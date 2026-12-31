@@ -1,0 +1,6 @@
+{"adds_to": "spec.json, which stays unchanged", "unit": "U33",
+ "rule": "Refuse whenever at least one plane is a negative number, whatever count is.",
+ "reason": "The spec excludes negative planes. A refusal is safer than an answer without meaning.",
+ "examples": [{"input": {"unit": "U33", "args": [[-1], 3]}, "output": {"error": true}},
+              {"input": {"unit": "U33", "args": [[1, -1], 2]}, "output": {"error": true}},
+              {"input": {"unit": "U33", "args": [[-4], 0]}, "output": {"error": true}}]}

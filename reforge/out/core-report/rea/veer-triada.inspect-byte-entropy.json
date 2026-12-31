@@ -1,0 +1,769 @@
+{
+ "evidence_id": "ev_9053292d27397f16c94373339c0cc0da7d30ac8cbdeed5cf944961d3d6e50a09",
+ "subject": {
+  "name": "veer-triada",
+  "digest": {
+   "sha256": "9da073c0e660aa89b62a8ab827e6012a21257b5e77f71afd4afa1a23db6c671b"
+  },
+  "local_path": "<local-path>",
+  "format": "file",
+  "architecture": null
+ },
+ "provider": {
+  "id": "byte-entropy",
+  "name": "REA byte entropy",
+  "version": "1"
+ },
+ "analysis_profile": null,
+ "predicate_type": "rea.analysis",
+ "operation": "inspect_byte_entropy",
+ "parameters": {
+  "path": "<local-path>",
+  "block_size": 4096,
+  "offset": 0
+ },
+ "raw_result": null,
+ "normalized_result": {
+  "artifact": {
+   "path": "<local-path>",
+   "bytes": 568056,
+   "sha256": "9da073c0e660aa89b62a8ab827e6012a21257b5e77f71afd4afa1a23db6c671b"
+  },
+  "block_size": 4096,
+  "window": {
+   "offset": 0,
+   "length": 568056
+  },
+  "file_entropy": 6.2534,
+  "thresholds": {
+   "high": 7.2,
+   "low": 1
+  },
+  "blocks": [
+   {
+    "offset": 0,
+    "length": 4096,
+    "entropy": 3.3789
+   },
+   {
+    "offset": 4096,
+    "length": 4096,
+    "entropy": 2.0761
+   },
+   {
+    "offset": 8192,
+    "length": 4096,
+    "entropy": 2.0556
+   },
+   {
+    "offset": 12288,
+    "length": 4096,
+    "entropy": 2.1661
+   },
+   {
+    "offset": 16384,
+    "length": 4096,
+    "entropy": 2.1019
+   },
+   {
+    "offset": 20480,
+    "length": 4096,
+    "entropy": 2.2011
+   },
+   {
+    "offset": 24576,
+    "length": 4096,
+    "entropy": 2.2542
+   },
+   {
+    "offset": 28672,
+    "length": 4096,
+    "entropy": 2.9671
+   },
+   {
+    "offset": 32768,
+    "length": 4096,
+    "entropy": 5.833
+   },
+   {
+    "offset": 36864,
+    "length": 4096,
+    "entropy": 5.4288
+   },
+   {
+    "offset": 40960,
+    "length": 4096,
+    "entropy": 5.8394
+   },
+   {
+    "offset": 45056,
+    "length": 4096,
+    "entropy": 5.6169
+   },
+   {
+    "offset": 49152,
+    "length": 4096,
+    "entropy": 5.0061
+   },
+   {
+    "offset": 53248,
+    "length": 4096,
+    "entropy": 5.3603
+   },
+   {
+    "offset": 57344,
+    "length": 4096,
+    "entropy": 4.7215
+   },
+   {
+    "offset": 61440,
+    "length": 4096,
+    "entropy": 5.1287
+   },
+   {
+    "offset": 65536,
+    "length": 4096,
+    "entropy": 5.4676
+   },
+   {
+    "offset": 69632,
+    "length": 4096,
+    "entropy": 6.3781
+   },
+   {
+    "offset": 73728,
+    "length": 4096,
+    "entropy": 5.2103
+   },
+   {
+    "offset": 77824,
+    "length": 4096,
+    "entropy": 4.8244
+   },
+   {
+    "offset": 81920,
+    "length": 4096,
+    "entropy": 4.7821
+   },
+   {
+    "offset": 86016,
+    "length": 4096,
+    "entropy": 4.9088
+   },
+   {
+    "offset": 90112,
+    "length": 4096,
+    "entropy": 4.8803
+   },
+   {
+    "offset": 94208,
+    "length": 4096,
+    "entropy": 4.7545
+   },
+   {
+    "offset": 98304,
+    "length": 4096,
+    "entropy": 4.9542
+   },
+   {
+    "offset": 102400,
+    "length": 4096,
+    "entropy": 5.2486
+   },
+   {
+    "offset": 106496,
+    "length": 4096,
+    "entropy": 5.4045
+   },
+   {
+    "offset": 110592,
+    "length": 4096,
+    "entropy": 6.0835
+   },
+   {
+    "offset": 114688,
+    "length": 4096,
+    "entropy": 5.7907
+   },
+   {
+    "offset": 118784,
+    "length": 4096,
+    "entropy": 5.8217
+   },
+   {
+    "offset": 122880,
+    "length": 4096,
+    "entropy": 6.1176
+   },
+   {
+    "offset": 126976,
+    "length": 4096,
+    "entropy": 5.6285
+   },
+   {
+    "offset": 131072,
+    "length": 4096,
+    "entropy": 5.4937
+   },
+   {
+    "offset": 135168,
+    "length": 4096,
+    "entropy": 6.1123
+   },
+   {
+    "offset": 139264,
+    "length": 4096,
+    "entropy": 6.3325
+   },
+   {
+    "offset": 143360,
+    "length": 4096,
+    "entropy": 5.5956
+   },
+   {
+    "offset": 147456,
+    "length": 4096,
+    "entropy": 6.1207
+   },
+   {
+    "offset": 151552,
+    "length": 4096,
+    "entropy": 5.8567
+   },
+   {
+    "offset": 155648,
+    "length": 4096,
+    "entropy": 4.836
+   },
+   {
+    "offset": 159744,
+    "length": 4096,
+    "entropy": 4.8953
+   },
+   {
+    "offset": 163840,
+    "length": 4096,
+    "entropy": 5.9722
+   },
+   {
+    "offset": 167936,
+    "length": 4096,
+    "entropy": 5.7948
+   },
+   {
+    "offset": 172032,
+    "length": 4096,
+    "entropy": 6.0641
+   },
+   {
+    "offset": 176128,
+    "length": 4096,
+    "entropy": 5.7164
+   },
+   {
+    "offset": 180224,
+    "length": 4096,
+    "entropy": 6.0836
+   },
+   {
+    "offset": 184320,
+    "length": 4096,
+    "entropy": 6.4387
+   },
+   {
+    "offset": 188416,
+    "length": 4096,
+    "entropy": 6.386
+   },
+   {
+    "offset": 192512,
+    "length": 4096,
+    "entropy": 6.1199
+   },
+   {
+    "offset": 196608,
+    "length": 4096,
+    "entropy": 6.1461
+   },
+   {
+    "offset": 200704,
+    "length": 4096,
+    "entropy": 6.145
+   },
+   {
+    "offset": 204800,
+    "length": 4096,
+    "entropy": 6.3412
+   },
+   {
+    "offset": 208896,
+    "length": 4096,
+    "entropy": 6.0879
+   },
+   {
+    "offset": 212992,
+    "length": 4096,
+    "entropy": 6.0466
+   },
+   {
+    "offset": 217088,
+    "length": 4096,
+    "entropy": 6.0237
+   },
+   {
+    "offset": 221184,
+    "length": 4096,
+    "entropy": 6.078
+   },
+   {
+    "offset": 225280,
+    "length": 4096,
+    "entropy": 6.0355
+   },
+   {
+    "offset": 229376,
+    "length": 4096,
+    "entropy": 6.2329
+   },
+   {
+    "offset": 233472,
+    "length": 4096,
+    "entropy": 6.3375
+   },
+   {
+    "offset": 237568,
+    "length": 4096,
+    "entropy": 6.329
+   },
+   {
+    "offset": 241664,
+    "length": 4096,
+    "entropy": 6.2034
+   },
+   {
+    "offset": 245760,
+    "length": 4096,
+    "entropy": 5.5646
+   },
+   {
+    "offset": 249856,
+    "length": 4096,
+    "entropy": 5.5691
+   },
+   {
+    "offset": 253952,
+    "length": 4096,
+    "entropy": 5.5747
+   },
+   {
+    "offset": 258048,
+    "length": 4096,
+    "entropy": 5.5766
+   },
+   {
+    "offset": 262144,
+    "length": 4096,
+    "entropy": 5.7918
+   },
+   {
+    "offset": 266240,
+    "length": 4096,
+    "entropy": 6.0375
+   },
+   {
+    "offset": 270336,
+    "length": 4096,
+    "entropy": 6.3766
+   },
+   {
+    "offset": 274432,
+    "length": 4096,
+    "entropy": 6.0024
+   },
+   {
+    "offset": 278528,
+    "length": 4096,
+    "entropy": 6.264
+   },
+   {
+    "offset": 282624,
+    "length": 4096,
+    "entropy": 5.8734
+   },
+   {
+    "offset": 286720,
+    "length": 4096,
+    "entropy": 6.0803
+   },
+   {
+    "offset": 290816,
+    "length": 4096,
+    "entropy": 5.8792
+   },
+   {
+    "offset": 294912,
+    "length": 4096,
+    "entropy": 6.1002
+   },
+   {
+    "offset": 299008,
+    "length": 4096,
+    "entropy": 6.3833
+   },
+   {
+    "offset": 303104,
+    "length": 4096,
+    "entropy": 6.1807
+   },
+   {
+    "offset": 307200,
+    "length": 4096,
+    "entropy": 6.1934
+   },
+   {
+    "offset": 311296,
+    "length": 4096,
+    "entropy": 6.2886
+   },
+   {
+    "offset": 315392,
+    "length": 4096,
+    "entropy": 6.2657
+   },
+   {
+    "offset": 319488,
+    "length": 4096,
+    "entropy": 6.272
+   },
+   {
+    "offset": 323584,
+    "length": 4096,
+    "entropy": 6.2028
+   },
+   {
+    "offset": 327680,
+    "length": 4096,
+    "entropy": 6.2857
+   },
+   {
+    "offset": 331776,
+    "length": 4096,
+    "entropy": 6.031
+   },
+   {
+    "offset": 335872,
+    "length": 4096,
+    "entropy": 6.1054
+   },
+   {
+    "offset": 339968,
+    "length": 4096,
+    "entropy": 6.1779
+   },
+   {
+    "offset": 344064,
+    "length": 4096,
+    "entropy": 6.1013
+   },
+   {
+    "offset": 348160,
+    "length": 4096,
+    "entropy": 6.0067
+   },
+   {
+    "offset": 352256,
+    "length": 4096,
+    "entropy": 6.2012
+   },
+   {
+    "offset": 356352,
+    "length": 4096,
+    "entropy": 6.0248
+   },
+   {
+    "offset": 360448,
+    "length": 4096,
+    "entropy": 5.8836
+   },
+   {
+    "offset": 364544,
+    "length": 4096,
+    "entropy": 6.0623
+   },
+   {
+    "offset": 368640,
+    "length": 4096,
+    "entropy": 6.321
+   },
+   {
+    "offset": 372736,
+    "length": 4096,
+    "entropy": 6.378
+   },
+   {
+    "offset": 376832,
+    "length": 4096,
+    "entropy": 6.2358
+   },
+   {
+    "offset": 380928,
+    "length": 4096,
+    "entropy": 5.912
+   },
+   {
+    "offset": 385024,
+    "length": 4096,
+    "entropy": 6.11
+   },
+   {
+    "offset": 389120,
+    "length": 4096,
+    "entropy": 6.2775
+   },
+   {
+    "offset": 393216,
+    "length": 4096,
+    "entropy": 6.2116
+   },
+   {
+    "offset": 397312,
+    "length": 4096,
+    "entropy": 6.179
+   },
+   {
+    "offset": 401408,
+    "length": 4096,
+    "entropy": 6.2839
+   },
+   {
+    "offset": 405504,
+    "length": 4096,
+    "entropy": 6.3435
+   },
+   {
+    "offset": 409600,
+    "length": 4096,
+    "entropy": 6.0023
+   },
+   {
+    "offset": 413696,
+    "length": 4096,
+    "entropy": 6.0653
+   },
+   {
+    "offset": 417792,
+    "length": 4096,
+    "entropy": 6.0229
+   },
+   {
+    "offset": 421888,
+    "length": 4096,
+    "entropy": 6.1367
+   },
+   {
+    "offset": 425984,
+    "length": 4096,
+    "entropy": 6.0856
+   },
+   {
+    "offset": 430080,
+    "length": 4096,
+    "entropy": 6.1963
+   },
+   {
+    "offset": 434176,
+    "length": 4096,
+    "entropy": 5.8585
+   },
+   {
+    "offset": 438272,
+    "length": 4096,
+    "entropy": 5.6501
+   },
+   {
+    "offset": 442368,
+    "length": 4096,
+    "entropy": 5.9038
+   },
+   {
+    "offset": 446464,
+    "length": 4096,
+    "entropy": 5.9941
+   },
+   {
+    "offset": 450560,
+    "length": 4096,
+    "entropy": 5.9392
+   },
+   {
+    "offset": 454656,
+    "length": 4096,
+    "entropy": 5.8774
+   },
+   {
+    "offset": 458752,
+    "length": 4096,
+    "entropy": 5.6872
+   },
+   {
+    "offset": 462848,
+    "length": 4096,
+    "entropy": 5.7908
+   },
+   {
+    "offset": 466944,
+    "length": 4096,
+    "entropy": 5.9589
+   },
+   {
+    "offset": 471040,
+    "length": 4096,
+    "entropy": 6.3979
+   },
+   {
+    "offset": 475136,
+    "length": 4096,
+    "entropy": 6.242
+   },
+   {
+    "offset": 479232,
+    "length": 4096,
+    "entropy": 6.1821
+   },
+   {
+    "offset": 483328,
+    "length": 4096,
+    "entropy": 6.2252
+   },
+   {
+    "offset": 487424,
+    "length": 4096,
+    "entropy": 6.5803
+   },
+   {
+    "offset": 491520,
+    "length": 4096,
+    "entropy": 6.4995
+   },
+   {
+    "offset": 495616,
+    "length": 4096,
+    "entropy": 6.122
+   },
+   {
+    "offset": 499712,
+    "length": 4096,
+    "entropy": 5.9918
+   },
+   {
+    "offset": 503808,
+    "length": 4096,
+    "entropy": 6.4303
+   },
+   {
+    "offset": 507904,
+    "length": 4096,
+    "entropy": 6.2825
+   },
+   {
+    "offset": 512000,
+    "length": 4096,
+    "entropy": 6.2867
+   },
+   {
+    "offset": 516096,
+    "length": 4096,
+    "entropy": 6.5105
+   },
+   {
+    "offset": 520192,
+    "length": 4096,
+    "entropy": 6.3318
+   },
+   {
+    "offset": 524288,
+    "length": 4096,
+    "entropy": 6.4175
+   },
+   {
+    "offset": 528384,
+    "length": 4096,
+    "entropy": 6.4904
+   },
+   {
+    "offset": 532480,
+    "length": 4096,
+    "entropy": 6.4524
+   },
+   {
+    "offset": 536576,
+    "length": 4096,
+    "entropy": 6.1149
+   },
+   {
+    "offset": 540672,
+    "length": 4096,
+    "entropy": 4.8975
+   },
+   {
+    "offset": 544768,
+    "length": 4096,
+    "entropy": 1.2302
+   },
+   {
+    "offset": 548864,
+    "length": 4096,
+    "entropy": 1.302
+   },
+   {
+    "offset": 552960,
+    "length": 4096,
+    "entropy": 1.0915
+   },
+   {
+    "offset": 557056,
+    "length": 4096,
+    "entropy": 1.0334
+   },
+   {
+    "offset": 561152,
+    "length": 4096,
+    "entropy": 0.0456
+   },
+   {
+    "offset": 565248,
+    "length": 2808,
+    "entropy": 2.649
+   }
+  ],
+  "runs": [
+   {
+    "offset": 561152,
+    "length": 4096,
+    "classification": "low"
+   }
+  ],
+  "limitations": [
+   "Entropy does not prove encryption; compressed and encrypted bytes cannot be distinguished by this measure.",
+   "Entropy is rounded to four decimal places; thresholds classify those reported values. Small blocks can underestimate entropy.",
+   "The file-wide hash and entropy cover the entire file; blocks and runs cover only the selected window. Empty input has entropy 0 by convention."
+  ]
+ },
+ "confidence": "observed",
+ "authority": "shipped-artifact",
+ "environment": null,
+ "limitations": [
+  "Entropy does not prove encryption; compressed and encrypted bytes cannot be distinguished by this measure.",
+  "Entropy is rounded to four decimal places; thresholds classify those reported values. Small blocks can underestimate entropy.",
+  "The file-wide hash and entropy cover the entire file; blocks and runs cover only the selected window. Empty input has entropy 0 by convention."
+ ],
+ "relationship_coverage": null,
+ "locations": [
+  {
+   "kind": "artifact-path",
+   "path": "<local-path>"
+  }
+ ],
+ "evidence_links": [],
+ "caller_input_path": "<local-path>"
+}

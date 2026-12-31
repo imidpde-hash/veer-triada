@@ -1,0 +1,34 @@
+{
+ "root": "veer-triada",
+ "files": [
+  {
+   "path": "veer-triada",
+   "bytes": 568056,
+   "sha256": "9da073c0e660aa89b62a8ab827e6012a21257b5e77f71afd4afa1a23db6c671b",
+   "language": "binary",
+   "format": "elf",
+   "inspection": {
+    "file": "veer-triada",
+    "format": "elf",
+    "facts": {
+     "architecture": "amd64",
+     "bits": 64,
+     "exports": [],
+     "entropy": 6.2534,
+     "high_entropy_ranges": 0
+    },
+    "evidence": {
+     "inspect-native-exports": "ev_accba571716cd65b0add000207b6399f8a7e723cb7724ddda3fc4b2a454765f8",
+     "inspect-elf-notes": "ev_4c0122d0eb6b13ea8b79bf2024f56602429f46eff068a129f9e8a54f30f85824",
+     "inspect-byte-entropy": "ev_9053292d27397f16c94373339c0cc0da7d30ac8cbdeed5cf944961d3d6e50a09",
+     "inspect-rust-binary": "ev_754e3e8bba3dcdaac1de90bc3b732fcd30600e411460ad2d71aaa23c4942d5cd",
+     "inspect-go-binary": "ev_611c145361636b0cfd0d235cf4137e6ef177b1d4fe1cf98f5cbd9612bc21772b"
+    },
+    "unavailable": {
+     "inspect-binary-layout": "The initial real-verified pwntools artifact profile supports Linux x64 only."
+    }
+   }
+  }
+ ],
+ "skipped": []
+}

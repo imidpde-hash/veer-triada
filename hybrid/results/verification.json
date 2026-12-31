@@ -1,0 +1,95 @@
+{
+  "campaigns": {
+    "coupled": {
+      "hybrid": {
+        "alarms": 384,
+        "future_better": 0,
+        "future_worse": 0,
+        "same_trajectory": 384,
+        "trials": 384,
+        "wrong_score": 0
+      },
+      "triada": {
+        "alarms": 0,
+        "future_better": 3,
+        "future_worse": 3,
+        "same_trajectory": 35,
+        "trials": 384,
+        "wrong_score": 384
+      }
+    },
+    "matrix": {
+      "hybrid": {
+        "alarms": 1440,
+        "future_better": 0,
+        "future_worse": 0,
+        "same_trajectory": 1440,
+        "trials": 1440,
+        "wrong_score": 0
+      },
+      "range": {
+        "alarms": 1319,
+        "future_better": 0,
+        "future_worse": 2,
+        "same_trajectory": 1328,
+        "trials": 1440,
+        "wrong_score": 121
+      },
+      "triada": {
+        "alarms": 1440,
+        "future_better": 0,
+        "future_worse": 0,
+        "same_trajectory": 1440,
+        "trials": 1440,
+        "wrong_score": 0
+      }
+    },
+    "operand": {
+      "hybrid": {
+        "alarms": 384,
+        "future_better": 0,
+        "future_worse": 0,
+        "same_trajectory": 384,
+        "trials": 384,
+        "wrong_score": 0
+      },
+      "triada": {
+        "alarms": 0,
+        "future_better": 1,
+        "future_worse": 0,
+        "same_trajectory": 69,
+        "trials": 384,
+        "wrong_score": 384
+      }
+    }
+  },
+  "demo_bits": {
+    "coherent_hybrid": 4096,
+    "coherent_triada": 2320,
+    "hybrid": 4096,
+    "range": 2320,
+    "reference": 4096,
+    "triada": 4096
+  },
+  "matched_fixture_hashes": 12,
+  "matched_states": 384,
+  "regression_first_difference": {
+    "candidate": "f6b2d90a60545202eebe47bed5b586e35f6b67434eea7e0659086d94c79f2fe8",
+    "fields": {
+      "genes": {
+        "after": "a",
+        "before": "^B#a0a",
+        "count": 11,
+        "first_index": 12
+      },
+      "strength": {
+        "after": 297,
+        "before": 291,
+        "count": 11,
+        "first_index": 3
+      }
+    },
+    "reference": "dafe19c4d58211192ec61211ac6bf3ed40b4270bba98e513c7d42d3da10c220d",
+    "tick": 1
+  }
+}

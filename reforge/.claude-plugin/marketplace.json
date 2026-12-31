@@ -1,0 +1,5 @@
+{
+  "name": "reforge-local",
+  "owner": { "name": "Imre Mindak" },
+  "plugins": [{ "name": "reforge", "source": "./", "description": "Reverse-forward engineering system" }]
+}

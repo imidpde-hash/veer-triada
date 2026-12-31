@@ -1,0 +1,97 @@
+{
+  "training": 8143,
+  "observed": 15,
+  "conflicting": 7,
+  "limits": {
+    "Temperature": "21.6125",
+    "Humidity": "36.94166666666665",
+    "Light": "365.125",
+    "CO2": "755.1666666666665",
+    "HumidityRatio": "0.00508932175258661"
+  },
+  "laws": {
+    "leader": "11110000111100001111000011110000",
+    "vote": "11110000111100001111000011110000",
+    "lookup": "11110000111100001111000011110000",
+    "memory": "10000000110100000000000011110000",
+    "light": "11110000111100001111000011110000",
+    "empty": "00000000000000000000000000000000"
+  },
+  "mask": "10001000110111010000000011111101",
+  "protectedMatches": true,
+  "retries": 1,
+  "test1": {
+    "total": 2665,
+    "occupied": 972,
+    "unseen": 0,
+    "models": {
+      "leader": {
+        "fp": 54,
+        "fn": 3,
+        "correct": 2608
+      },
+      "vote": {
+        "fp": 54,
+        "fn": 3,
+        "correct": 2608
+      },
+      "lookup": {
+        "fp": 54,
+        "fn": 3,
+        "correct": 2608
+      },
+      "memory": {
+        "fp": 54,
+        "fn": 3,
+        "correct": 2608
+      },
+      "light": {
+        "fp": 54,
+        "fn": 3,
+        "correct": 2608
+      },
+      "empty": {
+        "fp": 0,
+        "fn": 972,
+        "correct": 1693
+      }
+    }
+  },
+  "test2": {
+    "total": 9752,
+    "occupied": 2049,
+    "unseen": 1241,
+    "models": {
+      "leader": {
+        "fp": 55,
+        "fn": 12,
+        "correct": 9685
+      },
+      "vote": {
+        "fp": 55,
+        "fn": 12,
+        "correct": 9685
+      },
+      "lookup": {
+        "fp": 55,
+        "fn": 12,
+        "correct": 9685
+      },
+      "memory": {
+        "fp": 55,
+        "fn": 14,
+        "correct": 9683
+      },
+      "light": {
+        "fp": 55,
+        "fn": 12,
+        "correct": 9685
+      },
+      "empty": {
+        "fp": 0,
+        "fn": 2049,
+        "correct": 7703
+      }
+    }
+  }
+}

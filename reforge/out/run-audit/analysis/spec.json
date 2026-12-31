@@ -1,0 +1,504 @@
+{
+ "goal": "A command-line filter, started with the single argument `audit`, that reads text lines from standard input. Each line carries two operands, an upper bound, four residue digits (one each for the moduli 15, 16, 17 and 31) and a claimed result. For every valid line it writes one JSON object to standard output that audits whether the residues encode the operands' sum, whether the decoded value respects the bound, and whether the claimed result is the sum. On the first invalid line it writes one error line to standard error and exits with code 2. Output must be byte-identical to the original.",
+ "interface": [
+  {
+   "name": "audit",
+   "inputs": [
+    "command-line argument: the literal word audit (other arguments select other modes, excluded here)",
+    "standard input: UTF-8 text, zero or more lines separated by LF (0x0A)"
+   ],
+   "outputs": [
+    "standard output: one line per valid input line, a JSON object with keys in this exact order: expected, decoded, range_ok, consistent, mismatched_moduli, matches_operands, used, used_ok; each line terminated by a single LF",
+    "standard error: at most one line, terminated by LF, written only on failure",
+    "exit code: 0 when every line was valid (including empty input), 2 on the first failure"
+   ]
+  },
+  {
+   "name": "input line",
+   "inputs": [
+    "eight comma-separated unsigned decimal fields in this order: A (first operand), B (second operand), L (bound), R15, R16, R17, R31 (residue digits), U (claimed result)"
+   ],
+   "outputs": [
+    "one audit JSON object or one error line"
+   ]
+  },
+  {
+   "name": "expected",
+   "inputs": [
+    "A",
+    "B"
+   ],
+   "outputs": [
+    "integer, A plus B"
+   ]
+  },
+  {
+   "name": "decoded",
+   "inputs": [
+    "R15",
+    "R16",
+    "R17"
+   ],
+   "outputs": [
+    "integer 0..4079, the unique value X in 0..4079 with X mod 15 = R15, X mod 16 = R16, X mod 17 = R17 (Chinese remainder reconstruction over 15*16*17 = 4080; R31 is NOT used)"
+   ]
+  },
+  {
+   "name": "range_ok",
+   "inputs": [
+    "decoded",
+    "L"
+   ],
+   "outputs": [
+    "true when decoded <= L, else false"
+   ]
+  },
+  {
+   "name": "consistent",
+   "inputs": [
+    "decoded",
+    "R31"
+   ],
+   "outputs": [
+    "true when decoded mod 31 = R31, else false"
+   ]
+  },
+  {
+   "name": "mismatched_moduli",
+   "inputs": [
+    "expected",
+    "R15",
+    "R16",
+    "R17",
+    "R31"
+   ],
+   "outputs": [
+    "array listing, in ascending order 15, 16, 17, 31, every modulus m whose residue digit differs from expected mod m; empty array when none"
+   ]
+  },
+  {
+   "name": "matches_operands",
+   "inputs": [
+    "mismatched_moduli"
+   ],
+   "outputs": [
+    "true exactly when mismatched_moduli is empty, else false"
+   ]
+  },
+  {
+   "name": "used",
+   "inputs": [
+    "U"
+   ],
+   "outputs": [
+    "integer, U echoed unchanged (leading zeros removed)"
+   ]
+  },
+  {
+   "name": "used_ok",
+   "inputs": [
+    "U",
+    "expected"
+   ],
+   "outputs": [
+    "true when U = expected, else false"
+   ]
+  }
+ ],
+ "functions": [
+  "Read standard input line by line, split on LF only. A final line without a trailing LF is still processed. If the input ends with LF, there is no extra empty line after it. Empty input produces no output and exit 0.",
+  "Lines are numbered from 1, counting every line read, including the valid ones before the failing one.",
+  "Each line is first stripped of leading and trailing Unicode whitespace (the White_Space set: space, TAB, LF, VT 0x0B, FF 0x0C, CR, U+0085, U+00A0, U+1680, U+2000..U+200A, U+2028, U+2029, U+202F, U+205F, U+3000). Characters such as U+200B, U+FEFF (byte order mark) and 0x1C..0x1F are NOT whitespace. A lone CR in the middle of a line is not a line break.",
+  "The stripped line is split on every comma. If the number of pieces is not exactly 8 the line fails with the field-count error (this includes an empty or whitespace-only line, a trailing comma, a leading comma, and other separators like semicolon, space or TAB).",
+  "Each of the 8 pieces, taken from left to right, must be a non-empty run of ASCII digits 0-9 only (no sign, no inner or surrounding whitespace, no decimal point, no exponent, no hex prefix, no underscore, no non-ASCII digits), and its value must be at most 4294967295. Any number of leading zeros is allowed and ignored. Otherwise the line fails with the invalid-decimal error. All 8 pieces are checked for this before any range check.",
+  "Range check (after all 8 pieces parse): the line fails with the unrepresentable error if L > 4079, or A + B > L (sum computed exactly, never wrapping), or U > 4079.",
+  "Residue check (only after the range check passes): the line fails with the invalid-residue error if R15 >= 15, R16 >= 16, R17 >= 17 or R31 >= 31.",
+  "Otherwise compute the eight output values as described in the interface and print the JSON object.",
+  "On failure: print `line N: MESSAGE` plus LF to standard error, where N is the 1-based line number and MESSAGE is one of exactly: `expected a,b,limit,r15,r16,r17,r31,used` (wrong field count), `invalid decimal`, `unrepresentable score or bound`, `invalid residue word`. Then stop reading and exit 2. Lines already processed keep their output on standard output.",
+  "If a line is not valid UTF-8, print `stream did not contain valid UTF-8` plus LF to standard error (no line prefix) and exit 2; earlier valid lines keep their output."
+ ],
+ "behaviour": [
+  "Output object format is compact JSON with no spaces anywhere EXCEPT inside the mismatched_moduli array, where elements are separated by a comma followed by one space, for example [15, 16, 17, 31] or [16, 31]; an empty list prints as []. A single element prints as [31].",
+  "Booleans print as true or false; integers print in plain decimal without leading zeros or sign.",
+  "Exact line template: {\"expected\":E,\"decoded\":D,\"range_ok\":R,\"consistent\":C,\"mismatched_moduli\":[M],\"matches_operands\":O,\"used\":U,\"used_ok\":K} followed by LF.",
+  "expected is always in 0..4079 and decoded is always in 0..4079 for any printed line.",
+  "For input 0,0,0,0,0,0,0,0 the output is {\"expected\":0,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[],\"matches_operands\":true,\"used\":0,\"used_ok\":true}.",
+  "For input 1,2,3,4,5,6,7,8 decoded is 4069 (4069 mod 15 = 4, mod 16 = 5, mod 17 = 6), range_ok is false (4069 > 3), consistent is false (4069 mod 31 = 8, not 7).",
+  "Changing only R31 never changes decoded or range_ok; it changes consistent and whether 31 appears in mismatched_moduli.",
+  "used_ok compares U with A + B, not with decoded.",
+  "Error precedence on one line: field count, then invalid decimal (any of the 8 fields), then unrepresentable, then invalid residue.",
+  "Exit code is 0 or 2 only; standard error is empty when exit is 0.",
+  "Processing is streaming: output for valid lines appears before an error on a later line.",
+  "Validated against 1751 recorded probe cases (analysis/cases.jsonl) with 0 differences from a behaviour model built from these rules."
+ ],
+ "constraints": [
+  "Byte-identical stdout and stderr, identical exit code.",
+  "Must accept arbitrary-length runs of leading zeros (e.g. 23 digits) as long as the value is <= 4294967295.",
+  "Values above 4294967295 (even 4294967296 or 20-digit numbers) are invalid decimals, not unrepresentable.",
+  "Line endings: CRLF is accepted (CR is stripped as whitespace). Any number of trailing CRs or other Unicode whitespace is accepted.",
+  "No network, no files, no environment input; standard input only.",
+  "Runs as a Linux x86_64 command-line program."
+ ],
+ "excluded": [
+  "All other modes of the original program (anything other than the argument audit) and its usage text for missing or wrong arguments.",
+  "Behaviour when standard output is closed or a write fails.",
+  "Performance and memory limits for extremely long lines or very large inputs (not probed beyond about 50 lines per call).",
+  "Signals and interactive terminal behaviour."
+ ],
+ "contradictions": [
+  {
+   "improve": "Strict compatibility with the original's whitespace rules (only whole-line Unicode trimming, no trimming around commas)",
+   "worsens": "Friendliness: inputs like '1, 2, ...' are rejected as invalid decimal."
+  },
+  {
+   "improve": "Stopping at the first bad line with exit 2 (matches the original)",
+   "worsens": "Later valid lines are never audited."
+  },
+  {
+   "improve": "Exact reproduction of the irregular array spacing ([15, 16] with a space while the rest of the object has none)",
+   "worsens": "Output is not canonical compact JSON, so a generic JSON serializer cannot be used directly."
+  }
+ ],
+ "examples": [
+  {
+   "input": {
+    "stdin": "0,0,0,0,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":0,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[],\"matches_operands\":true,\"used\":0,\"used_ok\":true}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "1,2,3,4,5,6,7,8\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":3,\"decoded\":4069,\"range_ok\":false,\"consistent\":false,\"mismatched_moduli\":[15, 16, 17, 31],\"matches_operands\":false,\"used\":8,\"used_ok\":false}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "10,20,100,1,2,3,4,5\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":30,\"decoded\":4066,\"range_ok\":false,\"consistent\":false,\"mismatched_moduli\":[15, 16, 17, 31],\"matches_operands\":false,\"used\":5,\"used_ok\":false}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "10,7,100,0,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":17,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[15, 16, 31],\"matches_operands\":false,\"used\":0,\"used_ok\":false}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "1045,46,1913,11,3,3,21,1091\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":1091,\"decoded\":1091,\"range_ok\":true,\"consistent\":false,\"mismatched_moduli\":[31],\"matches_operands\":false,\"used\":1091,\"used_ok\":true}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,0,15,0,0,0\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":0,\"decoded\":255,\"range_ok\":false,\"consistent\":false,\"mismatched_moduli\":[16],\"matches_operands\":false,\"used\":0,\"used_ok\":true}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,0,0,0,14,0\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":0,\"decoded\":0,\"range_ok\":true,\"consistent\":false,\"mismatched_moduli\":[31],\"matches_operands\":false,\"used\":0,\"used_ok\":true}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "1,2,1000,0,0,0,0,3\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":3,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[15, 16, 17, 31],\"matches_operands\":false,\"used\":3,\"used_ok\":true}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,4079,0,0,0,0,4079\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":0,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[],\"matches_operands\":true,\"used\":4079,\"used_ok\":false}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,01,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":0,\"decoded\":2176,\"range_ok\":false,\"consistent\":false,\"mismatched_moduli\":[15],\"matches_operands\":false,\"used\":0,\"used_ok\":true}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": " 1,0,100,0,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":1,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[15, 16, 17, 31],\"matches_operands\":false,\"used\":0,\"used_ok\":false}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,0,0,0,0,0\r\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":0,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[],\"matches_operands\":true,\"used\":0,\"used_ok\":true}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "\u00a00,0,100,0,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "{\"expected\":0,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[],\"matches_operands\":true,\"used\":0,\"used_ok\":true}\n",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": ""
+   },
+   "output": {
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+   }
+  },
+  {
+   "input": {
+    "stdin": "1,1,1,0,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: unrepresentable score or bound\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,4080,0,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: unrepresentable score or bound\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,0,0,0,0,4080\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: unrepresentable score or bound\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "4294967295,1,4079,0,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: unrepresentable score or bound\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,15,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: invalid residue word\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,0,0,0,31,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: invalid residue word\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,4294967296,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: invalid decimal\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "+1,0,100,0,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: invalid decimal\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100, 1,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: invalid decimal\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,0,0,0,0,0,\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: expected a,b,limit,r15,r16,r17,r31,used\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0;0;100;0;0;0;0;0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: expected a,b,limit,r15,r16,r17,r31,used\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: expected a,b,limit,r15,r16,r17,r31,used\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,0,0,0,0,0\n\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "{\"expected\":0,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[],\"matches_operands\":true,\"used\":0,\"used_ok\":true}\n",
+    "stderr": "line 2: expected a,b,limit,r15,r16,r17,r31,used\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,15,0,0,0,x\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: invalid decimal\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "5,0,4,15,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: unrepresentable score or bound\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,0,0,0,0,0\n0,0,100,0,0,0,0,0\n1,1,1,0,0,0,0,0\n0,0,100,0,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "{\"expected\":0,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[],\"matches_operands\":true,\"used\":0,\"used_ok\":true}\n{\"expected\":0,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[],\"matches_operands\":true,\"used\":0,\"used_ok\":true}\n",
+    "stderr": "line 3: unrepresentable score or bound\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "\udcff\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "stream did not contain valid UTF-8\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,0,0,0,0,0\n\udcff\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "{\"expected\":0,\"decoded\":0,\"range_ok\":true,\"consistent\":true,\"mismatched_moduli\":[],\"matches_operands\":true,\"used\":0,\"used_ok\":true}\n",
+    "stderr": "stream did not contain valid UTF-8\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "\ufeff0,0,100,0,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: invalid decimal\n"
+   }
+  },
+  {
+   "input": {
+    "stdin": "0,0,100,0,0,0,0,0\r0,0,100,0,0,0,0,0\n"
+   },
+   "output": {
+    "exit": 2,
+    "stdout": "",
+    "stderr": "line 1: expected a,b,limit,r15,r16,r17,r31,used\n"
+   }
+  }
+ ]
+}

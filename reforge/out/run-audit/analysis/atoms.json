@@ -1,0 +1,37 @@
+{
+ "root": "hybrid.origin.bin",
+ "files": [
+  {
+   "path": "hybrid.origin.bin",
+   "bytes": 568056,
+   "sha256": "4eea51f91c8cff1c45a8e8a12255fcd716cfbd592b9aa2b91f49190bbb7e2a51",
+   "language": "binary",
+   "format": "elf",
+   "inspection": {
+    "file": "hybrid.origin.bin",
+    "format": "elf",
+    "facts": {
+     "architecture": "amd64",
+     "bits": 64,
+     "exports": [],
+     "entropy": 6.2536,
+     "high_entropy_ranges": 0,
+     "built_with_rust": [
+      "1159e78c4747b02ef996e55082b704c09b970588"
+     ]
+    },
+    "evidence": {
+     "inspect-native-exports": "ev_354cae9d01366da3ac3fbf1157259a4a9feb5565a84fda6ac552c0565b8cd0fb",
+     "inspect-elf-notes": "ev_244e5d65736d8eeeb26eb0cb5ebd4ba319fe6548bda8472bb6e769f02a72d40b",
+     "inspect-byte-entropy": "ev_e2f04b501031a8a29964f70afb91d0e3d1590ee1caada6d845dbaccdcce1d8f1",
+     "inspect-rust-binary": "ev_9ca615835c537016e0f87b080a8a575b9f3326191ac2b5446e5321c1c263f7dd",
+     "inspect-go-binary": "ev_1b7aa41c6ccca60443a921cf53cbe19d1da3a85b6724145dcc3b17c20e38f725"
+    },
+    "unavailable": {
+     "inspect-binary-layout": "The initial real-verified pwntools artifact profile supports Linux x64 only."
+    }
+   }
+  }
+ ],
+ "skipped": []
+}

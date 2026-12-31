@@ -1,0 +1,550 @@
+{
+ "triada": {
+  "ring_adder32": {
+   "cells": 314,
+   "lut4": 108,
+   "carry": 63,
+   "other": 0,
+   "depth_lut": 5,
+   "depth_carry": 63,
+   "depth_gate": 96
+  },
+  "fold32_k16": {
+   "cells": 148,
+   "lut4": 54,
+   "carry": 32,
+   "other": 0,
+   "depth_lut": 5,
+   "depth_carry": 32,
+   "depth_gate": 49
+  },
+  "nfold32_k16": {
+   "cells": 171,
+   "lut4": 73,
+   "carry": 48,
+   "other": 0,
+   "depth_lut": 6,
+   "depth_carry": 17,
+   "depth_gate": 42
+  },
+  "to_rns32": {
+   "cells": 470,
+   "lut4": 184,
+   "carry": 114,
+   "other": 0,
+   "depth_lut": 6,
+   "depth_carry": 34,
+   "depth_gate": 50
+  },
+  "center_check32": {
+   "cells": 14033,
+   "lut4": 6247,
+   "carry": 616,
+   "other": 0,
+   "depth_lut": 27,
+   "depth_carry": 81,
+   "depth_gate": 152
+  },
+  "fold_sieve32": {
+   "cells": 18104,
+   "lut4": 7239,
+   "carry": 2294,
+   "other": 0,
+   "depth_lut": 26,
+   "depth_carry": 71,
+   "depth_gate": 99
+  }
+ },
+ "bases": {
+  "base_ring_adder32_formula": {
+   "item": "ring_adder32",
+   "tag": "B1",
+   "text": "(a + b) mod (2^32 − 1) вычитанием модуля",
+   "synth": "ok",
+   "synth_seconds": 4.0,
+   "verilog": "artifacts/bench/rtl/base_ring_adder32_formula.v",
+   "sha256": "4d047518578cc90d1361a8e0271342efea9d4c79420b7d32a774edaee45f08e5",
+   "size": {
+    "cells": 343,
+    "lut4": 201,
+    "carry": 154,
+    "other": 0,
+    "depth_lut": 6,
+    "depth_carry": 33,
+    "depth_gate": 72
+   },
+   "gatesim": {
+    "vectors": 102289,
+    "note": "100 000 случайных пар, 2 000 пар x + (−x), все пары из 17 краевых значений",
+    "gates": {
+     "outputs": [
+      "s"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "s"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "proved",
+    "seconds": 0.7,
+    "detail": ""
+   }
+  },
+  "base_bin_adder32": {
+   "item": "ring_adder32",
+   "tag": "масштаб",
+   "text": "обычный сумматор mod 2^32 (другая функция)",
+   "synth": "ok",
+   "synth_seconds": 1.9,
+   "verilog": "artifacts/bench/rtl/base_bin_adder32.v",
+   "sha256": "45f864c2f61f723b10d4db4e7fffe946bd752d5a6d3e491672e743db6b7480df",
+   "size": {
+    "cells": 163,
+    "lut4": 32,
+    "carry": 31,
+    "other": 0,
+    "depth_lut": 1,
+    "depth_carry": 31,
+    "depth_gate": 62
+   },
+   "gatesim": {
+    "vectors": 20003,
+    "note": "20 000 случайных пар и края; эталон (a + b) mod 2^32",
+    "gates": {
+     "outputs": [
+      "s"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "s"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "not_run",
+    "detail": "SAT для такой пары не запускалась: у блока Ф1 тоже нет формального доказательства (не укладывается во время) или функция другая"
+   }
+  },
+  "base_fold32_k16_formula": {
+   "item": "fold32_k16",
+   "tag": "B1",
+   "text": "x % 65535",
+   "synth": "ok",
+   "synth_seconds": 6.9,
+   "verilog": "artifacts/bench/rtl/base_fold32_k16_formula.v",
+   "sha256": "f42d0045b44ea3bbd08b15784ad71d43accc691e78d726025bd0fd2f77ef90b0",
+   "size": {
+    "cells": 1217,
+    "lut4": 693,
+    "carry": 749,
+    "other": 0,
+    "depth_lut": 67,
+    "depth_carry": 391,
+    "depth_gate": 233
+   },
+   "gatesim": {
+    "vectors": 134113,
+    "note": "эталон x mod 65 535; 100 000 случайных, 30 000 около кратных, все x < 2^12",
+    "gates": {
+     "outputs": [
+      "r"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "r"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "proved",
+    "seconds": 3.4,
+    "detail": ""
+   }
+  },
+  "base_fold32_k16_sum": {
+   "item": "fold32_k16",
+   "tag": "B2",
+   "text": "взвешенная сумма битов + сведение",
+   "synth": "ok",
+   "synth_seconds": 2.3,
+   "verilog": "artifacts/bench/rtl/base_fold32_k16_sum.v",
+   "sha256": "1f4b8bad1118b9793309a3665f159f8aea18abe4c33013f4057c4f00bdb94a31",
+   "size": {
+    "cells": 178,
+    "lut4": 91,
+    "carry": 66,
+    "other": 0,
+    "depth_lut": 8,
+    "depth_carry": 38,
+    "depth_gate": 53
+   },
+   "gatesim": {
+    "vectors": 134113,
+    "note": "эталон x mod 65 535; 100 000 случайных, 30 000 около кратных, все x < 2^12",
+    "gates": {
+     "outputs": [
+      "r"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "r"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "proved",
+    "seconds": 0.6,
+    "detail": ""
+   }
+  },
+  "base_nfold32_k16_formula": {
+   "item": "nfold32_k16",
+   "tag": "B1",
+   "text": "x % 65537",
+   "synth": "ok",
+   "synth_seconds": 8.0,
+   "verilog": "artifacts/bench/rtl/base_nfold32_k16_formula.v",
+   "sha256": "f1e36d2577c69b22e76bdce8a6e2a1d8ce6226bfcba8253ada966c9f4d1459bb",
+   "size": {
+    "cells": 1278,
+    "lut4": 838,
+    "carry": 721,
+    "other": 0,
+    "depth_lut": 62,
+    "depth_carry": 376,
+    "depth_gate": 224
+   },
+   "gatesim": {
+    "vectors": 134113,
+    "note": "эталон x mod 65 537; 100 000 случайных, 30 000 около кратных, все x < 2^12",
+    "gates": {
+     "outputs": [
+      "r"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "r"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "proved",
+    "seconds": 13.8,
+    "detail": ""
+   }
+  },
+  "base_nfold32_k16_sum": {
+   "item": "nfold32_k16",
+   "tag": "B2",
+   "text": "взвешенная сумма битов + сведение",
+   "synth": "ok",
+   "synth_seconds": 9.3,
+   "verilog": "artifacts/bench/rtl/base_nfold32_k16_sum.v",
+   "sha256": "effb475cbecac9de7df1ef40928633117893b00038f5a9afce743dc5b591f5a2",
+   "size": {
+    "cells": 953,
+    "lut4": 524,
+    "carry": 137,
+    "other": 0,
+    "depth_lut": 29,
+    "depth_carry": 107,
+    "depth_gate": 121
+   },
+   "gatesim": {
+    "vectors": 134113,
+    "note": "эталон x mod 65 537; 100 000 случайных, 30 000 около кратных, все x < 2^12",
+    "gates": {
+     "outputs": [
+      "r"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "r"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "proved",
+    "seconds": 68.8,
+    "detail": ""
+   }
+  },
+  "base_to_rns32_formula": {
+   "item": "to_rns32",
+   "tag": "B1",
+   "text": "x % m по четырём модулям",
+   "synth": "ok",
+   "synth_seconds": 21.2,
+   "verilog": "artifacts/bench/rtl/base_to_rns32_formula.v",
+   "sha256": "2b1a839fff7ba563ae28d884e4f1535689c6581a05b95fb6eb1fd53504c72a2b",
+   "size": {
+    "cells": 3695,
+    "lut4": 1901,
+    "carry": 2191,
+    "other": 0,
+    "depth_lut": 67,
+    "depth_carry": 391,
+    "depth_gate": 233
+   },
+   "gatesim": {
+    "vectors": 140113,
+    "note": "100 000 случайных, около кратных каждого из 4 модулей, все x < 2^12",
+    "gates": {
+     "outputs": [
+      "r0",
+      "r1",
+      "r2",
+      "r3"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "r0",
+      "r1",
+      "r2",
+      "r3"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "proved",
+    "seconds": 47.6,
+    "detail": ""
+   }
+  },
+  "base_to_rns32_sum": {
+   "item": "to_rns32",
+   "tag": "B2",
+   "text": "взвешенная сумма по каждому каналу",
+   "synth": "ok",
+   "synth_seconds": 10.1,
+   "verilog": "artifacts/bench/rtl/base_to_rns32_sum.v",
+   "sha256": "fba3efe29585525c082ab3212eb44a44f547733b8c45d19011165c8aca73fa16",
+   "size": {
+    "cells": 1122,
+    "lut4": 616,
+    "carry": 252,
+    "other": 0,
+    "depth_lut": 29,
+    "depth_carry": 107,
+    "depth_gate": 124
+   },
+   "gatesim": {
+    "vectors": 140113,
+    "note": "100 000 случайных, около кратных каждого из 4 модулей, все x < 2^12",
+    "gates": {
+     "outputs": [
+      "r0",
+      "r1",
+      "r2",
+      "r3"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "r0",
+      "r1",
+      "r2",
+      "r3"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "proved",
+    "seconds": 35.4,
+    "detail": ""
+   }
+  },
+  "base_center_binary32": {
+   "item": "center_check32",
+   "tag": "B1",
+   "text": "только двоичная сверка answer · spf == N",
+   "synth": "ok",
+   "synth_seconds": 3.7,
+   "verilog": "artifacts/bench/rtl/base_center_binary32.v",
+   "sha256": "fc0dc824b2dca6acca00a47eba3ebb026a1b2aac748d873970bd462bf916b5fd",
+   "size": {
+    "cells": 6403,
+    "lut4": 2836,
+    "carry": 60,
+    "other": 0,
+    "depth_lut": 16,
+    "depth_carry": 60,
+    "depth_gate": 103
+   },
+   "gatesim": {
+    "vectors": 40006,
+    "note": "10 000 верных ответов, 20 000 с внесённой ошибкой, 10 000 случайных троек; все флаги",
+    "gates": {
+     "outputs": [
+      "binary_ok",
+      "ok"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "binary_ok",
+      "ok"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "not_run",
+    "detail": "SAT для такой пары не запускалась: у блока Ф1 тоже нет формального доказательства (не укладывается во время) или функция другая"
+   }
+  },
+  "base_fold_sieve32_formula": {
+   "item": "fold_sieve32",
+   "tag": "B1",
+   "text": "n % p == 0 для каждого p",
+   "synth": "error",
+   "detail": "PropagateBuffers(abc::Aig_Man_t_*, int)    19: 0x1f321a2 - yosys.wasm!abc::Aig_ObjReplace(abc::Aig_Man_t_*, abc::Aig_Obj_t_*, abc::Aig_Obj_t_*, int) note: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information  Caused by:     wasm trap: call stack exhausted"
+  },
+  "base_fold_sieve32_sum": {
+   "item": "fold_sieve32",
+   "tag": "B2",
+   "text": "взвешенная сумма всех 32 битов по каждому p",
+   "synth": "ok",
+   "synth_seconds": 39.2,
+   "verilog": "artifacts/bench/rtl/base_fold_sieve32_sum.v",
+   "sha256": "1e7350459da5b3d6cebfa977802f9bf55adcde44b2cb9d910488364c84cf07e6",
+   "size": {
+    "cells": 19070,
+    "lut4": 7896,
+    "carry": 470,
+    "other": 0,
+    "depth_lut": 20,
+    "depth_carry": 18,
+    "depth_gate": 56
+   },
+   "gatesim": {
+    "vectors": 105233,
+    "note": "эталон n mod p; все N < 2^16, ловушки, каждое сравнение «сумма = t·p» схемы, по 200 кратных каждого из 47 простых, 30 000 случайных",
+    "gates": {
+     "outputs": [
+      "hits",
+      "found",
+      "smallest"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "hits",
+      "found",
+      "smallest"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "not_run",
+    "detail": "SAT для такой пары не запускалась: у блока Ф1 тоже нет формального доказательства (не укладывается во время) или функция другая"
+   }
+  },
+  "base_ring_adder32_condsum": {
+   "item": "ring_adder32",
+   "tag": "B3",
+   "text": "условная сумма: два сумматора параллельно и выбор по переносу",
+   "synth": "ok",
+   "synth_seconds": 2.8,
+   "verilog": "artifacts/bench/rtl/base_ring_adder32_condsum.v",
+   "sha256": "19d1ecaf757019b0930a52ab076776ac7dc92c4b29343f1723124f5c00215cfe",
+   "size": {
+    "cells": 333,
+    "lut4": 108,
+    "carry": 62,
+    "other": 0,
+    "depth_lut": 5,
+    "depth_carry": 32,
+    "depth_gate": 78
+   },
+   "gatesim": {
+    "vectors": 102289,
+    "note": "100 000 случайных пар, 2 000 пар x + (−x), все пары из 17 краевых значений",
+    "gates": {
+     "outputs": [
+      "s"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "s"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "proved",
+    "seconds": 0.5,
+    "detail": ""
+   }
+  },
+  "base_fold32_k16_barrett": {
+   "item": "fold32_k16",
+   "tag": "B3",
+   "text": "метод Баррета (умножение на ⌊2^32 / m⌋ и поправка)",
+   "synth": "ok",
+   "synth_seconds": 3.0,
+   "verilog": "artifacts/bench/rtl/base_fold32_k16_barrett.v",
+   "sha256": "295222a402b471b1c132682e68acc17882e6369679508ba7b7a90f88b8ced33d",
+   "size": {
+    "cells": 1305,
+    "lut4": 522,
+    "carry": 110,
+    "other": 0,
+    "depth_lut": 15,
+    "depth_carry": 48,
+    "depth_gate": 102
+   },
+   "gatesim": {
+    "vectors": 134113,
+    "note": "эталон x mod 65 535; 100 000 случайных, 30 000 около кратных, все x < 2^12",
+    "gates": {
+     "outputs": [
+      "r"
+     ],
+     "mismatches": 0
+    },
+    "ice40": {
+     "outputs": [
+      "r"
+     ],
+     "mismatches": 0
+    }
+   },
+   "sat": {
+    "status": "proved",
+    "seconds": 297.0,
+    "detail": ""
+   }
+  }
+ }
+}

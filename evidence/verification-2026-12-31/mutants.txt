@@ -1,0 +1,5 @@
+Triada channel ignored: proof CAUGHT, fuzzer not seen
+independent recount ignored: proof CAUGHT, fuzzer CAUGHT
+state saved before the check: proof not seen, fuzzer CAUGHT
+strength redundant channel ignored: proof CAUGHT, fuzzer not seen
+recount built from the scored values: proof not seen, fuzzer CAUGHT

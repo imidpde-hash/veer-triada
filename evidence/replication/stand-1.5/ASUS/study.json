@@ -1,0 +1,144 @@
+{
+  "trees": {
+    "laws": 96,
+    "splits": 384,
+    "total": 3072,
+    "leader": 2135,
+    "vote": 2420,
+    "lookup": 2458,
+    "randomSearch": 2456,
+    "table": 1560,
+    "byLaw": {
+      "lookup": {
+        "wins": 18,
+        "ties": 15,
+        "losses": 63,
+        "medianBits": -3.0
+      },
+      "randomSearch": {
+        "wins": 18,
+        "ties": 16,
+        "losses": 62,
+        "medianBits": -3.0
+      },
+      "table": {
+        "wins": 79,
+        "ties": 3,
+        "losses": 14,
+        "medianBits": 5.0
+      },
+      "vote": {
+        "wins": 13,
+        "ties": 16,
+        "losses": 67,
+        "medianBits": -3.0
+      }
+    },
+    "thresholds": [
+      {
+        "support": 32,
+        "answers": 3072,
+        "correct": 2420
+      },
+      {
+        "support": 48,
+        "answers": 2279,
+        "correct": 1924
+      },
+      {
+        "support": 56,
+        "answers": 1660,
+        "correct": 1443
+      },
+      {
+        "support": 64,
+        "answers": 45,
+        "correct": 41
+      }
+    ]
+  },
+  "random": {
+    "laws": 32,
+    "splits": 128,
+    "total": 1024,
+    "leader": 516,
+    "vote": 490,
+    "lookup": 501,
+    "randomSearch": 501,
+    "table": 494,
+    "byLaw": {
+      "lookup": {
+        "wins": 17,
+        "ties": 4,
+        "losses": 11,
+        "medianBits": 1.0
+      },
+      "randomSearch": {
+        "wins": 17,
+        "ties": 4,
+        "losses": 11,
+        "medianBits": 1.0
+      },
+      "table": {
+        "wins": 17,
+        "ties": 1,
+        "losses": 14,
+        "medianBits": 1.0
+      },
+      "vote": {
+        "wins": 17,
+        "ties": 7,
+        "losses": 8,
+        "medianBits": 1.0
+      }
+    },
+    "thresholds": [
+      {
+        "support": 32,
+        "answers": 1024,
+        "correct": 490
+      },
+      {
+        "support": 48,
+        "answers": 613,
+        "correct": 286
+      },
+      {
+        "support": 56,
+        "answers": 380,
+        "correct": 187
+      },
+      {
+        "support": 64,
+        "answers": 5,
+        "correct": 4
+      }
+    ]
+  },
+  "drift": {
+    "crystal": {
+      "recovered": 44,
+      "medianFirstExact": 9.0,
+      "errorsBefore": 3148,
+      "total": 24576,
+      "finalExact": 38,
+      "thawed": 1426
+    },
+    "noCrystal": {
+      "recovered": 1,
+      "medianFirstExact": 14,
+      "errorsBefore": 4115,
+      "total": 24576,
+      "finalExact": 1,
+      "thawed": 0
+    },
+    "last": {
+      "recovered": 48,
+      "medianFirstExact": 3.0,
+      "errorsBefore": 2030,
+      "total": 24576,
+      "finalExact": 48,
+      "thawed": 0
+    }
+  }
+}

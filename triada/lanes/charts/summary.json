@@ -1,0 +1,80 @@
+{
+  "GAMING-PC": {
+    "tests": {
+      "tests": "1000",
+      "pass": "1000",
+      "fail": "0",
+      "words": "307797081",
+      "seconds": "1.68"
+    },
+    "all_ok": true,
+    "results_identical_per_size": [
+      [
+        1000000,
+        "32282CF6"
+      ],
+      [
+        134217728,
+        "C4E15715"
+      ]
+    ],
+    "ring_eac": 5.85,
+    "ring_lazy": 7.52,
+    "ring_4": 9.18,
+    "eights_best": 40.18,
+    "eights_best_k": 24,
+    "eights_best_variant": "EIGHTS_DYNAMIC",
+    "eights_best_gbs_best": 41.15,
+    "theory": 48.0,
+    "share_of_theory": 0.8370833333333333,
+    "checked_1_time_ratio": 4.434063386681008,
+    "checked_k_time_ratio": 1.2202349771757839,
+    "checked_k": 32.93,
+    "kmax": 24,
+    "tree_k": 8.09,
+    "tree_slowdown": 4.9666254635352285,
+    "lazy_vs_eac": 1.2854700854700856,
+    "ring4_vs_eac": 1.5692307692307692,
+    "scaling_1_to_best": 4.0341365461847385,
+    "cache_1M_best": 76.78
+  },
+  "NUCBOX_M8": {
+    "tests": {
+      "tests": "1000",
+      "pass": "1000",
+      "fail": "0",
+      "words": "307797081",
+      "seconds": "2.29"
+    },
+    "all_ok": true,
+    "results_identical_per_size": [
+      [
+        1000000,
+        "32282CF6"
+      ],
+      [
+        134217728,
+        "C4E15715"
+      ]
+    ],
+    "ring_eac": 4.93,
+    "ring_lazy": 7.77,
+    "ring_4": 11.64,
+    "eights_best": 36.18,
+    "eights_best_k": 6,
+    "eights_best_variant": "EIGHTS_DYNAMIC",
+    "eights_best_gbs_best": 36.81,
+    "theory": 102.4,
+    "share_of_theory": 0.35332031249999996,
+    "checked_1_time_ratio": 4.222461053886098,
+    "checked_k_time_ratio": 2.528843116193846,
+    "checked_k": 13.41,
+    "kmax": 12,
+    "tree_k": 4.81,
+    "tree_slowdown": 7.051975051975053,
+    "lazy_vs_eac": 1.5760649087221095,
+    "ring4_vs_eac": 2.3610547667342803,
+    "scaling_1_to_best": 3.1653543307086616,
+    "cache_1M_best": 55.25
+  }
+}

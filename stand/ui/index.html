@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ВЕЕР × Триада · Проверка вычислений</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script>
+</head><body>
+<header><div class="wrap bar">
+<a class="brand" href="#case"><svg viewBox="0 0 42 42" width="38" height="38" aria-hidden="true"><path d="M4 35L6 8M4 35L17 4M4 35L28 7M4 35L36 16M4 35L39 27M4 35L37 36" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round"/></svg>ВЕЕР <b>×</b> Триада <small>1.5</small></a>
+<nav><a href="#case">Опыт</a><a href="#evidence">Исследование</a><a href="#pilot">Пилот</a></nav>
+<a class="original" href="http://127.0.0.1:8765/" target="_blank" rel="noopener">ВЕЕР 1.1 ↗</a></div></header>
+<main class="wrap"><div id="error" hidden role="alert"></div>
+<section id="case">
+<div class="intro"><div class="kicker">01 / Испытательный стенд</div>
+<h1>Что изменит один сбой?</h1>
+<p>Выберите место сбоя и сравните с тем же обучением без ошибки. Программа пересчитает все 12 тактов на этом компьютере.</p></div>
+<div class="workspace">
+<form class="card" id="controls">
+<div class="line"><h2>Параметры</h2><button class="plain" id="resetCase" type="button">Сбросить</button></div>
+<label>Сценарий<select name="kind"><option value="single">Один остаток</option><option value="persistent">Повторный сбой</option><option value="common">Ошибка до кодирования</option><option value="coherent">Подмена целого слова</option></select></label>
+<label>Проверка<select name="mode"><option value="triada">Триада · 4 канала</option><option value="three">3 канала без защиты</option><option value="range">3 канала и диапазон</option><option value="duplicate">Повторное сложение</option><option value="integer">Обычное сложение</option></select></label>
+<label id="which">Канал<select name="channel"></select></label>
+<div class="numbers"><label>Закон<input name="id" type="number" value="13" min="0" max="31" required></label><label>Такт<input name="tick" type="number" value="1" min="1" max="12" required></label><label>Позиция<input name="position" type="number" value="0" min="0" max="63" required></label></div>
+<button class="main">Повторить опыт <span>→</span></button>
+<p class="hint">В выбранной позиции роя меняется сумма ошибок перед отбором. При отказе разрешена одна повторная попытка.</p></form>
+<div class="stack" id="replay" aria-live="polite">
+<article class="card">
+<div class="line"><h2 id="verdict">Вычисление…</h2><span id="flag" class="chip">12 тактов</span></div>
+<div class="flow"><div class="input"><span>Сумма ошибок</span><strong id="sum"></strong></div><b>→</b><div><span>Значения каналов</span><div id="channels"></div></div><b>→</b><div class="input"><span>В отборе</span><strong id="used"></strong></div></div>
+<p id="message"></p></article>
+<article class="card"><div class="line"><h2>Ход обучения</h2><span class="hint">12 состояний</span></div>
+<div id="trace"></div><div class="legend"><span>Совпало</span><span>Разошлось</span><span>Остановлено</span></div>
+<hr><div class="line"><h2>Правило лидера</h2><span class="hint">Верно на 8 скрытых входах</span></div><div id="laws"></div>
+<p class="hint" id="conclusion"></p></article>
+</div></div>
+<h2 class="sub">Сравнить на одном примере</h2>
+<div class="presets"><button data-preset="three">Без защиты <span>↗</span></button><button data-preset="triada">С Триадой <span>↗</span></button><button data-preset="range">Проверка диапазона <span>↗</span></button><button data-preset="common">Неверный вход <span>↗</span></button><button data-preset="persistent">Два сбоя подряд <span>↗</span></button></div>
+<p class="hint">Пример выбран после серии опытов, поскольку в нём меняется ответ. Полная выборка доступна в разделе «Исследование».</p>
+<div class="card wideCard"><div><h2>512 клеток · Сумма 264 превращается в 9</h2><p>Закон 22, такт 1, позиция 22, модуль 16. Обе суммы попадают в допустимый диапазон. Сравните с помощью двух кнопок.</p></div><div><button data-wide="range">Только диапазон</button> <button data-wide="triada">С Триадой</button></div><div id="wideDemo" aria-live="polite"></div></div>
+</section>
+<section id="evidence" hidden><div class="intro"><div class="kicker">02 / Протоколы и результаты</div><h1>Где помогает проверка</h1>
+<p>Сравниваем качество предсказаний, сохранность вычислений и время. Каждая проверка отвечает на свой вопрос.</p></div>
+<div class="stack">
+<article class="card"><h2>1.2 · Лидер, голосование или поиск</h2><p>96 новых законов и четыре разбиения каждого. На разбиении открыты 24 ответа, скрыты восемь. Контрольная группа содержит 32 случайные таблицы.</p><div id="transfer"></div><a href="/results/transfer.csv" download>512 разбиений · CSV</a></article>
+<article class="card"><h2>1.3 · Когда воздержаться от ответа</h2><p>Более строгий порог сокращает число ответов. Голоса родственных программ не дают гарантии правильности.</p><div id="confidence"></div><h3>После смены правила</h3><div id="shock"></div><p>Медиана посчитана только по успешным восстановлениям. Правило может снова разойтись.</p><a download href="/results/drift.csv">Смена закона · CSV</a></article>
+<article class="card"><h2>1.4 · Все допустимые одиночные замены</h2><p id="allChannels"></p><div id="coverage"></div><p>Согласованная подмена нескольких остатков может дать другое корректное число. При неверном исходном измерении каналы способны согласиться с ошибкой.</p><a href="/results/integration.json">Результаты · JSON</a></article>
+<article class="card"><h2>1.5 · Изменился ли путь обучения</h2><p>Фиксированная серия. Проверяется по одной ошибке на пятом такте. Время приведено для запуска без сбоя на игровом ПК.</p><div id="faults"></div><a download href="/results/injections.csv">Все внедрения · CSV</a> · <a href="/results/timing.json">Замеры времени</a>
+<h3>Дополнительная серия на разных тактах</h3><div id="stress"></div><p>Повторные случаи относятся к одним и тем же 32 законам. Если арифметическая ошибка случайно улучшает прогноз, траектория всё равно повреждена.</p><a download href="/results/stress.csv">1 536 случаев · CSV</a>
+<h3>Широкая полоса из 512 клеток</h3><div id="wide"></div><p>При допустимых суммах до 544 неправильное значение может пройти проверку диапазона. Здесь проверяется устойчивость вычислений на более длинной строке.</p><a download href="/results/wide.csv">1 440 случаев · CSV</a></article>
+<article class="card"><h2>Проверка на трёх компьютерах</h2><p>В каждой среде заново вычислены и побайтно сверены десять файлов. Linux запускался на игровом ПК. Во всех трёх устройствах процессоры x86-64.</p><div id="platforms"></div><a href="/results/replication.json">Проверенные файлы и отпечатки</a> · <a href="/WIDE.md">Опыт с 512 клетками</a></article>
+</div></section>
+<section id="pilot" hidden><div class="intro"><div class="kicker">03 / Прикладная проверка</div><h1>Занят ли офис?</h1><p>Пять измерений с датчиков превращаем в пять битов. По ним определяем присутствие в текущую минуту. Обе тестовые серии отделены от обучения.</p></div>
+<div class="stack"><article class="card"><h2>Измерения UCI · Occupancy Detection</h2><p id="explainSensor"></p><label>Период проверки<select id="dataset"><option value="test2">11–18 февраля 2015 · позже обучения</option><option value="test1">2–4 февраля 2015 · раньше обучения</option></select></label><div id="sensors"></div><p id="sensorDetails"></p>
+<a href="/data/README.md">Автор и лицензия набора</a> · <a href="/results/sensors.json">Все показатели · JSON</a></article>
+<article class="card"><h2>При каких условиях пилот окупится?</h2><p>Вводите разницу относительно действующего решения за месяц. Все суммы в одной валюте. Оценка остаётся в этой вкладке.</p>
+<form id="economy"><div class="grid"><label>Предотвращено инцидентов за месяц<input name="events" type="number" min="-100000" max="100000" value="0" step="any" required></label><label>Стоимость инцидента<input name="cost" type="number" value="0" min="0" max="1000000000" step="any" required></label><label>Лишние проверки за месяц<input name="extra" type="number" value="0" min="0" max="100000" step="any" required></label><label>Стоимость одной проверки<input name="inspection" type="number" value="0" min="0" max="1000000" step="any" required></label><label>Обслуживание в месяц<input name="service" type="number" value="0" min="0" max="1000000000" step="any" required></label><label>Внедрение один раз<input name="setup" type="number" value="0" min="0" max="1000000000" step="any" required></label></div></form>
+<div id="payback" role="status"></div>
+<p>Ошибки классификации минут нельзя автоматически перевести в стоимость инцидентов. Нужна оценка на данных клиента. Инженерный пилот работает по записям, без управления оборудованием.</p><a href="/PILOT.md">Методика и коммерческий план</a></article></div></section>
+</main><footer class="wrap"><span>Имре Миндак · ВЕЕР × Триада</span><div><a href="/REPORT.md">Отчёт</a><a href="/PROTOCOL.md">Протокол</a><a href="/EXTRA.md">Дополнительные опыты</a></div></footer>
+</body></html>

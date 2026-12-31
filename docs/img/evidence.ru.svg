@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 802" width="680" height="802" role="img" aria-label="Чем подтверждено каждое утверждение" font-family="'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif">
+<title>Чем подтверждено каждое утверждение</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606D"/></marker></defs>
+<rect width="680" height="802" rx="14" fill="#FFFFFF" stroke="#C9D1D9"/>
+<text x="28" y="44" font-size="24" fill="#17212B" font-weight="700" text-anchor="start">Чем подтверждено каждое утверждение</text>
+<text x="28" y="72" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">Закрашено: такая проверка есть и пройдена. Пусто: её пока нет.</text>
+<text transform="translate(341 230) rotate(-58)" font-size="14.5" fill="#17212B">машинное док-во</text>
+<text transform="translate(388 230) rotate(-58)" font-size="14.5" fill="#17212B">полный перебор</text>
+<text transform="translate(435 230) rotate(-58)" font-size="14.5" fill="#17212B">серии тестов</text>
+<text transform="translate(482 230) rotate(-58)" font-size="14.5" fill="#17212B">3 ПК, байт в байт</text>
+<text transform="translate(529 230) rotate(-58)" font-size="14.5" fill="#17212B">повтор 31.12</text>
+<text transform="translate(576 230) rotate(-58)" font-size="14.5" fill="#17212B">модель чипа</text>
+<text transform="translate(623 230) rotate(-58)" font-size="14.5" fill="#17212B">живая плата</text>
+<rect x="20" y="242" width="640" height="46" rx="6" fill="#F4F6F8"/>
+<rect x="28" y="250" width="6" height="30" rx="3" fill="#3F51C7"/>
+<text x="42" y="270" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Семь блоков схемы равны формуле</text>
+<circle cx="336" cy="265" r="9" fill="#3F51C7"/>
+<circle cx="383" cy="265" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="265" r="9" fill="#3F51C7"/>
+<circle cx="477" cy="265" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="265" r="9" fill="#3F51C7"/>
+<circle cx="571" cy="265" r="9" fill="#3F51C7"/>
+<circle cx="618" cy="265" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="298" width="6" height="30" rx="3" fill="#3F51C7"/>
+<text x="42" y="310" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Один неверный остаток ловится</text>
+<text x="42" y="328" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">всегда</text>
+<circle cx="336" cy="313" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="313" r="9" fill="#3F51C7"/>
+<circle cx="430" cy="313" r="9" fill="#3F51C7"/>
+<circle cx="477" cy="313" r="9" fill="#3F51C7"/>
+<circle cx="524" cy="313" r="9" fill="#3F51C7"/>
+<circle cx="571" cy="313" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="313" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="20" y="338" width="640" height="46" rx="6" fill="#F4F6F8"/>
+<rect x="28" y="346" width="6" height="30" rx="3" fill="#3F51C7"/>
+<text x="42" y="366" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Ядро идёт за моделью шаг в шаг</text>
+<circle cx="336" cy="361" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="361" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="361" r="9" fill="#3F51C7"/>
+<circle cx="477" cy="361" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="361" r="9" fill="#3F51C7"/>
+<circle cx="571" cy="361" r="9" fill="#3F51C7"/>
+<circle cx="618" cy="361" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="394" width="6" height="30" rx="3" fill="#3F51C7"/>
+<text x="42" y="406" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Восьмёрки и сборщик: та же сумма,</text>
+<text x="42" y="424" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">40 ГБ/с</text>
+<circle cx="336" cy="409" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="409" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="409" r="9" fill="#3F51C7"/>
+<circle cx="477" cy="409" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="409" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="571" cy="409" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="409" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="20" y="434" width="640" height="46" rx="6" fill="#F4F6F8"/>
+<rect x="28" y="442" width="6" height="30" rx="3" fill="#0E8A6D"/>
+<text x="42" y="454" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">ВЕЕР повторяется до последнего</text>
+<text x="42" y="472" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">бита</text>
+<circle cx="336" cy="457" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="457" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="457" r="9" fill="#0E8A6D"/>
+<circle cx="477" cy="457" r="9" fill="#0E8A6D"/>
+<circle cx="524" cy="457" r="9" fill="#0E8A6D"/>
+<circle cx="571" cy="457" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="457" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="490" width="6" height="30" rx="3" fill="#0E8A6D"/>
+<text x="42" y="502" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">ВЕЕР угадывает новые случаи</text>
+<text x="42" y="520" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">правил</text>
+<circle cx="336" cy="505" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="505" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="505" r="9" fill="#0E8A6D"/>
+<circle cx="477" cy="505" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="505" r="9" fill="#0E8A6D"/>
+<circle cx="571" cy="505" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="505" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="20" y="530" width="640" height="46" rx="6" fill="#F4F6F8"/>
+<rect x="28" y="538" width="6" height="30" rx="3" fill="#17212B"/>
+<text x="42" y="550" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Обучение с защитой переживает</text>
+<text x="42" y="568" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">сбой</text>
+<circle cx="336" cy="553" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="553" r="9" fill="#17212B"/>
+<circle cx="430" cy="553" r="9" fill="#17212B"/>
+<circle cx="477" cy="553" r="9" fill="#17212B"/>
+<circle cx="524" cy="553" r="9" fill="#17212B"/>
+<circle cx="571" cy="553" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="553" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="586" width="6" height="30" rx="3" fill="#17212B"/>
+<text x="42" y="598" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Пересчёт ловит согласованную</text>
+<text x="42" y="616" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">порчу</text>
+<circle cx="336" cy="601" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="601" r="9" fill="#17212B"/>
+<circle cx="430" cy="601" r="9" fill="#17212B"/>
+<circle cx="477" cy="601" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="601" r="9" fill="#17212B"/>
+<circle cx="571" cy="601" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="601" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="20" y="626" width="640" height="46" rx="6" fill="#F4F6F8"/>
+<rect x="28" y="634" width="6" height="30" rx="3" fill="#B8621B"/>
+<text x="42" y="646" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Пересобранные программы ведут</text>
+<text x="42" y="664" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">себя так же</text>
+<circle cx="336" cy="649" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="649" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="649" r="9" fill="#B8621B"/>
+<circle cx="477" cy="649" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="649" r="9" fill="#B8621B"/>
+<circle cx="571" cy="649" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="649" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="682" width="6" height="30" rx="3" fill="#17212B"/>
+<text x="42" y="694" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Выигрыш скорости или энергии в</text>
+<text x="42" y="712" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">железе</text>
+<circle cx="336" cy="697" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="697" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="697" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="477" cy="697" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="697" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="571" cy="697" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="697" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<text x="28" y="754" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">Последний столбец пуст намеренно: физическую плату ПЛИС ещё никто не</text>
+<text x="28" y="774" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">измерял. Последняя строка пока гипотеза.</text>
+</svg>

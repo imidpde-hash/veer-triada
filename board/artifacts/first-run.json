@@ -1,0 +1,80 @@
+{
+  "N": 262144,
+  "started": "2026-11-14T16:35:46+01:00",
+  "algos": {
+    "kilburn": {
+      "ok": true,
+      "problems": [],
+      "steps_rtl": 1966082,
+      "steps_f0": 1966082,
+      "acc_rtl": 131072,
+      "acc_f0": 131072,
+      "ans_rtl": 131072,
+      "ans_f0": 131072,
+      "cycles": 4718598,
+      "wall_s": 4.48,
+      "f0_python_s": 0.38,
+      "sim_t_us": 24397.7,
+      "log": "kilburn_262144/log.txt"
+    },
+    "figure8": {
+      "ok": true,
+      "problems": [],
+      "steps_rtl": 6,
+      "steps_f0": 6,
+      "acc_rtl": 131072,
+      "acc_f0": 131072,
+      "ans_rtl": 131072,
+      "ans_f0": 131072,
+      "cycles": 14,
+      "wall_s": 1.75,
+      "f0_python_s": 0.001,
+      "sim_t_us": 811.7,
+      "log": "figure8_262144/log.txt"
+    }
+  },
+  "fst": {
+    "path": "figure8_262144/trace.fst",
+    "bytes": 1092990
+  },
+  "visual": {
+    "rerun": [
+      "figure8",
+      "kilburn"
+    ],
+    "halt_steps": [
+      6,
+      1966082
+    ],
+    "consistent": true,
+    "photo": "visual/frames/first_real_test.png",
+    "phys": {
+      "t_us": "49532.6",
+      "T_C": "25.00",
+      "Vcore": "0.8324",
+      "pwr": "1",
+      "dust_mg": "0.0000",
+      "tfilm": "1.0000",
+      "rth": "9.000",
+      "dew": "12.24",
+      "cond": "0",
+      "p_w": "0.750",
+      "perr": "9.179e-81",
+      "slack_ns": "0.4783",
+      "fmhz": "200.000",
+      "shut": "0"
+    },
+    "wall_s": 7.28,
+    "rc": 0,
+    "errs": [],
+    "screen": [
+      "TRIADA RTL REV5",
+      "N=262144",
+      "ANS=131072",
+      "KILB 1966082",
+      "FIG8 6",
+      "F0 MATCH OK"
+    ]
+  },
+  "finished": "2026-11-14T16:36:00+01:00"
+}

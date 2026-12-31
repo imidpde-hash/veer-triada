@@ -1,0 +1,26 @@
+# Демонстрация физики: нагрев ядра, пыль на оптике и радиаторе, вспышка SEU.
+# Теплоёмкость занижена (c_th = 0.001 Дж/°C), чтобы нагрев был виден за десятки миллисекунд
+# симуляционного времени. Для реальной платы оставить c_th = 12 (τ ≈ 108 с).
+set c_th_j_per_c 0.001
+set seu_scale 100000000
+power on
+wait 400
+reset
+write 0x40000400 1
+write 0x40000020 0xFF
+write 0x40000030 0x1234
+# бесконечный цикл: ядро нагревает плату
+write 0x10100000 0x70000000
+write 0x10200018 1
+write 0x10200020 0xFFFFFFFF
+run
+print start_heat
+wait 15000
+print heated_15ms
+dust 5.0
+wait 15000
+print dusty_30ms
+kernel 0 0x0102030405060708 0x5851F42D4C957F2D 1
+wait 2000
+frame demo_hash_dusty
+print end

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 796" width="680" height="796" role="img" aria-label="VEER and Triada together" font-family="'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif">
+<title>VEER and Triada together</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606D"/></marker></defs>
+<rect width="680" height="796" rx="14" fill="#FFFFFF" stroke="#C9D1D9"/>
+<text x="28" y="44" font-size="24" fill="#17212B" font-weight="700" text-anchor="start">VEER and Triada together</text>
+<text x="28" y="72" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">VEER looks for the rule. Triada guards the arithmetic that decides</text>
+<text x="28" y="94" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">which worlds survive.</text>
+<rect x="28" y="124" width="624" height="404" rx="14" fill="#FFFFFF" stroke="#B8621B" stroke-width="2"/>
+<text x="48" y="156" font-size="18" fill="#B8621B" font-weight="700" text-anchor="start">Reforge: the workshop around both</text>
+<text x="48" y="180" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">takes a program or a circuit apart, asks VEER for the rules, rebuilds,</text>
+<text x="48" y="200" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">proves the result</text>
+<rect x="48" y="216" width="270" height="118" rx="10" fill="#E3F3EE" stroke="#0E8A6D" stroke-width="1.5"/>
+<text x="64" y="244" font-size="18" fill="#17212B" font-weight="650" text-anchor="start">VEER proposes</text>
+<text x="64" y="268" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">64 rules, each with a score:</text>
+<text x="64" y="288" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">misses now plus misses in</text>
+<text x="64" y="308" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">memory</text>
+<rect x="362" y="216" width="270" height="118" rx="10" fill="#E8EAF9" stroke="#3F51C7" stroke-width="1.5"/>
+<text x="378" y="244" font-size="18" fill="#17212B" font-weight="650" text-anchor="start">Triada checks</text>
+<text x="378" y="268" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">the score as remainders 15, 16,</text>
+<text x="378" y="288" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">17 and 31; one retry</text>
+<rect x="362" y="376" width="270" height="118" rx="10" fill="#EDF0F3" stroke="#17212B" stroke-width="1.5"/>
+<text x="378" y="404" font-size="18" fill="#17212B" font-weight="650" text-anchor="start">Independent recount</text>
+<text x="378" y="428" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">the same score again, straight</text>
+<text x="378" y="448" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">from the observations</text>
+<rect x="48" y="376" width="270" height="118" rx="10" fill="#E3F3EE" stroke="#0E8A6D" stroke-width="1.5"/>
+<text x="64" y="404" font-size="18" fill="#17212B" font-weight="650" text-anchor="start">Commit or stop</text>
+<text x="64" y="428" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">the swarm changes only after</text>
+<text x="64" y="448" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">every check has passed</text>
+<path d="M320 274 L358 274" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#a)"/>
+<path d="M497 336 L497 372" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#a)"/>
+<path d="M360 434 L322 434" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#a)"/>
+<path d="M183 374 L183 338" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#a)"/>
+<rect x="28" y="556" width="8" height="62" rx="4" fill="#0E8A6D"/>
+<text x="50" y="576" font-size="17" fill="#17212B" font-weight="650" text-anchor="start">VEER alone</text>
+<text x="50" y="598" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">finds and explains yes/no rules of up to five inputs, and says what it has</text>
+<text x="50" y="617" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">not seen</text>
+<rect x="28" y="634" width="8" height="62" rx="4" fill="#3F51C7"/>
+<text x="50" y="654" font-size="17" fill="#17212B" font-weight="650" text-anchor="start">Triada alone</text>
+<text x="50" y="676" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">arithmetic without long carries that notices its own faults, as software and</text>
+<text x="50" y="695" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">as a circuit</text>
+<rect x="28" y="712" width="8" height="62" rx="4" fill="#B8621B"/>
+<text x="50" y="732" font-size="17" fill="#17212B" font-weight="650" text-anchor="start">Reforge</text>
+<text x="50" y="754" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">turns old behaviour into a written specification and a new, independently</text>
+<text x="50" y="773" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">built version</text>
+</svg>

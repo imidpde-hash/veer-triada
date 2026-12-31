@@ -1,0 +1,29 @@
+name: veer-triada-stand
+services:
+  stand:
+    image: veer-triada-stand:1.5.0
+    build:
+      context: .
+      network: none
+    ports:
+      - "127.0.0.1:8766:8766"
+    restart: "no"
+    read_only: true
+    init: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 96
+    mem_limit: 256m
+    cpus: 2
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+    logging:
+      driver: json-file
+      options:
+        max-size: "2m"
+        max-file: "2"
+networks:
+  default:
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.enable_icc: "false"

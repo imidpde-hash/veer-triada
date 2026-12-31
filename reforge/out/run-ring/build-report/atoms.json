@@ -1,0 +1,732 @@
+{
+ "root": "build",
+ "files": [
+  {
+   "path": "design.md",
+   "bytes": 9008,
+   "sha256": "100af23adf6793b9cc588072bd1b8f879df3c8fccd054b42d26fd9c06a9c69be",
+   "language": "text"
+  },
+  {
+   "path": "ring_new.py",
+   "bytes": 5530,
+   "sha256": "8b41199922fa8dd5e62a62f0ec518f412139c7ea561dc2418dcbe7216e868ffa",
+   "language": "python",
+   "functions": [
+    {
+     "name": "add",
+     "args": [
+      "r",
+      "a",
+      "b"
+     ],
+     "line": 52
+    },
+    {
+     "name": "sub",
+     "args": [
+      "r",
+      "a",
+      "b"
+     ],
+     "line": 57
+    },
+    {
+     "name": "rot",
+     "args": [
+      "r",
+      "a",
+      "k"
+     ],
+     "line": 63
+    },
+    {
+     "name": "ctz",
+     "args": [
+      "r",
+      "a"
+     ],
+     "line": 68
+    },
+    {
+     "name": "fold_domain",
+     "args": [
+      "r",
+      "x",
+      "k"
+     ],
+     "line": 72
+    },
+    {
+     "name": "is_int",
+     "args": [
+      "v"
+     ],
+     "line": 113
+    },
+    {
+     "name": "parse",
+     "args": [
+      "raw"
+     ],
+     "line": 118
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 143
+    },
+    {
+     "name": "mask",
+     "args": [
+      "self"
+     ],
+     "line": 32
+    },
+    {
+     "name": "sign",
+     "args": [
+      "self"
+     ],
+     "line": 37
+    },
+    {
+     "name": "word",
+     "args": [
+      "self",
+      "a"
+     ],
+     "line": 41
+    },
+    {
+     "name": "out",
+     "args": [
+      "self",
+      "w"
+     ],
+     "line": 45
+    },
+    {
+     "name": "result",
+     "args": [
+      "self"
+     ],
+     "line": 109
+    }
+   ],
+   "classes": [
+    {
+     "name": "Ring",
+     "line": 26
+    },
+    {
+     "name": "Op",
+     "line": 77
+    },
+    {
+     "name": "Request",
+     "line": 103
+    }
+   ],
+   "imports": [
+    "dataclasses",
+    "json",
+    "sys",
+    "typing"
+   ],
+   "identifiers": [
+    "ARG_LIMIT",
+    "MAX_FOLD_WIDTH",
+    "MAX_WIDTH",
+    "MIN_WIDTH",
+    "OPS",
+    "Op",
+    "Request",
+    "Result",
+    "Ring",
+    "a",
+    "accepts",
+    "add",
+    "args",
+    "b",
+    "canonical",
+    "checked",
+    "ctz",
+    "doc",
+    "fold_domain",
+    "is_int",
+    "k",
+    "main",
+    "mask",
+    "n",
+    "name",
+    "op",
+    "out",
+    "parse",
+    "r",
+    "raw",
+    "reply",
+    "request",
+    "result",
+    "ring",
+    "role",
+    "roles",
+    "rot",
+    "run",
+    "s",
+    "self",
+    "sign",
+    "sub",
+    "v",
+    "w",
+    "word",
+    "x"
+   ]
+  },
+  {
+   "path": "spec.json",
+   "bytes": 29173,
+   "sha256": "135b06eda4cc124223cc4bc4927ae7b4a3690b6765d0f7e09ee1213b4808531b",
+   "language": "other"
+  },
+  {
+   "path": "test_ring_new.py",
+   "bytes": 21212,
+   "sha256": "7cfb3fbc483d55c850912c3b07d9c25a9260fcc598ec4ea3cfd33fde8302640c",
+   "language": "python",
+   "functions": [
+    {
+     "name": "req",
+     "args": [
+      "op",
+      "n",
+      "cz"
+     ],
+     "line": 35
+    },
+    {
+     "name": "ok",
+     "args": [
+      "result"
+     ],
+     "line": 39
+    },
+    {
+     "name": "as_bytes",
+     "args": [
+      "request"
+     ],
+     "line": 43
+    },
+    {
+     "name": "run_raw",
+     "args": [
+      "data"
+     ],
+     "line": 48
+    },
+    {
+     "name": "canon",
+     "args": [
+      "value"
+     ],
+     "line": 55
+    },
+    {
+     "name": "_example_test",
+     "args": [
+      "example"
+     ],
+     "line": 110
+    },
+    {
+     "name": "check_contract",
+     "args": [
+      "self",
+      "label",
+      "code",
+      "out",
+      "err"
+     ],
+     "line": 65
+    },
+    {
+     "name": "call",
+     "args": [
+      "self",
+      "request"
+     ],
+     "line": 77
+    },
+    {
+     "name": "call_many",
+     "args": [
+      "self",
+      "requests"
+     ],
+     "line": 81
+    },
+    {
+     "name": "assertReply",
+     "args": [
+      "self",
+      "request",
+      "expected"
+     ],
+     "line": 88
+    },
+    {
+     "name": "assertTable",
+     "args": [
+      "self",
+      "rows"
+     ],
+     "line": 91
+    },
+    {
+     "name": "assertAllFail",
+     "args": [
+      "self",
+      "requests"
+     ],
+     "line": 98
+    },
+    {
+     "name": "test",
+     "args": [
+      "self"
+     ],
+     "line": 111
+    },
+    {
+     "name": "test_malformed_or_empty_input",
+     "args": [
+      "self"
+     ],
+     "line": 128
+    },
+    {
+     "name": "test_non_object_json",
+     "args": [
+      "self"
+     ],
+     "line": 134
+    },
+    {
+     "name": "test_missing_key",
+     "args": [
+      "self"
+     ],
+     "line": 139
+    },
+    {
+     "name": "test_unknown_or_miscased_op",
+     "args": [
+      "self"
+     ],
+     "line": 147
+    },
+    {
+     "name": "test_bad_n",
+     "args": [
+      "self"
+     ],
+     "line": 152
+    },
+    {
+     "name": "test_bad_canonical_zero",
+     "args": [
+      "self"
+     ],
+     "line": 156
+    },
+    {
+     "name": "test_args_not_array",
+     "args": [
+      "self"
+     ],
+     "line": 160
+    },
+    {
+     "name": "test_wrong_arity_for_every_op",
+     "args": [
+      "self"
+     ],
+     "line": 164
+    },
+    {
+     "name": "test_non_integer_argument",
+     "args": [
+      "self"
+     ],
+     "line": 172
+    },
+    {
+     "name": "test_argument_magnitude_limit",
+     "args": [
+      "self"
+     ],
+     "line": 182
+    },
+    {
+     "name": "test_n_and_mode_validated_for_every_op",
+     "args": [
+      "self"
+     ],
+     "line": 192
+    },
+    {
+     "name": "test_encode_out_of_range",
+     "args": [
+      "self"
+     ],
+     "line": 201
+    },
+    {
+     "name": "test_fold_and_nfold_domain",
+     "args": [
+      "self"
+     ],
+     "line": 209
+    },
+    {
+     "name": "test_largest_accepted_arguments",
+     "args": [
+      "self"
+     ],
+     "line": 224
+    },
+    {
+     "name": "test_width_bounds",
+     "args": [
+      "self"
+     ],
+     "line": 237
+    },
+    {
+     "name": "test_encode_range_edges",
+     "args": [
+      "self"
+     ],
+     "line": 246
+    },
+    {
+     "name": "test_extra_keys_ignored",
+     "args": [
+      "self"
+     ],
+     "line": 255
+    },
+    {
+     "name": "test_norm",
+     "args": [
+      "self"
+     ],
+     "line": 268
+    },
+    {
+     "name": "test_add",
+     "args": [
+      "self"
+     ],
+     "line": 277
+    },
+    {
+     "name": "test_sub",
+     "args": [
+      "self"
+     ],
+     "line": 287
+    },
+    {
+     "name": "test_neg",
+     "args": [
+      "self"
+     ],
+     "line": 295
+    },
+    {
+     "name": "test_rot",
+     "args": [
+      "self"
+     ],
+     "line": 303
+    },
+    {
+     "name": "test_rot_equals_multiplication_by_power_of_two",
+     "args": [
+      "self"
+     ],
+     "line": 315
+    },
+    {
+     "name": "test_ctz",
+     "args": [
+      "self"
+     ],
+     "line": 321
+    },
+    {
+     "name": "test_is_negative",
+     "args": [
+      "self"
+     ],
+     "line": 330
+    },
+    {
+     "name": "test_encode",
+     "args": [
+      "self"
+     ],
+     "line": 338
+    },
+    {
+     "name": "test_decode",
+     "args": [
+      "self"
+     ],
+     "line": 345
+    },
+    {
+     "name": "test_residue",
+     "args": [
+      "self"
+     ],
+     "line": 353
+    },
+    {
+     "name": "test_fold",
+     "args": [
+      "self"
+     ],
+     "line": 361
+    },
+    {
+     "name": "test_nfold",
+     "args": [
+      "self"
+     ],
+     "line": 370
+    },
+    {
+     "name": "test_fold_and_nfold_ignore_n_and_mode",
+     "args": [
+      "self"
+     ],
+     "line": 378
+    },
+    {
+     "name": "test_add_and_sub_exhaustive_n3",
+     "args": [
+      "self"
+     ],
+     "line": 393
+    },
+    {
+     "name": "test_canonical_true_never_gives_minus_zero",
+     "args": [
+      "self"
+     ],
+     "line": 409
+    },
+    {
+     "name": "test_decode_undoes_encode",
+     "args": [
+      "self"
+     ],
+     "line": 423
+    },
+    {
+     "name": "test_decode_of_add_is_signed_sum_n3_both_modes",
+     "args": [
+      "self"
+     ],
+     "line": 437
+    },
+    {
+     "name": "test_same_request_same_reply",
+     "args": [
+      "self"
+     ],
+     "line": 456
+    },
+    {
+     "name": "test_each_request_finishes_well_under_one_second",
+     "args": [
+      "self"
+     ],
+     "line": 465
+    }
+   ],
+   "classes": [
+    {
+     "name": "ContractCase",
+     "line": 60
+    },
+    {
+     "name": "SpecExamples",
+     "line": 106
+    },
+    {
+     "name": "InvalidRequests",
+     "line": 126
+    },
+    {
+     "name": "ValidBoundaries",
+     "line": 222
+    },
+    {
+     "name": "Behaviour",
+     "line": 266
+    },
+    {
+     "name": "Properties",
+     "line": 391
+    },
+    {
+     "name": "RunProperties",
+     "line": 454
+    }
+   ],
+   "imports": [
+    "concurrent.futures",
+    "json",
+    "os",
+    "pathlib",
+    "subprocess",
+    "sys",
+    "time",
+    "unittest"
+   ],
+   "identifiers": [
+    "ARITY",
+    "Behaviour",
+    "ContractCase",
+    "ENV",
+    "FAIL",
+    "HERE",
+    "InvalidRequests",
+    "LIMIT",
+    "OK_ADD",
+    "PROGRAM",
+    "Properties",
+    "RunProperties",
+    "SPEC",
+    "SpecExamples",
+    "ValidBoundaries",
+    "_",
+    "_ex",
+    "_example_test",
+    "_i",
+    "_inp",
+    "_label",
+    "a",
+    "add_f",
+    "arity",
+    "as_bytes",
+    "assertAllFail",
+    "assertReply",
+    "assertTable",
+    "b",
+    "bad",
+    "bad_n",
+    "bad_ops",
+    "bad_values",
+    "big",
+    "call",
+    "call_many",
+    "canon",
+    "check_contract",
+    "code",
+    "cz",
+    "d",
+    "data",
+    "datas",
+    "decoded",
+    "elapsed",
+    "enc",
+    "err",
+    "example",
+    "expected",
+    "heavy",
+    "k",
+    "key",
+    "label",
+    "length",
+    "m",
+    "maxDiff",
+    "n",
+    "o",
+    "ok",
+    "op",
+    "out",
+    "outs",
+    "pairs",
+    "pool",
+    "proc",
+    "r",
+    "raw",
+    "raws",
+    "replies",
+    "reply",
+    "req",
+    "request",
+    "requests",
+    "result",
+    "rows",
+    "run_raw",
+    "s",
+    "self",
+    "start",
+    "sub_f",
+    "sums",
+    "test",
+    "test_add",
+    "test_add_and_sub_exhaustive_n3",
+    "test_args_not_array",
+    "test_argument_magnitude_limit",
+    "test_bad_canonical_zero",
+    "test_bad_n",
+    "test_canonical_true_never_gives_minus_zero",
+    "test_ctz",
+    "test_decode",
+    "test_decode_of_add_is_signed_sum_n3_both_modes",
+    "test_decode_undoes_encode",
+    "test_each_request_finishes_well_under_one_second",
+    "test_encode",
+    "test_encode_out_of_range",
+    "test_encode_range_edges",
+    "test_extra_keys_ignored",
+    "test_fold",
+    "test_fold_and_nfold_domain",
+    "test_fold_and_nfold_ignore_n_and_mode",
+    "test_is_negative",
+    "test_largest_accepted_arguments",
+    "test_malformed_or_empty_input",
+    "test_missing_key",
+    "test_n_and_mode_validated_for_every_op",
+    "test_neg",
+    "test_nfold",
+    "test_non_integer_argument",
+    "test_non_object_json",
+    "test_norm",
+    "test_residue",
+    "test_rot",
+    "test_rot_equals_multiplication_by_power_of_two",
+    "test_same_request_same_reply",
+    "test_sub",
+    "test_unknown_or_miscased_op",
+    "test_width_bounds",
+    "test_wrong_arity_for_every_op",
+    "too_big",
+    "v",
+    "vals",
+    "value",
+    "values",
+    "w",
+    "words"
+   ]
+  }
+ ],
+ "skipped": []
+}

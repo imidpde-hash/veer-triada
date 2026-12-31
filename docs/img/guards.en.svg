@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 712" width="680" height="712" role="img" aria-label="What each guard catches" font-family="'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif">
+<title>What each guard catches</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606D"/></marker></defs>
+<rect width="680" height="712" rx="14" fill="#FFFFFF" stroke="#C9D1D9"/>
+<text x="28" y="44" font-size="24" fill="#17212B" font-weight="700" text-anchor="start">What each guard catches</text>
+<text x="28" y="72" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">Share of damaged calculations that raised an alarm.</text>
+<text x="400" y="116" font-size="15" fill="#17212B" font-weight="650" text-anchor="middle">Range</text>
+<text x="505" y="116" font-size="15" fill="#17212B" font-weight="650" text-anchor="middle">Triada</text>
+<text x="610" y="116" font-size="15" fill="#17212B" font-weight="650" text-anchor="middle">+ recount</text>
+<text x="28" y="146" font-size="14.5" fill="#52606D" font-weight="650" text-anchor="start">Every possible case, tried one by one</text>
+<text x="28" y="180" font-size="15.5" fill="#17212B" font-weight="400" text-anchor="start">One channel wrong</text>
+<text x="28" y="218" font-size="13.5" fill="#52606D" font-weight="400" text-anchor="start">624,393,000</text>
+<rect x="352" y="158" width="97" height="66" rx="6" fill="#F4F6F8"/>
+<text x="400" y="196" font-size="13" fill="#52606D" font-weight="400" text-anchor="middle">not run</text>
+<rect x="457" y="158" width="97" height="66" rx="6" fill="#0E3D7E"/>
+<text x="505" y="198" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">100 %</text>
+<rect x="562" y="158" width="97" height="66" rx="6" fill="#0E3D7E"/>
+<text x="610" y="198" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">100 %</text>
+<text x="28" y="256" font-size="15.5" fill="#17212B" font-weight="400" text-anchor="start">Any mix of channels wrong</text>
+<text x="28" y="294" font-size="13.5" fill="#52606D" font-weight="400" text-anchor="start">516,034,320</text>
+<rect x="352" y="234" width="97" height="66" rx="6" fill="#F4F6F8"/>
+<text x="400" y="272" font-size="13" fill="#52606D" font-weight="400" text-anchor="middle">not run</text>
+<rect x="457" y="234" width="97" height="66" rx="6" fill="#5B8FD0"/>
+<text x="505" y="274" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">96.8 %</text>
+<rect x="562" y="234" width="97" height="66" rx="6" fill="#0E3D7E"/>
+<text x="610" y="274" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">100 %</text>
+<text x="28" y="332" font-size="15.5" fill="#17212B" font-weight="400" text-anchor="start">Input number wrong by one</text>
+<text x="28" y="370" font-size="13.5" fill="#52606D" font-weight="400" text-anchor="start">8,325,239</text>
+<rect x="352" y="310" width="97" height="66" rx="6" fill="#F4F6F8"/>
+<text x="400" y="348" font-size="13" fill="#52606D" font-weight="400" text-anchor="middle">not run</text>
+<rect x="457" y="310" width="97" height="66" rx="6" fill="#FBE3E4"/>
+<text x="505" y="350" font-size="18" fill="#C62F3B" font-weight="700" text-anchor="middle">0 %</text>
+<rect x="562" y="310" width="97" height="66" rx="6" fill="#0E3D7E"/>
+<text x="610" y="350" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">100 %</text>
+<text x="28" y="402" font-size="14.5" fill="#52606D" font-weight="650" text-anchor="start">Series inside the learning run</text>
+<text x="28" y="436" font-size="15.5" fill="#17212B" font-weight="400" text-anchor="start">One channel wrong</text>
+<text x="28" y="474" font-size="13.5" fill="#52606D" font-weight="400" text-anchor="start">1,440</text>
+<rect x="352" y="414" width="97" height="66" rx="6" fill="#5B8FD0"/>
+<text x="400" y="454" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">91.6 %</text>
+<rect x="457" y="414" width="97" height="66" rx="6" fill="#0E3D7E"/>
+<text x="505" y="454" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">100 %</text>
+<rect x="562" y="414" width="97" height="66" rx="6" fill="#0E3D7E"/>
+<text x="610" y="454" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">100 %</text>
+<text x="28" y="512" font-size="15.5" fill="#17212B" font-weight="400" text-anchor="start">All channels changed to fit</text>
+<text x="28" y="550" font-size="13.5" fill="#52606D" font-weight="400" text-anchor="start">384</text>
+<rect x="352" y="490" width="97" height="66" rx="6" fill="#F4F6F8"/>
+<text x="400" y="528" font-size="13" fill="#52606D" font-weight="400" text-anchor="middle">not run</text>
+<rect x="457" y="490" width="97" height="66" rx="6" fill="#FBE3E4"/>
+<text x="505" y="530" font-size="18" fill="#C62F3B" font-weight="700" text-anchor="middle">0 %</text>
+<rect x="562" y="490" width="97" height="66" rx="6" fill="#0E3D7E"/>
+<text x="610" y="530" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">100 %</text>
+<text x="28" y="588" font-size="15.5" fill="#17212B" font-weight="400" text-anchor="start">Input number changed</text>
+<text x="28" y="626" font-size="13.5" fill="#52606D" font-weight="400" text-anchor="start">384</text>
+<rect x="352" y="566" width="97" height="66" rx="6" fill="#F4F6F8"/>
+<text x="400" y="604" font-size="13" fill="#52606D" font-weight="400" text-anchor="middle">not run</text>
+<rect x="457" y="566" width="97" height="66" rx="6" fill="#FBE3E4"/>
+<text x="505" y="606" font-size="18" fill="#C62F3B" font-weight="700" text-anchor="middle">0 %</text>
+<rect x="562" y="566" width="97" height="66" rx="6" fill="#0E3D7E"/>
+<text x="610" y="606" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="middle">100 %</text>
+<text x="28" y="664" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">Triada alone is blind when the damage is consistent or happens before</text>
+<text x="28" y="684" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">encoding. The recount closes exactly these two gaps.</text>
+</svg>

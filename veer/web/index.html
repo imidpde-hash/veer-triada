@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>ВЕЕР · Лаборатория живых миров</title>
+  <link rel="icon" href="/assets/aperture.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/image.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header><div class="top wrap">
+    <a class="brand" href="#lab"><i data-icon="aperture"></i>ВЕЕР <span>1.1</span></a>
+    <nav aria-label="Разделы">
+      <a href="#lab"><i data-icon="flask"></i>Эксперимент</a>
+      <a href="#tests"><i data-icon="chart-bar"></i>Испытания</a>
+      <a href="#guide"><i data-icon="book-2"></i>Как устроено</a>
+    </nav>
+    <div class="tools">
+      <span class="online" id="status">Подключение</span>
+      <button id="open" class="icon" aria-label="Открыть и проверить JSON" title="Открыть и проверить JSON"><i data-icon="upload"></i></button>
+      <input id="file" type="file" accept=".json,application/json" hidden>
+      <button id="picture" class="icon" aria-label="Сохранить снимок PNG" title="Сохранить снимок PNG" disabled><i data-icon="photo"></i></button>
+      <button id="save" disabled><i data-icon="download"></i>Экспорт</button>
+    </div>
+  </div></header>
+  <main class="wrap">
+    <div id="notice" role="status" hidden></div>
+    <section id="lab">
+      <div class="headline">
+        <h1>Лаборатория живых миров</h1>
+        <span class="context" id="context"></span>
+      </div>
+      <div class="workspace">
+        <aside>
+          <form class="panel" id="settings">
+            <div class="between"><h2 id="paramsHeading"><i data-icon="adjustments-horizontal"></i>Параметры</h2>
+              <button type="button" class="ghost" id="expand" aria-expanded="false"><i data-icon="adjustments-horizontal"></i>Параметры<i data-icon="chevron-down"></i></button>
+              <button type="button" class="icon ghost" id="restoreDefaults" title="Восстановить начальные параметры" aria-label="Восстановить начальные параметры"><i data-icon="restore"></i></button>
+            </div>
+            <fieldset><legend>Устройство мира</legend>
+              <div class="segment">
+                <label><input type="radio" name="mode" value="table" checked>Таблица</label>
+                <label title="Программы с AND, OR и XOR"><input type="radio" name="mode" value="formula">Формулы 1.0</label>
+                <label title="Программы с выбором, большинством и свёртками"><input type="radio" name="mode" value="extended">Формулы 1.1</label>
+              </div>
+            </fieldset>
+            <label>Источник наблюдений
+              <select id="source">
+                <option value="demo">Скрытый закон</option>
+                <option value="logic">Простая формула</option>
+                <option value="parity">Чётность пяти</option>
+                <option value="switch">Смена закона</option>
+                <option value="custom">Свой закон</option>
+                <option value="rows">Свои строки</option>
+              </select>
+            </label>
+            <label id="ruleWrap" hidden>Закон от бита 31 до 0
+              <textarea rows="2" id="rule" spellcheck="false" required>00011010001111000001001001000011</textarea>
+            </label>
+            <label id="rowsWrap" hidden>По 64 бита на строку
+              <textarea id="rows" rows="5" spellcheck="false" placeholder="Вставьте 2–129 строк" required></textarea>
+            </label>
+            <label id="holdoutWrap" hidden>Строк для проверки
+              <input id="holdout" type="number" min="0" max="16" value="0" required>
+              <small>0 — будущее пока неизвестно</small>
+            </label>
+            <div class="pair">
+              <label id="worldWrap"><span id="worldText">Мир</span><input id="world" type="number" min="0" max="4294967295" value="7" required></label>
+              <label>Seed роя<input id="seed" type="number" min="0" max="4294967295" value="42" required></label>
+            </div>
+            <label id="changeWrap" hidden>Сменить после такта<input id="change" type="number" min="1" max="127" value="16" required></label>
+            <div class="pair">
+              <label id="tactsWrap">Лимит тактов<input id="tacts" type="number" min="1" max="128" value="64" required></label>
+              <label id="horizonWrap">Горизонт<input id="horizon" type="number" min="1" max="16" value="8" required></label>
+            </div>
+            <label id="earlyWrap" class="check"><input type="checkbox" id="early" checked>Стоп при созревании</label>
+            <button type="submit" class="primary" id="run"><i data-icon="player-play"></i>Запустить</button>
+          </form>
+          <section class="examples">
+            <h3>Быстрые опыты</h3>
+            <button data-demo="parity"><i data-icon="aperture"></i>Чётность пяти · 1.1<i data-icon="arrow-right"></i></button>
+            <button data-demo="fork"><i data-icon="git-fork"></i>Развилка №3<i data-icon="arrow-right"></i></button>
+            <button data-demo="logic"><i data-icon="math-function"></i>Миры-формулы<i data-icon="arrow-right"></i></button>
+            <button data-demo="one"><i data-icon="bolt"></i>Один такт<i data-icon="arrow-right"></i></button>
+            <button data-demo="switch"><i data-icon="switch-3"></i>Смена закона<i data-icon="arrow-right"></i></button>
+          </section>
+        </aside>
+        <div class="data" id="data" hidden>
+          <div class="between" id="reportTitle"><h2>ВЕЕР · Лаборатория живых миров</h2><span class="context" id="reportContext"></span></div>
+          <div class="metrics panel" id="metrics"></div>
+          <div class="layout">
+            <section class="panel history">
+              <div class="between plothead">
+                <h2>Эволюция роя</h2>
+                <div class="switch" id="layers" aria-label="Слой наблюдений">
+                  <button data-layer="row" aria-pressed="true">Реальность</button>
+                  <button data-layer="prediction" aria-pressed="false">Прогноз</button>
+                  <button data-layer="errors" aria-pressed="false">Ошибки</button>
+                </div>
+              </div>
+              <div id="legend" class="legend"></div>
+              <div class="scrollplot" id="scrollplot">
+                <canvas id="grid" role="img" aria-label="Состояния клеток на каждом такте"></canvas>
+              </div>
+              <div class="readout" id="readout"></div>
+              <div class="player">
+                <button id="play" class="icon" aria-label="Воспроизвести такты"><i data-icon="player-play"></i></button>
+                <button id="prev" class="icon ghost" aria-label="Предыдущий такт"><i data-icon="chevron-left"></i></button>
+                <input type="range" min="1" max="13" value="13" aria-label="Такт" id="time">
+                <button id="next" class="icon ghost" aria-label="Следующий такт"><i data-icon="chevron-right"></i></button>
+                <output id="timeText" for="time"></output>
+              </div>
+            </section>
+            <section class="panel memory">
+              <div class="between"><h2>Память</h2><span class="micro" id="memCount"></span></div>
+              <div class="legend"><span class="mint">Кристалл</span><span class="blue">Опыт</span><span class="amber">Развилка</span></div>
+              <div id="bits" aria-label="Правило по окрестностям от 00000 до 11111"></div>
+              <div class="between"><h3>Окрестность</h3><span class="tag" id="phase"></span></div>
+              <div id="pattern"></div>
+              <div class="between vote" id="vote"></div>
+              <div class="bar"><div id="bar"></div></div>
+              <p id="reason"></p>
+              <button id="reveal" hidden>Сверить догадки</button>
+              <div id="probe" hidden></div>
+            </section>
+          </div>
+          <section class="panel detail">
+            <div class="between"><h2 id="lawTitle">Закон роя</h2><span id="lawStatus" class="tag"></span></div>
+            <div id="law"></div>
+            <div id="summary"></div>
+            <button id="jump" hidden></button>
+            <details><summary>Протокол и воспроизводимость</summary>
+              <div id="audit"></div>
+              <button id="verify"><i data-icon="shield-check"></i>Повторить и сверить</button>
+              <span id="verified" role="status"></span>
+            </details>
+          </section>
+        </div>
+      </div>
+    </section>
+    <section id="tests" hidden class="article">
+      <div class="headline"><h1>Испытания</h1><span class="context">Имре Миндак · ВЕЕР 1.1 · 22 декабря 2026</span></div>
+      <section class="panel">
+        <h2>Помогает ли рой угадать правило?</h2>
+        <p>Проверили 128 разных законов, которых нет в каталоге из 1 808 формул. Для каждого показали всем методам одни и те же 24 ответа и отложили ещё восемь. Здесь важны только ответы на скрытые случаи.</p>
+        <div id="paired"></div>
+        <p id="pairedVerdict"></p>
+        <p>Это сравнение точности на одной группе синтетических задач. Вычислительные затраты методов различаются. Совпадение между компьютерами подтверждает повторяемость расчёта.</p>
+        <div class="links"><a href="/reports/research.md" target="_blank" rel="noopener">Отчёт автора</a><a download href="/reports/control.csv">128 опытов CSV</a><a download href="/reports/control.json">Итог JSON</a></div>
+      </section>
+      <section class="panel">
+        <h2>Повтор на разных компьютерах</h2>
+        <p>Каждая машина получила только восемь файлов с кодом. Сравнили два контрольных отпечатка и все шесть файлов расчёта целиком.</p>
+        <div id="devices"></div>
+        <p>Время одного запуска зависит от нагрузки. Linux работает в Docker на игровом ПК.</p>
+        <div class="links"><a download href="/reports/devices.json">Протоколы и контрольные суммы JSON</a></div>
+      </section>
+      <section class="panel">
+        <h2>Восстановление закона</h2>
+        <p>61 мир с номерами от 0 до 60, в каждом три запуска с seed 1, 42 и 2026. Сравнение исходного скрипта и табличной модели с независимым прогнозом. Каждый прогон проверен на восьми последующих строках.</p>
+        <div id="bench"></div>
+        <p>В мире №3 окрестность 10111 не встретилась. При seed 1 и 42 рой ошибся на этом бите, при 2026 угадал. Все три прогноза оказались верны. Восемь следующих строк не затронули спорный бит.</p>
+        <div class="links"><a download href="/reports/mini.csv">Исходные прогоны CSV</a><a download href="/reports/blind.csv">Независимые прогоны CSV</a></div>
+      </section>
+      <section class="panel">
+        <h2>Что будет на невидимых входах</h2>
+        <p>Модель получает 24 окрестности из 32. Восемь других остаются у проверяющего. Для каждой группы проведено 32 опыта, всего 256 проверяемых битов в строке. Цветом выделен лучший результат в группе.</p>
+        <div id="holdoutResult"></div>
+        <p>Рой формул использует эволюцию и подсказки из каталога. Поиск берёт лучшую программу из того же каталога. Версия 1.0 содержит 1 252 функции, версия 1.1 — 1 808. «Эволюция» работает без подсказок в языке 1.0. «Частый ответ» выбирает наиболее частое значение в примерах.</p>
+        <p>Оба роя и таблица получают одни и те же примеры в течение 12 тактов. В группах случайных и смешанных законов меняется и само правило. В первых пяти группах меняются разбиение и seed, а правило фиксировано.</p>
+        <div class="links"><a download href="/reports/holdout.csv">Все разбиения CSV</a><a download href="/reports/summary.json">Сводка JSON</a></div>
+      </section>
+    </section>
+    <section id="guide" hidden class="article">
+      <div class="headline"><h1>Как устроен ВЕЕР</h1></div>
+      <section class="panel" id="dictionary">
+        <h2>Словарь и каталог формул</h2>
+        <p>Поищите «кристалл», «XOR» или введите биты закона. Любую формулу можно проверить как скрытый закон. Рой получит только наблюдения.</p>
+        <label for="termSearch">Поиск на этом компьютере</label>
+        <input type="search" id="termSearch" maxlength="96" placeholder="Например, чётность">
+        <div class="between"><span id="termCount" role="status"></span><div><button id="previousTerms" hidden>Назад</button> <button id="nextTerms" hidden>Следующие 6</button></div></div>
+        <dl id="terms"></dl>
+        <div class="links"><a download href="/reports/glossary.json">Словарь JSON</a><a download href="/reports/formulas.json">Все формулы JSON</a></div>
+      </section>
+      <section class="panel">
+        <h2>Одна клетка, пять соседей, 32 случая</h2>
+        <p>Полоса замкнута в кольцо. Для каждой клетки берём две слева, саму клетку и две справа. Назовём их a, b, c, d, e. Из пяти битов получается номер от 0 до 31. Бит закона с этим номером задаёт новое состояние центральной клетки.</p>
+        <p>На карте памяти номера идут от 00000 слева сверху до 11111 справа снизу. В двоичной записи закона младший бит справа. Щёлкните по клетке на графике, чтобы открыть соответствующий случай.</p>
+        <h2>Что происходит за такт</h2>
+        <ol>
+          <li>64 мира предсказывают строку. Ответ лидера фиксируется до появления фактов.</li>
+          <li>Новая строка раскрывается. Рой сравнивает её с прогнозами и обновляет память. Противоречие отпирает соответствующий кристалл.</li>
+          <li>Отбираются 16 сильных миров. Если 12 из них согласны с памятью три такта подряд, бит закрепляется. Для этого достаточно повторного обращения к памяти.</li>
+          <li>24 слабых мира заменяются потомками. Таблицы обмениваются битами, программы обмениваются поддеревьями. У потомков до двух мутаций. В режиме формул четыре места занимают короткие программы, отобранные по наблюдениям.</li>
+          <li>При пяти чистых тактах лучшего по итогам отбора мира и закреплении всего увиденного возможна ранняя остановка. Лидер перед следующим тактом выбирается по известным данным. Поэтому график ошибок лидера и счётчик чистых тактов могут расходиться.</li>
+        </ol>
+        <h2>Как читать результат</h2>
+        <p>Откройте «Чётность пяти · 1.1». Клетка загорается, если в пятёрке нечётное число единиц. После одного такта нажмите «Сверить догадки». Модель увидела 27 случаев и верно достроила ещё пять. Подходящая программа уже есть в каталоге. В языке 1.1 IF выбирает ответ по условию, а MAJ возвращает ответ большинства из трёх.</p>
+        <p>«Пар» — живые гипотезы. «Жидкость» — последние значения случаев и счётчики наблюдений. «Кристалл» — обязательные поправки к ответам всех миров. В программе AND означает «и», OR означает «или», XOR означает «разные биты», ¬ означает отрицание.</p>
+        <p>Восемь строк будущего по умолчанию строятся без подстановки правильных ответов. Разногласие означает, что разные миры предсказали разные биты. Даже единогласная догадка остаётся догадкой, пока окрестность не была показана. Число голосов не является вероятностью.</p>
+        <p>Попробуйте «Один такт». Из 32 случаев показаны только 30. Нажмите «Сверить догадки» в панели памяти. Сверка открывает ответы симулятора только для оценки. Ученик их не получает. Для загруженных строк полной таблицы истины нет.</p>
+        <p>При смене закона посмотрите на такт 17 в слое «Ошибки». Новые факты отменяют фиксации по мере поступления. Часть старых записей может остаться в памяти, если эти случаи больше не встречаются.</p>
+        <h2>Собственные данные</h2>
+        <p>Выберите «Свои строки». Вставьте от 2 до 129 строк, по 64 нуля или единицы без пробелов. Первая клетка слева. Для оценки оставьте до 16 последних строк. Если одна окрестность за один такт даёт два разных ответа, такой переход не подходит детерминированному закону. Между тактами закон может меняться.</p>
+        <p>Экспорт сохраняет весь опыт, включая введённые строки. Кнопка открытия проверяет его повторным вычислением. Обработка идёт локально. Сервис не хранит историю запросов на диске.</p>
+        <button data-demo="fork"><i data-icon="git-fork"></i>Посмотреть пример с развилкой</button>
+      </section>
+    </section>
+  </main>
+  <footer class="wrap">ВЕЕР 1.1 · Имре Миндак · Исследовательский проект при участии ИИ</footer>
+</body>
+</html>

@@ -1,0 +1,10 @@
+*
+!Dockerfile
+!veer_mini.py
+!reproduce.py
+!test_*.py
+!veer/
+!web/
+!reports/
+**/__pycache__/
+**/*.pyc

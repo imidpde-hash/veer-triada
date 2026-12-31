@@ -1,0 +1,128 @@
+{
+  "rebuild": {
+    "ring_adder32": {
+      "luts": 107,
+      "carries": 63,
+      "formulas": 107,
+      "tables": 0,
+      "library_exact": 76,
+      "nodes": 672,
+      "distinct": 8,
+      "proof": "proved",
+      "proofs": 1,
+      "control": "fail"
+    },
+    "negator32": {
+      "luts": 43,
+      "carries": 0,
+      "formulas": 43,
+      "tables": 0,
+      "library_exact": 11,
+      "nodes": 293,
+      "distinct": 4,
+      "proof": "proved",
+      "proofs": 1,
+      "control": "fail"
+    },
+    "rotator32": {
+      "luts": 203,
+      "carries": 0,
+      "formulas": 203,
+      "tables": 0,
+      "library_exact": 171,
+      "nodes": 1093,
+      "distinct": 6,
+      "proof": "proved",
+      "proofs": 1,
+      "control": "fail"
+    },
+    "ctz32": {
+      "luts": 46,
+      "carries": 0,
+      "formulas": 46,
+      "tables": 0,
+      "library_exact": 27,
+      "nodes": 274,
+      "distinct": 13,
+      "proof": "proved",
+      "proofs": 1,
+      "control": "fail"
+    },
+    "fold32_k16": {
+      "luts": 53,
+      "carries": 31,
+      "formulas": 53,
+      "tables": 0,
+      "library_exact": 38,
+      "nodes": 342,
+      "distinct": 7,
+      "proof": "proved",
+      "proofs": 1,
+      "control": "fail"
+    },
+    "nfold32_k16": {
+      "luts": 72,
+      "carries": 30,
+      "formulas": 72,
+      "tables": 0,
+      "library_exact": 71,
+      "nodes": 300,
+      "distinct": 17,
+      "proof": "proved",
+      "proofs": 1,
+      "control": "fail"
+    },
+    "to_rns32": {
+      "luts": 179,
+      "carries": 92,
+      "formulas": 179,
+      "tables": 0,
+      "library_exact": 147,
+      "nodes": 991,
+      "distinct": 20,
+      "proof": "proved",
+      "proofs": 4,
+      "control": "fail"
+    }
+  },
+  "distinctCells": 40,
+  "exactFormula": 40,
+  "exactInLibrary": 29,
+  "maxSwarms": 6,
+  "guard": {
+    "three": {
+      "runs": 120,
+      "alarms": 0,
+      "sameTrajectory": 21,
+      "sameLaw": 120
+    },
+    "triada": {
+      "runs": 160,
+      "alarms": 160,
+      "sameTrajectory": 160,
+      "sameLaw": 160
+    }
+  },
+  "probes": {
+    "cells": 14,
+    "rowsPerCell": 16,
+    "veer-active": {
+      "runs": 42,
+      "meanQuestions": "12.38",
+      "max": 16,
+      "saved": "22.6%"
+    },
+    "veer-random": {
+      "runs": 42,
+      "meanQuestions": "14.31",
+      "max": 16,
+      "saved": "10.6%"
+    },
+    "library-random": {
+      "runs": 42,
+      "meanQuestions": "13.90",
+      "max": 16,
+      "saved": "13.1%"
+    }
+  }
+}

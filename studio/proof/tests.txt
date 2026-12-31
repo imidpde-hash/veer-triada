@@ -1,0 +1,212 @@
+Analyst / tests/test_studio.py
+test_headers (__main__.Files.test_headers) ... ok
+test_limits (__main__.Files.test_limits) ... ok
+test_static_only (__main__.Files.test_static_only) ... ok
+test_guardrails (__main__.LocalOnly.test_guardrails) ... ok
+test_cell_permutations (__main__.Model.test_cell_permutations) ... ok
+test_external_check (__main__.Model.test_external_check) ... ok
+test_invalid (__main__.Model.test_invalid) ... ok
+test_partial (__main__.Model.test_partial) ... ok
+test_real_demo (__main__.Model.test_real_demo) ... ok
+test_replay (__main__.Model.test_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.033s
+
+OK
+
+Exit 0
+
+Analyst / tests/test_cleanroom.py
+test_bad_output (__main__.Flow.test_bad_output) ... ok
+test_cases_never_source (__main__.Flow.test_cases_never_source) ... ok
+test_closed_schema (__main__.Flow.test_closed_schema) ... ok
+test_conflict (__main__.Flow.test_conflict) ... ok
+test_flow (__main__.Flow.test_flow) ... ok
+test_interlock (__main__.Flow.test_interlock) ... ok
+test_rea (__main__.Flow.test_rea) ... ok
+test_synthetic (__main__.Flow.test_synthetic) ... ok
+test_tamper (__main__.Flow.test_tamper) ... ok
+test_wide (__main__.Flow.test_wide) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.816s
+
+OK
+
+Exit 0
+
+Analyst / tests/test_exchange.py
+test_canonical (__main__.Exchange.test_canonical) ... ok
+test_empty_files (__main__.Exchange.test_empty_files) ... ok
+test_no_overwrite (__main__.Exchange.test_no_overwrite) ... ok
+test_reject_mismatch (__main__.Exchange.test_reject_mismatch) ... ok
+test_return (__main__.Exchange.test_return) ... ok
+test_strict_order (__main__.Exchange.test_strict_order) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.427s
+
+OK
+
+Exit 0
+
+Analyst / tests/test_prices.py
+test_capacity (__main__.Pricing.test_capacity) ... ok
+test_catalog (__main__.Pricing.test_catalog) ... ok
+test_edges (__main__.Pricing.test_edges) ... ok
+test_empty (__main__.Pricing.test_empty) ... ok
+test_loss (__main__.Pricing.test_loss) ... ok
+test_pilot (__main__.Pricing.test_pilot) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+
+Exit 0
+
+Analyst / tests/test_approval.py
+test_encoding_and_signature (__main__.Approval.test_encoding_and_signature) ... ok
+test_expiry_and_clock (__main__.Approval.test_expiry_and_clock) ... ok
+test_missing_ledger_and_tampered_anchor (__main__.Approval.test_missing_ledger_and_tampered_anchor) ... ok
+test_other_revision_correctly_signed (__main__.Approval.test_other_revision_correctly_signed) ... ok
+test_other_role_empty_trust (__main__.Approval.test_other_role_empty_trust) ... ok
+test_other_role_or_format (__main__.Approval.test_other_role_or_format) ... ok
+test_owner_record (__main__.Approval.test_owner_record) ... ok
+test_persistent_replay_lock (__main__.Approval.test_persistent_replay_lock) ... ok
+test_reject_hash_only_and_public_request (__main__.Approval.test_reject_hash_only_and_public_request) ... ok
+test_request_carries_no_private_identifiers (__main__.Approval.test_request_carries_no_private_identifiers) ... ok
+test_revocation_after_acceptance (__main__.Approval.test_revocation_after_acceptance) ... ok
+test_revocation_before_acceptance (__main__.Approval.test_revocation_before_acceptance) ... ok
+test_same_revision_different_case (__main__.Approval.test_same_revision_different_case) ... ok
+test_wrong_signer_and_unknown_key (__main__.Approval.test_wrong_signer_and_unknown_key) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.072s
+
+OK
+
+Exit 0
+
+Analyst / tests/test_revisions.py
+test_changed_since_preview (__main__.Revisions.test_changed_since_preview) ... ok
+test_closed_control (__main__.Revisions.test_closed_control) ... ok
+test_duplicate_order (__main__.Revisions.test_duplicate_order) ... ok
+test_format_and_overwrite (__main__.Revisions.test_format_and_overwrite) ... ok
+test_history_private_and_previous_export_unchanged (__main__.Revisions.test_history_private_and_previous_export_unchanged) ... ok
+test_independent_snapshot (__main__.Revisions.test_independent_snapshot) ... ok
+test_maximum (__main__.Revisions.test_maximum) ... ok
+test_recomputed_history (__main__.Revisions.test_recomputed_history) ... ok
+test_reference (__main__.Revisions.test_reference) ... ok
+test_same_no_write (__main__.Revisions.test_same_no_write) ... ok
+test_unknown_both (__main__.Revisions.test_unknown_both) ... ok
+test_width_conflict_and_invalid_label (__main__.Revisions.test_width_conflict_and_invalid_label) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.916s
+
+OK
+
+Exit 0
+
+Analyst / tests/test_study.py
+test_aggregate_export (__main__.Study.test_aggregate_export) ... ok
+test_conflict_blocks_every_score (__main__.Study.test_conflict_blocks_every_score) ... ok
+test_controlled_case (__main__.Study.test_controlled_case) ... ok
+test_exclude_overlap (__main__.Study.test_exclude_overlap) ... ok
+test_forecast_does_not_depend_on_control (__main__.Study.test_forecast_does_not_depend_on_control) ... ok
+test_missing_and_changed_plan (__main__.Study.test_missing_and_changed_plan) ... ok
+test_no_new_controls (__main__.Study.test_no_new_controls) ... ok
+test_no_overwrite (__main__.Study.test_no_overwrite) ... ok
+test_no_win_and_tie (__main__.Study.test_no_win_and_tie) ... ok
+test_order_invariant (__main__.Study.test_order_invariant) ... ok
+test_private_project_is_untouched (__main__.Study.test_private_project_is_untouched) ... ok
+test_replay_and_refuse_changed (__main__.Study.test_replay_and_refuse_changed) ... ok
+test_tied_baseline_and_abstention (__main__.Study.test_tied_baseline_and_abstention) ... ok
+test_wrong_width_and_bad_controls (__main__.Study.test_wrong_width_and_bad_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.113s
+
+OK
+
+Exit 0
+
+Analyst / tests/test_study_window.py
+PASSED: study UI, frozen plan, details, three exports, replay, conflict, quick check, model kept.
+
+Exit 0
+
+Analyst / tests/test_study_cli.py
+PASSED: plan, score, replay, changed control refused, files kept.
+
+Exit 0
+
+Analyst / tests/test_revision_window.py
+PASSED: revision page, preview, filter, Markdown, cancellation, new work, reopen, parent selection.
+
+Exit 0
+
+Analyst / tests/test_pricing_window.py
+PASSED: all nine offers, recalculation, invalid input, loss, text snapshot and overwrite protection
+
+Exit 0
+
+Analyst / tests/test_window.py
+PASSED: desktop, 5 pages, check, compare, replay, new model, save and reopen.
+
+Exit 0
+
+Analyst / tests/test_room_window.py
+PASSED: nine sections, synthetic case, declined confirmation, approve/build/check/export, reopen, mocked local advice.
+
+Exit 0
+
+Analyst / tests/check_curl.py
+PASSED: curl health, demo, POST learn (30/32), POST /v2/preview (2/64).
+
+Exit 0
+
+Analyst / tests/check_delivery.py --rust
+Python synthetic PASSED 3 8 combinations plus 5 invalid
+Rust synthetic PASSED 3 8 combinations plus 2 invalid
+Python synthetic PASSED 6 64 combinations plus 5 invalid
+Rust synthetic PASSED 6 64 combinations plus 2 invalid
+
+Exit 0
+
+Analyst / engine/main.py selftest
+{
+  "result": "PASSED",
+  "known": 30,
+  "total": 32,
+  "sum": 264,
+  "rust_build_reference": true,
+  "executed": "python",
+  "rea": "REA 6.8.0",
+  "clean_room": "contract and builder OK"
+}
+
+Exit 0
+
+Analyst / engine/main.py verify
+{
+  "result": "PASSED",
+  "verified_files": 1214,
+  "additional_files": 0,
+  "manifest_sha256": "1de8b2082a28417c2192872d4e3ef6fc3807f5740055311b7ba8ca1a08f3672c"
+}
+
+Exit 0
+
+Builder / test_builder.py
+PASSED: Builder rejects missing job, invalid key, respects declined pin and local revocation.
+
+Exit 0
+
+Owner / test_owner.py
+PASSED: Owner shows request, wrong key refused, no output without clear confirmation, signs only previewed bytes.
+
+Exit 0
+PASSED

@@ -1,0 +1,102 @@
+{
+  "mini": {
+    "runs": 183,
+    "meanTacts": "15.30",
+    "medianTacts": 15,
+    "minTacts": 11,
+    "maxTacts": 23,
+    "covered": 180,
+    "full": 181,
+    "observed": 183,
+    "perfect": 183,
+    "forecastHits": 93696,
+    "forecastTotal": 93696
+  },
+  "blind": {
+    "runs": 183,
+    "meanTacts": "15.30",
+    "medianTacts": 15,
+    "minTacts": 11,
+    "maxTacts": 23,
+    "covered": 180,
+    "full": 181,
+    "observed": 183,
+    "perfect": 183,
+    "forecastHits": 93696,
+    "forecastTotal": 93696
+  },
+  "differentLaws": 0,
+  "families": {
+    "xor": {
+      "total": 256,
+      "extended": 256,
+      "library11": 256,
+      "formula": 256,
+      "evolution": 244,
+      "short": 256,
+      "table": 130,
+      "majority": 99
+    },
+    "nested": {
+      "total": 256,
+      "extended": 256,
+      "library11": 256,
+      "formula": 256,
+      "evolution": 179,
+      "short": 256,
+      "table": 141,
+      "majority": 86
+    },
+    "mux": {
+      "total": 256,
+      "extended": 256,
+      "library11": 256,
+      "formula": 218,
+      "evolution": 182,
+      "short": 187,
+      "table": 118,
+      "majority": 87
+    },
+    "majority3": {
+      "total": 256,
+      "extended": 256,
+      "library11": 256,
+      "formula": 210,
+      "evolution": 193,
+      "short": 181,
+      "table": 115,
+      "majority": 99
+    },
+    "parity5": {
+      "total": 256,
+      "extended": 256,
+      "library11": 256,
+      "formula": 100,
+      "evolution": 113,
+      "short": 20,
+      "table": 119,
+      "majority": 98
+    },
+    "random": {
+      "total": 256,
+      "extended": 120,
+      "library11": 128,
+      "formula": 127,
+      "evolution": 123,
+      "short": 128,
+      "table": 127,
+      "majority": 135
+    },
+    "mixed": {
+      "total": 256,
+      "extended": 117,
+      "library11": 117,
+      "formula": 129,
+      "evolution": 135,
+      "short": 122,
+      "table": 121,
+      "majority": 93
+    }
+  },
+  "splits": 224
+}

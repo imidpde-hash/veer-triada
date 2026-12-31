@@ -1,0 +1,22 @@
+{
+  "range": {
+    "total": 1440,
+    "alarms": 1319,
+    "trajectories": 1328,
+    "wrongScore": 121,
+    "lawChanges": 2,
+    "effectiveChanges": 2,
+    "futureWorse": 2,
+    "futureBetter": 0
+  },
+  "triada": {
+    "total": 1440,
+    "alarms": 1440,
+    "trajectories": 1440,
+    "wrongScore": 0,
+    "lawChanges": 0,
+    "effectiveChanges": 0,
+    "futureWorse": 0,
+    "futureBetter": 0
+  }
+}

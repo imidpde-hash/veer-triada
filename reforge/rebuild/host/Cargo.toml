@@ -1,0 +1,6 @@
+[package]
+name = "reforge-host"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Plain values, line protocol and Triada-guarded arithmetic for programs rebuilt by Reforge"

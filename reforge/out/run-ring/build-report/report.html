@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Reforge report</title><style>body{font:15px/1.5 system-ui;margin:2rem auto;max-width:980px;padding:0 1rem;color:#17202a}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd2d9;padding:4px 8px;text-align:left}
+svg{width:100%;height:auto}text{font:11px system-ui}input{width:6rem}.wrap{overflow-x:auto}</style>
+<h1>Reforge: build</h1><svg viewBox="0 0 970 80" role="img" aria-label="Pipeline stages"><rect x="5" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="55" y="44" text-anchor="middle">Intake</text><path d="M105 40h20" stroke="#345"/><rect x="125" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="175" y="44" text-anchor="middle">Analyse</text><path d="M225 40h20" stroke="#345"/><rect x="245" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="295" y="44" text-anchor="middle">Spec</text><path d="M345 40h20" stroke="#345"/><rect x="365" y="20" width="100" height="40" rx="6" fill="#fde8e8" stroke="#345"/><text x="415" y="44" text-anchor="middle">Leak check</text><path d="M465 40h20" stroke="#345"/><rect x="485" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="535" y="44" text-anchor="middle">Design</text><path d="M585 40h20" stroke="#345"/><rect x="605" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="655" y="44" text-anchor="middle">Build</text><path d="M705 40h20" stroke="#345"/><rect x="725" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="775" y="44" text-anchor="middle">Oracle</text><path d="M825 40h20" stroke="#345"/><rect x="845" y="20" width="100" height="40" rx="6" fill="#e8f0fe" stroke="#345"/><text x="895" y="44" text-anchor="middle">Release</text></svg>
+<h2>Triada check (needs <code>serve</code>)</h2>
+<form id="f">a <input name="a" value="248"> b <input name="b" value="16">
+channel <input name="channel" value="1"> wrong residue <input name="value" value="9"> <button>Check</button></form>
+<pre id="out"></pre><h2>Module graph</h2><p>No imports between Python files found.</p>
+<h2>Molecules</h2><div class="wrap"><table><tr><th>File</th><th>Language</th><th>Bytes</th><th>Functions</th><th>Classes</th></tr><tr><td>design.md</td><td>text</td><td>9008</td><td>0</td><td>0</td></tr><tr><td>ring_new.py</td><td>python</td><td>5530</td><td>13</td><td>3</td></tr><tr><td>spec.json</td><td>other</td><td>29173</td><td>0</td><td>0</td></tr><tr><td>test_ring_new.py</td><td>python</td><td>21212</td><td>50</td><td>7</td></tr></table></div>
+
+<h2>Not opened</h2><ul><li>none</li></ul>
+<script>document.getElementById("f").onsubmit=async e=>{e.preventDefault();const o=document.getElementById("out");
+try{const r=await fetch("/api/check?"+new URLSearchParams(new FormData(e.target)));o.textContent=JSON.stringify(await r.json(),null,2)}
+catch(x){o.textContent="Start the local server first: python -m reforge serve <out folder>"}}</script></html>

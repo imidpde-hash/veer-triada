@@ -1,0 +1,22 @@
+{
+  "U07": {
+    "formula": "a",
+    "fits_observations": true,
+    "confirmed": true,
+    "observed_cases": 8,
+    "possible_cases": 8,
+    "unknown_cases": [],
+    "rust_and_python_identical": true,
+    "rust_not_run": null
+  },
+  "U18": {
+    "formula": "(a AND b)",
+    "fits_observations": true,
+    "confirmed": true,
+    "observed_cases": 16,
+    "possible_cases": 16,
+    "unknown_cases": [],
+    "rust_and_python_identical": true,
+    "rust_not_run": null
+  }
+}

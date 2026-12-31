@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 858" width="680" height="858" role="img" aria-label="Where this can lead" font-family="'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif">
+<title>Where this can lead</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606D"/></marker></defs>
+<rect width="680" height="858" rx="14" fill="#FFFFFF" stroke="#C9D1D9"/>
+<text x="28" y="44" font-size="24" fill="#17212B" font-weight="700" text-anchor="start">Where this can lead</text>
+<text x="28" y="72" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">Solid: exists or is the next step. Dashed: a goal that still has</text>
+<text x="28" y="94" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">to be earned by measurement.</text>
+<text x="126" y="138" font-size="16" fill="#17212B" font-weight="700" text-anchor="middle">Today</text>
+<text x="337" y="138" font-size="16" fill="#17212B" font-weight="700" text-anchor="middle">Next step</text>
+<text x="548" y="138" font-size="16" fill="#17212B" font-weight="700" text-anchor="middle">Fully deployed</text>
+<text x="28" y="170" font-size="17" fill="#0E8A6D" font-weight="700" text-anchor="start">VEER</text>
+<rect x="28" y="180" width="202" height="128" rx="10" fill="#E3F3EE" stroke="#0E8A6D" stroke-width="1.5"/>
+<text x="40" y="205" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">Learns rules of five</text>
+<text x="40" y="224" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">inputs, repeats bit for</text>
+<text x="40" y="243" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">bit on 3 PCs, runs in</text>
+<text x="40" y="262" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">Rust and Python</text>
+<rect x="239" y="180" width="202" height="128" rx="10" fill="#FFFFFF" stroke="#0E8A6D" stroke-width="1.5"/>
+<text x="251" y="205" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">More inputs by</text>
+<text x="251" y="224" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">splitting a problem</text>
+<text x="251" y="243" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">into parts; a second</text>
+<text x="251" y="262" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">real sensor data set</text>
+<path d="M230 244 L238 244" fill="none" stroke="#52606D" stroke-width="2"/>
+<rect x="450" y="180" width="202" height="128" rx="10" fill="#FFFFFF" stroke="#0E8A6D" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="462" y="205" font-size="14.5" fill="#52606D" font-weight="400" text-anchor="start">Small readable rules</text>
+<text x="462" y="224" font-size="14.5" fill="#52606D" font-weight="400" text-anchor="start">that learn next to the</text>
+<text x="462" y="243" font-size="14.5" fill="#52606D" font-weight="400" text-anchor="start">sensor, without a cloud</text>
+<path d="M441 244 L449 244" fill="none" stroke="#52606D" stroke-width="2"/>
+<text x="28" y="342" font-size="17" fill="#3F51C7" font-weight="700" text-anchor="start">Triada</text>
+<rect x="28" y="352" width="202" height="128" rx="10" fill="#E8EAF9" stroke="#3F51C7" stroke-width="1.5"/>
+<text x="40" y="377" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">Proven blocks, a core</text>
+<text x="40" y="396" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">that is routed for a</text>
+<text x="40" y="415" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">real FPGA family, sums</text>
+<text x="40" y="434" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">checked on 2 PCs</text>
+<rect x="239" y="352" width="202" height="128" rx="10" fill="#FFFFFF" stroke="#3F51C7" stroke-width="1.5"/>
+<text x="251" y="377" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">Measure a real board:</text>
+<text x="251" y="396" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">clock, energy, faults;</text>
+<text x="251" y="415" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">compare with plain</text>
+<text x="251" y="434" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">duplication</text>
+<path d="M230 416 L238 416" fill="none" stroke="#52606D" stroke-width="2"/>
+<rect x="450" y="352" width="202" height="128" rx="10" fill="#FFFFFF" stroke="#3F51C7" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="462" y="377" font-size="14.5" fill="#52606D" font-weight="400" text-anchor="start">A calculating block</text>
+<text x="462" y="396" font-size="14.5" fill="#52606D" font-weight="400" text-anchor="start">that notices its own</text>
+<text x="462" y="415" font-size="14.5" fill="#52606D" font-weight="400" text-anchor="start">faults in machines and</text>
+<text x="462" y="434" font-size="14.5" fill="#52606D" font-weight="400" text-anchor="start">vehicles</text>
+<path d="M441 416 L449 416" fill="none" stroke="#52606D" stroke-width="2"/>
+<text x="28" y="514" font-size="17" fill="#B8621B" font-weight="700" text-anchor="start">Reforge</text>
+<rect x="28" y="524" width="202" height="128" rx="10" fill="#F8EBE0" stroke="#B8621B" stroke-width="1.5"/>
+<text x="40" y="549" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">Three finished</text>
+<text x="40" y="568" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">clean-room runs, 47</text>
+<text x="40" y="587" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">tests, Rust rebuild</text>
+<text x="40" y="606" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">with guarded sums</text>
+<rect x="239" y="524" width="202" height="128" rx="10" fill="#FFFFFF" stroke="#B8621B" stroke-width="1.5"/>
+<text x="251" y="549" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">One outside customer</text>
+<text x="251" y="568" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">program; more source</text>
+<text x="251" y="587" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">languages; an outside</text>
+<text x="251" y="606" font-size="14.5" fill="#17212B" font-weight="400" text-anchor="start">review</text>
+<path d="M230 588 L238 588" fill="none" stroke="#52606D" stroke-width="2"/>
+<rect x="450" y="524" width="202" height="128" rx="10" fill="#FFFFFF" stroke="#B8621B" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="462" y="549" font-size="14.5" fill="#52606D" font-weight="400" text-anchor="start">Old software returned</text>
+<text x="462" y="568" font-size="14.5" fill="#52606D" font-weight="400" text-anchor="start">as a specification, new</text>
+<text x="462" y="587" font-size="14.5" fill="#52606D" font-weight="400" text-anchor="start">code and evidence</text>
+<path d="M441 588 L449 588" fill="none" stroke="#52606D" stroke-width="2"/>
+<path d="M533 656 L533 672" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#a)"/>
+<rect x="28" y="676" width="624" height="86" rx="10" fill="#17212B"/>
+<text x="48" y="708" font-size="18" fill="#FFFFFF" font-weight="700" text-anchor="start">Together: devices that learn, explain and check themselves</text>
+<text x="48" y="732" font-size="15" fill="#D5DCE3" font-weight="400" text-anchor="start">The rule can be read, every step can be replayed, and a damaged</text>
+<text x="48" y="751" font-size="15" fill="#D5DCE3" font-weight="400" text-anchor="start">calculation stops instead of deciding.</text>
+<text x="28" y="790" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">Each step to the right needs its own evidence. If a board shows no gain</text>
+<text x="28" y="810" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">over duplication, the hardware lane ends there and the software lanes go</text>
+<text x="28" y="830" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">on.</text>
+</svg>

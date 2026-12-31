@@ -1,0 +1,6228 @@
+{
+ "goal": "Rebuild 36 independent calculations as one program. Each unit takes plain values and gives one answer, or refuses. Every answer has to be equal to the described one, real numbers bit for bit.",
+ "interface": [
+  {
+   "name": "U01",
+   "title": "Bring a number into an n-bit word",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "word width in bits; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 100",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "one_zero",
+     "meaning": "true: the all-ones result is replaced by 0; false: it is kept",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "x",
+     "meaning": "any whole number",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 2535301200456458802993406410752",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 to 2^n - 1"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "No whole-number sum, difference or product of the inputs is needed."
+  },
+  {
+   "name": "U02",
+   "title": "Sum of two words with end-around carry",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "word width in bits; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 100",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "one_zero",
+     "meaning": "true: the all-ones result is replaced by 0; false: it is kept",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "a",
+     "meaning": "a word; only its lowest n bits count",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 2535301200456458802993406410752",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "b",
+     "meaning": "a second word; only its lowest n bits count",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 2535301200456458802993406410752",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 to 2^n - 1"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "Yes: one sum, and one more sum of 1 (or a difference) when the carry is brought back."
+  },
+  {
+   "name": "U03",
+   "title": "Opposite of a word",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "word width in bits; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 100",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "one_zero",
+     "meaning": "true: the all-ones result is replaced by 0; false: it is kept",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "a",
+     "meaning": "a word; only its lowest n bits count",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 2535301200456458802993406410752",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 to 2^n - 1"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "Yes: one difference (it can also be done by flipping bits)."
+  },
+  {
+   "name": "U04",
+   "title": "Difference of two words with end-around carry",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "word width in bits; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 100",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "one_zero",
+     "meaning": "true: the all-ones result is replaced by 0; false: it is kept",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "a",
+     "meaning": "a word; only its lowest n bits count",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 2535301200456458802993406410752",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "b",
+     "meaning": "a second word; only its lowest n bits count",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 2535301200456458802993406410752",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 to 2^n - 1"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "Yes: as in U02 and U03."
+  },
+  {
+   "name": "U05",
+   "title": "Rotate a word towards the higher places",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "word width in bits; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 100",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "one_zero",
+     "meaning": "true: the all-ones result is replaced by 0; false: it is kept",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "a",
+     "meaning": "a word; only its lowest n bits count",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 2535301200456458802993406410752",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "k",
+     "meaning": "number of places; any whole number, negative rotates the other way",
+     "type": "whole number",
+     "supported_range": "-9223372036854775808 to 18446744073709551615",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 to 2^n - 1"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "No whole-number sum, difference or product of the inputs is needed."
+  },
+  {
+   "name": "U06",
+   "title": "Count of zero bits at the low end",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "word width in bits; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 100",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "one_zero",
+     "meaning": "true: the all-ones result is replaced by 0; false: it is kept",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "a",
+     "meaning": "a word; only its lowest n bits count",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 2535301200456458802993406410752",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 to n"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "No whole-number sum, difference or product of the inputs is needed."
+  },
+  {
+   "name": "U07",
+   "title": "Is the top bit of the word set",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "word width in bits; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 100",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "one_zero",
+     "meaning": "true: the all-ones result is replaced by 0; false: it is kept",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "a",
+     "meaning": "a word; only its lowest n bits count",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 2535301200456458802993406410752",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "true or false"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "No whole-number sum, difference or product of the inputs is needed."
+  },
+  {
+   "name": "U08",
+   "title": "Write a signed number as a word",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "word width in bits; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 100",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "one_zero",
+     "meaning": "true: the all-ones result is replaced by 0; false: it is kept",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "v",
+     "meaning": "a signed whole number",
+     "type": "whole number",
+     "supported_range": "-1267650600228229401496703205376 to 1267650600228229401496703205376",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 to 2^n - 1"
+   ],
+   "refuses_when": [
+    "n is less than 2",
+    "v is greater than 2^(n-1) - 1",
+    "v is less than -(2^(n-1) - 1)"
+   ],
+   "guarded_arithmetic": "Yes: one difference for negative v."
+  },
+  {
+   "name": "U09",
+   "title": "Read a word as a signed number",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "word width in bits; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 100",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "one_zero",
+     "meaning": "true: the all-ones result is replaced by 0; false: it is kept",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "a",
+     "meaning": "a word; only its lowest n bits count",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 2535301200456458802993406410752",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from -(2^(n-1) - 1) to 2^(n-1) - 1"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "Yes: one difference when the top bit is set."
+  },
+  {
+   "name": "U10",
+   "title": "Remainder of a word by 2^n - 1",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "word width in bits; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 100",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "one_zero",
+     "meaning": "true: the all-ones result is replaced by 0; false: it is kept",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "a",
+     "meaning": "a word; only its lowest n bits count",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 2535301200456458802993406410752",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 to 2^n - 2"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "No whole-number sum, difference or product of the inputs is needed."
+  },
+  {
+   "name": "U11",
+   "title": "Remainder by 2^k - 1",
+   "inputs": [
+    {
+     "name": "x",
+     "meaning": "number to reduce; must be 0 or more",
+     "type": "whole number",
+     "supported_range": "-2 to 85070591730234615865843651857942052864",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "k",
+     "meaning": "size; must be 1 or more",
+     "type": "whole number",
+     "supported_range": "-1 to 126",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 to 2^k - 2, always 0 for k = 1"
+   ],
+   "refuses_when": [
+    "k is less than 1, or x is negative"
+   ],
+   "guarded_arithmetic": "Yes: sums, if the remainder is built by adding pieces of k bits."
+  },
+  {
+   "name": "U12",
+   "title": "Remainder by 2^k + 1",
+   "inputs": [
+    {
+     "name": "x",
+     "meaning": "number to reduce; must be 0 or more",
+     "type": "whole number",
+     "supported_range": "-2 to 85070591730234615865843651857942052864",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "k",
+     "meaning": "size; must be 1 or more",
+     "type": "whole number",
+     "supported_range": "-1 to 126",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 to 2^k"
+   ],
+   "refuses_when": [
+    "k is less than 1, or x is negative"
+   ],
+   "guarded_arithmetic": "Yes: sums and differences, if the remainder is built from pieces of k bits with changing sign (partial results can be negative)."
+  },
+  {
+   "name": "U13",
+   "title": "Split a number into channel remainders",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "channel width; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 42",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "extra",
+     "meaning": "true: four channels, false: three channels",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "x",
+     "meaning": "the number; from 0 to M - 1",
+     "type": "whole number",
+     "supported_range": "-2 to 85070591730234615865843651857942052864",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "list of 3 or 4 whole numbers"
+   ],
+   "refuses_when": [
+    "n is less than 2",
+    "x is negative",
+    "x is M or more"
+   ],
+   "guarded_arithmetic": "Yes: the products that form M, where they fit."
+  },
+  {
+   "name": "U14",
+   "title": "Rebuild a number from channel remainders",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "channel width; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 42",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "extra",
+     "meaning": "true: four channels, false: three channels",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "x",
+     "meaning": "remainders, one per channel, any length, any whole numbers",
+     "type": "list of whole numbers",
+     "supported_range": "-9223372036854775808 to 18446744073709551615 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 to M - 1"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "Yes: products and sums of the reconstruction, where they fit."
+  },
+  {
+   "name": "U15",
+   "title": "Channel-wise sum",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "channel width; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 42",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "extra",
+     "meaning": "true: four channels, false: three channels",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "x",
+     "meaning": "remainders, one per channel, any length, any whole numbers",
+     "type": "list of whole numbers",
+     "supported_range": "-9223372036854775808 to 18446744073709551615 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "y",
+     "meaning": "same as x",
+     "type": "list of whole numbers",
+     "supported_range": "-9223372036854775808 to 18446744073709551615 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "list of whole numbers"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "Yes: one sum per channel."
+  },
+  {
+   "name": "U16",
+   "title": "Channel-wise difference",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "channel width; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 42",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "extra",
+     "meaning": "true: four channels, false: three channels",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "x",
+     "meaning": "remainders, one per channel, any length, any whole numbers",
+     "type": "list of whole numbers",
+     "supported_range": "-9223372036854775808 to 18446744073709551615 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "y",
+     "meaning": "same as x",
+     "type": "list of whole numbers",
+     "supported_range": "-9223372036854775808 to 18446744073709551615 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "list of whole numbers"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "Yes: one difference per channel."
+  },
+  {
+   "name": "U17",
+   "title": "Channel-wise product",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "channel width; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 42",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "extra",
+     "meaning": "true: four channels, false: three channels",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "x",
+     "meaning": "remainders, one per channel, any length, any whole numbers",
+     "type": "list of whole numbers",
+     "supported_range": "-9223372036854775808 to 18446744073709551615 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "y",
+     "meaning": "same as x",
+     "type": "list of whole numbers",
+     "supported_range": "-9223372036854775808 to 18446744073709551615 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "list of whole numbers"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "Yes: one product per channel. Two raw entries can have a product beyond 127 bits, so reduce each entry modulo mi first; this does not change the answer."
+  },
+  {
+   "name": "U18",
+   "title": "Do the four channels describe one legal number",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "channel width; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "1 to 42",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "extra",
+     "meaning": "true: four channels, false: three channels",
+     "type": "true or false",
+     "supported_range": "both"
+    },
+    {
+     "name": "x",
+     "meaning": "remainders, one per channel, any length, any whole numbers",
+     "type": "list of whole numbers",
+     "supported_range": "-9223372036854775808 to 18446744073709551615 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "true or false"
+   ],
+   "refuses_when": [
+    "n is less than 2",
+    "extra is false (whatever x is)"
+   ],
+   "guarded_arithmetic": "Yes: products and sums of the reconstruction, where they fit."
+  },
+  {
+   "name": "U19",
+   "title": "Size of the fourth channel",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "channel width; must be 2 or more",
+     "type": "whole number",
+     "supported_range": "-1 to 124",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "extra",
+     "meaning": "true: four channels, false: three channels",
+     "type": "true or false",
+     "supported_range": "both"
+    }
+   ],
+   "outputs": [
+    "whole number"
+   ],
+   "refuses_when": [
+    "n is less than 2"
+   ],
+   "guarded_arithmetic": "Yes: 2^k - 1 is one difference."
+  },
+  {
+   "name": "U20",
+   "title": "All primes up to a bound",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "the bound, inclusive",
+     "type": "whole number",
+     "supported_range": "-3 to 10000",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "list of whole numbers, ascending"
+   ],
+   "refuses_when": [],
+   "guarded_arithmetic": "Yes: index sums and squares."
+  },
+  {
+   "name": "U21",
+   "title": "Different prime factors",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "any whole number",
+     "type": "whole number",
+     "supported_range": "-5 to 68719476736",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "list of whole numbers, ascending, without repeats"
+   ],
+   "refuses_when": [],
+   "guarded_arithmetic": "Yes: squares of trial divisors."
+  },
+  {
+   "name": "U22",
+   "title": "Order of two",
+   "inputs": [
+    {
+     "name": "p",
+     "meaning": "an odd number of 3 or more, prime or not",
+     "type": "whole number",
+     "supported_range": "-5 to 68719476736",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 1 to p - 1"
+   ],
+   "refuses_when": [
+    "p is less than 3",
+    "p is even"
+   ],
+   "guarded_arithmetic": "Yes: products inside the modular powers, where they fit."
+  },
+  {
+   "name": "U23",
+   "title": "Remainder of a chosen kind",
+   "inputs": [
+    {
+     "name": "x",
+     "meaning": "number to reduce; must be 0 or more",
+     "type": "whole number",
+     "supported_range": "-2 to 85070591730234615865843651857942052864",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "key",
+     "meaning": "list of exactly two entries: a text, then the size k (whole number, 1 or more)",
+     "type": "list: text, whole number",
+     "supported_range": "-1 to 126 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number"
+   ],
+   "refuses_when": [
+    "k is less than 1, or x is negative"
+   ],
+   "guarded_arithmetic": "Yes: as in U11 and U12."
+  },
+  {
+   "name": "U24",
+   "title": "Covered primes that divide a number",
+   "inputs": [
+    {
+     "name": "K",
+     "meaning": "largest order the test covers",
+     "type": "whole number",
+     "supported_range": "-1 to 64",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "L",
+     "meaning": "largest prime candidate, inclusive",
+     "type": "whole number",
+     "supported_range": "-2 to 3000",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "N",
+     "meaning": "the number to test",
+     "type": "whole number",
+     "supported_range": "-2 to 85070591730234615865843651857942052864",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "list of whole numbers, ascending"
+   ],
+   "refuses_when": [
+    "N is negative, K is 1 or more and L is 3 or more (all three together)"
+   ],
+   "guarded_arithmetic": "Yes: as in U20 to U22."
+  },
+  {
+   "name": "U25",
+   "title": "Smallest covered prime that divides a number",
+   "inputs": [
+    {
+     "name": "K",
+     "meaning": "largest order the test covers",
+     "type": "whole number",
+     "supported_range": "-1 to 64",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "L",
+     "meaning": "largest prime candidate, inclusive",
+     "type": "whole number",
+     "supported_range": "-2 to 3000",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "N",
+     "meaning": "the number to test",
+     "type": "whole number",
+     "supported_range": "-2 to 85070591730234615865843651857942052864",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number, or null if there is none"
+   ],
+   "refuses_when": [
+    "N is negative, K is 1 or more and L is 3 or more (all three together)"
+   ],
+   "guarded_arithmetic": "Yes: as in U24."
+  },
+  {
+   "name": "U26",
+   "title": "Smallest prime divisor that is certain",
+   "inputs": [
+    {
+     "name": "K",
+     "meaning": "largest order the test covers",
+     "type": "whole number",
+     "supported_range": "-1 to 64",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "L",
+     "meaning": "largest prime candidate, inclusive",
+     "type": "whole number",
+     "supported_range": "-2 to 3000",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "N",
+     "meaning": "the number to test",
+     "type": "whole number",
+     "supported_range": "-2 to 85070591730234615865843651857942052864",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number, or null if there is none"
+   ],
+   "refuses_when": [
+    "N is negative, K is 1 or more and L is 3 or more (all three together)"
+   ],
+   "guarded_arithmetic": "Yes: as in U24."
+  },
+  {
+   "name": "U27",
+   "title": "Duration of a beat",
+   "inputs": [
+    {
+     "name": "label",
+     "meaning": "a text without any influence",
+     "type": "text",
+     "supported_range": "any text"
+    },
+    {
+     "name": "s",
+     "meaning": "duration of one bit",
+     "type": "real number (64-bit binary floating point)",
+     "supported_range": "0.0 to 1000000.0",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "p",
+     "meaning": "bits per beat",
+     "type": "whole number",
+     "supported_range": "-9223372036854775808 to 18446744073709551615",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "q",
+     "meaning": "beats per step",
+     "type": "whole number",
+     "supported_range": "-9223372036854775808 to 18446744073709551615",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "real number (64-bit binary floating point)"
+   ],
+   "refuses_when": [],
+   "guarded_arithmetic": "No whole-number sum, difference or product of the inputs is needed."
+  },
+  {
+   "name": "U28",
+   "title": "Duration of a step",
+   "inputs": [
+    {
+     "name": "label",
+     "meaning": "a text without any influence",
+     "type": "text",
+     "supported_range": "any text"
+    },
+    {
+     "name": "s",
+     "meaning": "duration of one bit",
+     "type": "real number (64-bit binary floating point)",
+     "supported_range": "0.0 to 1000000.0",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "p",
+     "meaning": "bits per beat",
+     "type": "whole number",
+     "supported_range": "-9223372036854775808 to 18446744073709551615",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "q",
+     "meaning": "beats per step",
+     "type": "whole number",
+     "supported_range": "-9223372036854775808 to 18446744073709551615",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "real number (64-bit binary floating point)"
+   ],
+   "refuses_when": [],
+   "guarded_arithmetic": "No whole-number sum, difference or product of the inputs is needed."
+  },
+  {
+   "name": "U29",
+   "title": "Duration of a number of steps",
+   "inputs": [
+    {
+     "name": "label",
+     "meaning": "a text without any influence",
+     "type": "text",
+     "supported_range": "any text"
+    },
+    {
+     "name": "s",
+     "meaning": "duration of one bit",
+     "type": "real number (64-bit binary floating point)",
+     "supported_range": "0.0 to 1000000.0",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "p",
+     "meaning": "bits per beat",
+     "type": "whole number",
+     "supported_range": "-9223372036854775808 to 18446744073709551615",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "q",
+     "meaning": "beats per step",
+     "type": "whole number",
+     "supported_range": "-9223372036854775808 to 18446744073709551615",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "c",
+     "meaning": "number of steps",
+     "type": "whole number",
+     "supported_range": "-9223372036854775808 to 18446744073709551615",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "real number (64-bit binary floating point)"
+   ],
+   "refuses_when": [],
+   "guarded_arithmetic": "No whole-number sum, difference or product of the inputs is needed."
+  },
+  {
+   "name": "U30",
+   "title": "Time budget of one checked answer",
+   "inputs": [
+    {
+     "name": "s",
+     "meaning": "duration of one bit",
+     "type": "real number (64-bit binary floating point)",
+     "supported_range": "0.0 to 1000000.0",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "w",
+     "meaning": "word size in bits",
+     "type": "whole number",
+     "supported_range": "-9223372036854775808 to 18446744073709551615",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "e",
+     "meaning": "number of phases; not 0",
+     "type": "whole number",
+     "supported_range": "-9223372036854775808 to 18446744073709551615",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "record with the five real numbers sync, execute, vote, verify, total"
+   ],
+   "refuses_when": [
+    "e is 0"
+   ],
+   "guarded_arithmetic": "Yes: w + 1 is a whole-number sum, made exactly before the conversion to a real number. For the largest w it needs 65 bits."
+  },
+  {
+   "name": "U31",
+   "title": "Table lookup on bit planes",
+   "inputs": [
+    {
+     "name": "m",
+     "meaning": "mask of the active positions",
+     "type": "whole number",
+     "supported_range": "-1267650600228229401496703205376 to 1267650600228229401496703205376",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "t",
+     "meaning": "table; its lowest 16 bits are the entries 0 to 15",
+     "type": "whole number",
+     "supported_range": "-70000 to 131072",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "s0",
+     "meaning": "a bit plane; bit v belongs to position v; it has weight 1 in the table index",
+     "type": "whole number",
+     "supported_range": "-1267650600228229401496703205376 to 1267650600228229401496703205376",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "s1",
+     "meaning": "a bit plane; bit v belongs to position v; it has weight 2 in the table index",
+     "type": "whole number",
+     "supported_range": "-1267650600228229401496703205376 to 1267650600228229401496703205376",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "s2",
+     "meaning": "a bit plane; bit v belongs to position v; it has weight 4 in the table index",
+     "type": "whole number",
+     "supported_range": "-1267650600228229401496703205376 to 1267650600228229401496703205376",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "s3",
+     "meaning": "a bit plane; bit v belongs to position v; it has weight 8 in the table index",
+     "type": "whole number",
+     "supported_range": "-1267650600228229401496703205376 to 1267650600228229401496703205376",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number"
+   ],
+   "refuses_when": [],
+   "guarded_arithmetic": "No whole-number sum, difference or product is needed: these are bit operations."
+  },
+  {
+   "name": "U32",
+   "title": "Turn a list of numbers into bit planes",
+   "inputs": [
+    {
+     "name": "values",
+     "meaning": "the numbers",
+     "type": "list of whole numbers",
+     "supported_range": "-1 to 1099511627776 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "width",
+     "meaning": "bits per number",
+     "type": "whole number",
+     "supported_range": "-1 to 64",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "list of width whole numbers"
+   ],
+   "refuses_when": [
+    "any value is negative",
+    "any value is 2^width or more",
+    "values is not empty and width is negative",
+    "values is empty and width is 1 or more"
+   ],
+   "guarded_arithmetic": "No whole-number sum, difference or product of the inputs is needed."
+  },
+  {
+   "name": "U33",
+   "title": "Turn bit planes back into a list of numbers",
+   "inputs": [
+    {
+     "name": "planes",
+     "meaning": "the bit planes, lowest bit first; each 0 or more",
+     "type": "list of whole numbers",
+     "supported_range": "0 to 1267650600228229401496703205376 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "count",
+     "meaning": "how many numbers to read",
+     "type": "whole number",
+     "supported_range": "-1 to 64",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "list of count whole numbers"
+   ],
+   "refuses_when": [
+    "planes is not empty and count is negative"
+   ],
+   "guarded_arithmetic": "No whole-number sum, difference or product of the inputs is needed."
+  },
+  {
+   "name": "U34",
+   "title": "Zero bits at the low end, up to a limit",
+   "inputs": [
+    {
+     "name": "a",
+     "meaning": "any whole number",
+     "type": "whole number",
+     "supported_range": "-18446744073709551616 to 1267650600228229401496703205376",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "n",
+     "meaning": "the limit",
+     "type": "whole number",
+     "supported_range": "-2 to 130",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number from 0 up to n"
+   ],
+   "refuses_when": [],
+   "guarded_arithmetic": "No whole-number sum, difference or product of the inputs is needed."
+  },
+  {
+   "name": "U35",
+   "title": "Largest proper divisor by trial",
+   "inputs": [
+    {
+     "name": "n",
+     "meaning": "the number",
+     "type": "whole number",
+     "supported_range": "-5 to 18446744073709551615",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    },
+    {
+     "name": "divisors",
+     "meaning": "candidates, used in the given order; any whole numbers",
+     "type": "list of whole numbers",
+     "supported_range": "-3 to 4294967296 for every whole number in the list",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "whole number"
+   ],
+   "refuses_when": [
+    "a candidate 0 is reached while n is 0 or more"
+   ],
+   "guarded_arithmetic": "Yes: the square of each candidate."
+  },
+  {
+   "name": "U36",
+   "title": "Table of smallest prime factors",
+   "inputs": [
+    {
+     "name": "limit",
+     "meaning": "last index of the table; 0 or more",
+     "type": "whole number",
+     "supported_range": "-3 to 3000",
+     "range_note": "The rebuild must answer correctly on this whole range, including the refusals in it."
+    }
+   ],
+   "outputs": [
+    "list of limit + 1 whole numbers"
+   ],
+   "refuses_when": [
+    "limit is negative"
+   ],
+   "guarded_arithmetic": "Yes: index sums and squares."
+  }
+ ],
+ "functions": [
+  "U01 to U10: arithmetic on n-bit words where the carry out of the top place comes back in at the lowest place",
+  "U11, U12, U23: remainders by numbers next to a power of two",
+  "U13 to U19: numbers held as remainders in three or four channels",
+  "U20 to U22: primes, prime factors, order of two",
+  "U24 to U26: prime divisors of a number among the covered primes",
+  "U27 to U30: durations in real numbers",
+  "U31 to U33: bit planes",
+  "U34 to U36: simple reference calculations"
+ ],
+ "behaviour": {
+  "common": {
+   "answers": "A call gives either one value or a refusal. The kind of refusal is not told apart. Every call is independent; nothing is remembered.",
+   "modulo": "x modulo m with m above 0 always means the number from 0 to m - 1 that differs from x by a multiple of m, also for negative x.",
+   "whole and real numbers": "Whole-number answers are written without a decimal point, real answers always as real numbers: 1 and 1.0 and true are three different answers, and 0.0 and -0.0 differ too. Real inputs are always given as real numbers. A whole number is converted to the nearest 64-bit real number, ties to even. Every real operation is rounded to nearest, ties to even; no fused or wider operations.",
+   "channels": "For channel width n of 2 or more: m1 = 2^n - 1, m2 = 2^n, m3 = 2^n + 1, m4 = 2^k - 1 with k = n + 1 for even n and k = n + 2 for odd n. No two of them have a common factor. M = m1 * m2 * m3. For the supported widths M stays below 2^126, but the product of all four does not fit in 128 bits for large n.",
+   "covered primes": "For K and L: take every odd prime p from 3 to L, both included. Let t be the smallest number of 1 or more with 2^t leaving remainder 1 modulo p; let g = t / 2 if t is even, and g = t if t is odd. p is covered if g is at most K. 2 is never covered. The certain primes are the covered primes that are smaller than the smallest uncovered odd prime up to L; if every odd prime up to L is covered, all of them are certain. K below 1 or L below 3 means that nothing is covered and nothing is certain."
+  },
+  "units": {
+   "U01": "The answer is x modulo 2^n (always 0 or more, also for negative x). Only if one_zero is true and that value equals 2^n - 1, the answer is 0 instead.",
+   "U02": "Let A = a modulo 2^n, B = b modulo 2^n, S = A + B. If S is greater than 2^n - 1, replace S by S - 2^n + 1; the result is then at most 2^n - 1. Then apply the U01 rule: with one_zero true, 2^n - 1 becomes 0. Note that a sum that is exactly 2^n - 1 has no carry and is 2^n - 1 (or 0 with one_zero). With one_zero false, A = 2^n - 1 and B = 0 gives 2^n - 1, while A = 2^n - 1 and B = 1 gives 1.",
+   "U03": "The answer is (2^n - 1) - (a modulo 2^n), that is, all n bits flipped; then the U01 rule: with one_zero true, 2^n - 1 becomes 0. So the opposite of 0 is 0 with one_zero true and 2^n - 1 with one_zero false.",
+   "U04": "First find the opposite of b exactly as U03 does with the same n and one_zero; then combine a with it exactly as U02 does with the same n and one_zero. With one_zero false, equal words give 2^n - 1, not 0; with one_zero true they give 0.",
+   "U05": "Let t = k modulo n, taken from 0 to n - 1 also for negative k, and A = a modulo 2^n. The bit at place i of A moves to place (i + t) modulo n. Then the U01 rule: with one_zero true, 2^n - 1 becomes 0.",
+   "U06": "Let A = a modulo 2^n. If A is 0 the answer is n; otherwise it is the largest t such that 2^t divides A. one_zero has no influence.",
+   "U07": "Three facts were noted for each input. Fact a: the bit at place n - 1 of the input is set, that is, (a divided by 2^(n-1), rounded down) is odd; negative numbers count as endless two's complement. Fact b: a lies outside 0 to 2^n - 1. Fact c: one_zero is true. Rule, confirmed on all 8 combinations of these facts: the answer is true exactly when fact a holds; facts b and c have no influence. The all-ones word counts as having its top bit set, whatever one_zero is.",
+   "U08": "With H = 2^(n-1) - 1, v must lie from -H to H, both included. For v of 0 or more the answer is v. For negative v it is (2^n - 1) - |v|. one_zero has no influence, since neither branch can give 2^n - 1.",
+   "U09": "Let A = a modulo 2^n. If A is less than 2^(n-1) the answer is A. Otherwise it is minus ((2^n - 1) - A). The all-ones word gives 0. one_zero has no influence.",
+   "U10": "Let A = a modulo 2^n. The answer is A modulo (2^n - 1): A itself, except that A = 2^n - 1 gives 0. Reduce modulo 2^n first; for inputs outside 0 to 2^n - 1 this differs from reducing a directly. one_zero has no influence.",
+   "U11": "The answer is x modulo (2^k - 1), from 0 up. For k = 1 the divisor is 1 and the answer is always 0. If both inputs are invalid it is still one refusal.",
+   "U12": "The answer is x modulo (2^k + 1), from 0 up. For k = 1 the divisor is 3.",
+   "U13": "The answer is the list of x modulo m1, m2, m3 and, if extra is true, m4, in this order (see channels in the common part). The legal range is 0 to M - 1 with M = m1 * m2 * m3 also when extra is true.",
+   "U14": "Take only the first three entries of x. A missing entry counts as 0, further entries are ignored, and each entry may be any whole number: only its remainder modulo its channel matters. The answer is the one number V from 0 to M - 1 with V congruent to entry i modulo mi for i = 1, 2, 3. extra has no influence; a fourth entry is never checked. The empty list gives 0.",
+   "U15": "The result has as many entries as the shortest of: x, y, the channel list (3 channels, or 4 if extra is true). Entry i is (xi + yi) modulo mi, from 0 to mi - 1 also for negative inputs. Entries beyond the shortest are ignored; an empty input gives an empty list.",
+   "U16": "Length rule as in U15. Entry i is (xi - yi) modulo mi, from 0 to mi - 1 also when the difference is negative.",
+   "U17": "Length rule as in U15. Entry i is (xi * yi) modulo mi, from 0 to mi - 1 also for negative inputs.",
+   "U18": "Use the first four entries of x; missing entries count as 0, further ones are ignored, and only remainders matter. Let V be the number U14 rebuilds from the first three entries, P = V modulo m4, Q = (fourth entry) modulo m4, and h = k / 2 rounded down, where m4 = 2^k - 1. Four facts were noted. Fact a: the lowest h bits of P and Q agree. Fact b: the remaining higher bits of P and Q agree. Fact c: every given entry among the first four already lies from 0 to mi - 1. Fact d: x has exactly four entries. Rule, confirmed on all 16 combinations: the answer is true exactly when a and b both hold, that is, when P = Q; facts c and d have no influence. This is the same as saying that the one number from 0 to m1*m2*m3*m4 - 1 with these four remainders is less than M = m1*m2*m3. So the remainders of a number of M or more (below the product of all four) give false. The form P = Q needs no number beyond M.",
+   "U19": "The answer is m4 = 2^k - 1 with k = n + 1 for even n and k = n + 2 for odd n. extra has no influence: the answer is the same when it is false. (This k is the smallest above n for which 2^k - 1 has no common factor with the three other channels.)",
+   "U20": "The answer is the list of all primes from 2 to n, n included, ascending. For n below 2, also negative, it is the empty list.",
+   "U21": "The answer is the list of the primes that divide n, each once, ascending. For n of 1 or less, also 0 and negative numbers, it is the empty list.",
+   "U22": "If 2^(p-1) leaves remainder 1 modulo p, the answer is the smallest t of 1 or more such that 2^t leaves remainder 1 modulo p; this holds for every odd prime and for some composite numbers such as 341 (answer 10). For every other composite p the answer is simply p - 1, although the true order is smaller: 9 gives 8.",
+   "U23": "If the text is exactly neg (small letters), the answer is that of U12 for x and k: x modulo (2^k + 1). For every other text, also the empty one and NEG, it is that of U11: x modulo (2^k - 1).",
+   "U24": "The answer is the list of all covered primes (see covered primes in the common part) that divide N, ascending. N = 0 gives all covered primes. If there are no covered primes (K below 1 or L below 3) the answer is the empty list for every N, also a negative one.",
+   "U25": "The answer is the first entry of the U24 list, or null if that list is empty. It can miss a smaller prime divisor that is not covered, and it never reports 2.",
+   "U26": "The answer is the smallest certain prime (see covered primes in the common part) that divides N, or null if none does. N = 0 gives 3 if K is 1 or more and L is 3 or more. If there are no certain primes the answer is null for every N, also a negative one.",
+   "U27": "The answer is s * p: p converted to a real number, then one multiplication.",
+   "U28": "The answer is (s * p) * q, in exactly this order: s times p, rounded, then times q, rounded. Do not multiply p and q first.",
+   "U29": "The answer is c * ((s * p) * q): first s times p, then times q, then times c, rounded after each multiplication.",
+   "U30": "Let T = w * s (w converted, one multiplication). sync = (T / e) / 2 in this order. execute = (w + 1) * s, where w + 1 is found exactly as a whole number, then converted. vote = s. verify = T. total is the sum of sync, execute, vote, verify in this order with error compensation, not the plain sum. Start with R = 0.0 and C = 0.0. For each term X in order: let Y = R + X. If the size of R is at least the size of X, add (R - Y) + X to C; otherwise add (X - Y) + R to C. Then R becomes Y. Every single operation is rounded to 64 bits. At the end, if C is not zero and is finite, total is R + C, otherwise R. A plain sum differs in the last bit for many inputs. A total of zero is always +0.0, also if all terms are -0.0.",
+   "U31": "For every bit position v: if bit v of m is 0, bit v of the answer is 0. If it is 1, let j = (bit v of s0) + 2 * (bit v of s1) + 4 * (bit v of s2) + 8 * (bit v of s3); bit v of the answer is bit j of t. Negative numbers count as endless two's complement in all six inputs and in the answer, so the answer is negative exactly when m is negative and the table entry for the signs of the four planes is 1. Bits of t above place 15 are ignored, and so are bits of s0 to s3 where m is 0.",
+   "U32": "The answer has width entries. Bit i of entry j is bit j of value number i, counting both from 0; so entry 0 holds the lowest bits and the first value sits in the lowest place. With width 0 and only zeros in values (or no values) the answer is the empty list. With no values and negative width it is also the empty list. No values and width 1 or more is refused.",
+   "U33": "The answer has count entries. Bit j of entry i is bit i of plane number j, counting from 0. Bits of a plane at place count and above are ignored. With no planes the answer is count zeros, and the empty list if count is 0 or negative. With planes and count 0 it is the empty list.",
+   "U34": "The answer is the smaller of n and the largest t such that 2^t divides a. For a = 0 it is n. For n of 0 or less it is 0. A negative a gives the same as its size without the sign.",
+   "U35": "Go through the candidates in the given order. For each candidate d: first, if d * d is greater than n, stop with answer 1. Otherwise, if d divides n without remainder, stop with answer n / d (exact, so a negative d gives a negative answer). Otherwise go on. If the list ends, also if it is empty, the answer is 1. The square is compared before the division, so with a negative n the first candidate, whatever it is (also 0), gives 1. A candidate 0 with n of 0 or more is refused, but only if it is reached. The list need not be sorted or prime: a large candidate early in the list stops the search with 1. n = 0 with first candidate 2 gives 1.",
+   "U36": "Entry i, for i from 0 to limit, is the smallest prime that divides i, for i of 2 or more; a prime gives itself. Entry 0 is 0 and entry 1 is 1."
+  }
+ },
+ "constraints": [
+  "guarded arithmetic wherever both operands and the result fit in 64 unsigned bits; a guard refusal must never happen on correct arithmetic",
+  "Whole numbers up to 127 bits plus sign occur in inputs and answers; where an operand or a result does not fit in 64 unsigned bits, exact wider arithmetic is used without the guard.",
+  "No overflow may change an answer: intermediate values that could exceed 128 bits have to be avoided, for example by reducing each factor first.",
+  "The supported ranges in the interface have to be covered completely; each call should take well under a second."
+ ],
+ "excluded": [
+  "Inputs of another type than stated, missing or additional inputs, and real numbers that are not finite.",
+  "Numbers outside the supported ranges, in particular negative bit planes in U33.",
+  "The texts of refusals.",
+  "Everything of the original that is not one of the 36 calculations: files, reports, screens, processes and circuit descriptions."
+ ],
+ "contradictions": [
+  "U22 does not give the true order for most composite numbers; it gives p - 1. This is the observed behaviour and has to be kept.",
+  "U25 may give a prime that is not the smallest prime divisor; U26 is the careful form.",
+  "U24 to U26 refuse a negative N only when at least one prime is covered.",
+  "U32 refuses an empty list for width 1 or more, but U33 accepts an empty list.",
+  "U14 ignores a wrong fourth channel; only U18 looks at it.",
+  "U15 to U17 accept lists of unequal length silently and shorten the result."
+ ],
+ "examples": [
+  {
+   "input": {
+    "unit": "U01",
+    "args": [
+     31,
+     false,
+     1
+    ]
+   },
+   "output": {
+    "value": 1
+   }
+  },
+  {
+   "input": {
+    "unit": "U01",
+    "args": [
+     65,
+     false,
+     -18446744073709551616
+    ]
+   },
+   "output": {
+    "value": 18446744073709551616
+   }
+  },
+  {
+   "input": {
+    "unit": "U01",
+    "args": [
+     3,
+     false,
+     -1
+    ]
+   },
+   "output": {
+    "value": 7
+   }
+  },
+  {
+   "input": {
+    "unit": "U01",
+    "args": [
+     4,
+     false,
+     14
+    ]
+   },
+   "output": {
+    "value": 14
+   }
+  },
+  {
+   "input": {
+    "unit": "U01",
+    "args": [
+     65,
+     false,
+     18446744073709551617
+    ]
+   },
+   "output": {
+    "value": 18446744073709551617
+   }
+  },
+  {
+   "input": {
+    "unit": "U01",
+    "args": [
+     32,
+     true,
+     2147483647
+    ]
+   },
+   "output": {
+    "value": 2147483647
+   }
+  },
+  {
+   "input": {
+    "unit": "U01",
+    "args": [
+     -1,
+     false,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U01",
+    "args": [
+     1,
+     false,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U02",
+    "args": [
+     4,
+     true,
+     2,
+     -15
+    ]
+   },
+   "output": {
+    "value": 3
+   }
+  },
+  {
+   "input": {
+    "unit": "U02",
+    "args": [
+     3,
+     false,
+     -1,
+     5
+    ]
+   },
+   "output": {
+    "value": 5
+   }
+  },
+  {
+   "input": {
+    "unit": "U02",
+    "args": [
+     64,
+     true,
+     18446744073709551616,
+     1
+    ]
+   },
+   "output": {
+    "value": 1
+   }
+  },
+  {
+   "input": {
+    "unit": "U02",
+    "args": [
+     3,
+     true,
+     8,
+     2
+    ]
+   },
+   "output": {
+    "value": 2
+   }
+  },
+  {
+   "input": {
+    "unit": "U02",
+    "args": [
+     32,
+     false,
+     1,
+     2147483648
+    ]
+   },
+   "output": {
+    "value": 2147483649
+   }
+  },
+  {
+   "input": {
+    "unit": "U02",
+    "args": [
+     3,
+     false,
+     3,
+     1
+    ]
+   },
+   "output": {
+    "value": 4
+   }
+  },
+  {
+   "input": {
+    "unit": "U02",
+    "args": [
+     -1,
+     true,
+     1,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U02",
+    "args": [
+     1,
+     false,
+     1,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U03",
+    "args": [
+     64,
+     true,
+     9223372036854775809
+    ]
+   },
+   "output": {
+    "value": 9223372036854775806
+   }
+  },
+  {
+   "input": {
+    "unit": "U03",
+    "args": [
+     65,
+     false,
+     36893488147419103230
+    ]
+   },
+   "output": {
+    "value": 1
+   }
+  },
+  {
+   "input": {
+    "unit": "U03",
+    "args": [
+     64,
+     false,
+     16958400400406140935
+    ]
+   },
+   "output": {
+    "value": 1488343673303410680
+   }
+  },
+  {
+   "input": {
+    "unit": "U03",
+    "args": [
+     4,
+     false,
+     9
+    ]
+   },
+   "output": {
+    "value": 6
+   }
+  },
+  {
+   "input": {
+    "unit": "U03",
+    "args": [
+     65,
+     false,
+     18446744073709551616
+    ]
+   },
+   "output": {
+    "value": 18446744073709551615
+   }
+  },
+  {
+   "input": {
+    "unit": "U03",
+    "args": [
+     65,
+     true,
+     972777519512027136
+    ]
+   },
+   "output": {
+    "value": 35920710627907076095
+   }
+  },
+  {
+   "input": {
+    "unit": "U03",
+    "args": [
+     -1,
+     false,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U03",
+    "args": [
+     -1,
+     true,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U04",
+    "args": [
+     3,
+     true,
+     -1,
+     1
+    ]
+   },
+   "output": {
+    "value": 6
+   }
+  },
+  {
+   "input": {
+    "unit": "U04",
+    "args": [
+     100,
+     false,
+     633825300114114700748351602689,
+     633825300114114700748351602688
+    ]
+   },
+   "output": {
+    "value": 1
+   }
+  },
+  {
+   "input": {
+    "unit": "U04",
+    "args": [
+     100,
+     false,
+     -1,
+     633825300114114700748351602688
+    ]
+   },
+   "output": {
+    "value": 633825300114114700748351602687
+   }
+  },
+  {
+   "input": {
+    "unit": "U04",
+    "args": [
+     63,
+     true,
+     3750626987521930789,
+     9305405489145082007
+    ]
+   },
+   "output": {
+    "value": 3668593535231624590
+   }
+  },
+  {
+   "input": {
+    "unit": "U04",
+    "args": [
+     64,
+     false,
+     -2,
+     -2
+    ]
+   },
+   "output": {
+    "value": 18446744073709551615
+   }
+  },
+  {
+   "input": {
+    "unit": "U04",
+    "args": [
+     32,
+     true,
+     -2147483647,
+     5
+    ]
+   },
+   "output": {
+    "value": 2147483644
+   }
+  },
+  {
+   "input": {
+    "unit": "U04",
+    "args": [
+     1,
+     true,
+     1,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U04",
+    "args": [
+     -1,
+     false,
+     1,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U05",
+    "args": [
+     3,
+     false,
+     5,
+     -1
+    ]
+   },
+   "output": {
+    "value": 6
+   }
+  },
+  {
+   "input": {
+    "unit": "U05",
+    "args": [
+     8,
+     true,
+     129,
+     -21
+    ]
+   },
+   "output": {
+    "value": 12
+   }
+  },
+  {
+   "input": {
+    "unit": "U05",
+    "args": [
+     100,
+     false,
+     633825300114114700748351602687,
+     633825300114114700748351602688
+    ]
+   },
+   "output": {
+    "value": 1267495857723318728962340814847
+   }
+  },
+  {
+   "input": {
+    "unit": "U05",
+    "args": [
+     32,
+     false,
+     2147483648,
+     4294967295
+    ]
+   },
+   "output": {
+    "value": 1073741824
+   }
+  },
+  {
+   "input": {
+    "unit": "U05",
+    "args": [
+     3,
+     true,
+     2,
+     3
+    ]
+   },
+   "output": {
+    "value": 2
+   }
+  },
+  {
+   "input": {
+    "unit": "U05",
+    "args": [
+     32,
+     false,
+     -2147483647,
+     1
+    ]
+   },
+   "output": {
+    "value": 3
+   }
+  },
+  {
+   "input": {
+    "unit": "U05",
+    "args": [
+     -1,
+     false,
+     1,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U05",
+    "args": [
+     0,
+     true,
+     1,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U06",
+    "args": [
+     4,
+     false,
+     10
+    ]
+   },
+   "output": {
+    "value": 1
+   }
+  },
+  {
+   "input": {
+    "unit": "U06",
+    "args": [
+     100,
+     false,
+     -633825300114114700748351602688
+    ]
+   },
+   "output": {
+    "value": 99
+   }
+  },
+  {
+   "input": {
+    "unit": "U06",
+    "args": [
+     4,
+     false,
+     16
+    ]
+   },
+   "output": {
+    "value": 4
+   }
+  },
+  {
+   "input": {
+    "unit": "U06",
+    "args": [
+     64,
+     true,
+     -9223372036854775808
+    ]
+   },
+   "output": {
+    "value": 63
+   }
+  },
+  {
+   "input": {
+    "unit": "U06",
+    "args": [
+     65,
+     false,
+     29536985982078968072
+    ]
+   },
+   "output": {
+    "value": 3
+   }
+  },
+  {
+   "input": {
+    "unit": "U06",
+    "args": [
+     32,
+     true,
+     -2147483648
+    ]
+   },
+   "output": {
+    "value": 31
+   }
+  },
+  {
+   "input": {
+    "unit": "U06",
+    "args": [
+     -1,
+     true,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U06",
+    "args": [
+     0,
+     false,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U07",
+    "args": [
+     4,
+     true,
+     8
+    ]
+   },
+   "output": {
+    "value": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U07",
+    "args": [
+     2,
+     false,
+     3
+    ]
+   },
+   "output": {
+    "value": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U07",
+    "args": [
+     8,
+     false,
+     -1
+    ]
+   },
+   "output": {
+    "value": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U07",
+    "args": [
+     32,
+     false,
+     -2147483647
+    ]
+   },
+   "output": {
+    "value": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U07",
+    "args": [
+     64,
+     false,
+     9223372036854775807
+    ]
+   },
+   "output": {
+    "value": false
+   }
+  },
+  {
+   "input": {
+    "unit": "U07",
+    "args": [
+     4,
+     true,
+     5
+    ]
+   },
+   "output": {
+    "value": false
+   }
+  },
+  {
+   "input": {
+    "unit": "U07",
+    "args": [
+     99,
+     false,
+     240254964341873139609823656749
+    ]
+   },
+   "output": {
+    "value": false
+   }
+  },
+  {
+   "input": {
+    "unit": "U07",
+    "args": [
+     8,
+     false,
+     0
+    ]
+   },
+   "output": {
+    "value": false
+   }
+  },
+  {
+   "input": {
+    "unit": "U07",
+    "args": [
+     1,
+     false,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U07",
+    "args": [
+     0,
+     true,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U08",
+    "args": [
+     33,
+     true,
+     3326870854
+    ]
+   },
+   "output": {
+    "value": 3326870854
+   }
+  },
+  {
+   "input": {
+    "unit": "U08",
+    "args": [
+     3,
+     true,
+     -1
+    ]
+   },
+   "output": {
+    "value": 6
+   }
+  },
+  {
+   "input": {
+    "unit": "U08",
+    "args": [
+     63,
+     false,
+     -2047335412204532235
+    ]
+   },
+   "output": {
+    "value": 7176036624650243572
+   }
+  },
+  {
+   "input": {
+    "unit": "U08",
+    "args": [
+     63,
+     true,
+     -1
+    ]
+   },
+   "output": {
+    "value": 9223372036854775806
+   }
+  },
+  {
+   "input": {
+    "unit": "U08",
+    "args": [
+     4,
+     false,
+     2
+    ]
+   },
+   "output": {
+    "value": 2
+   }
+  },
+  {
+   "input": {
+    "unit": "U08",
+    "args": [
+     4,
+     false,
+     5
+    ]
+   },
+   "output": {
+    "value": 5
+   }
+  },
+  {
+   "input": {
+    "unit": "U08",
+    "args": [
+     32,
+     false,
+     2147483649
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U08",
+    "args": [
+     80,
+     false,
+     -604462909807314587353088
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U09",
+    "args": [
+     64,
+     true,
+     9223372036854775809
+    ]
+   },
+   "output": {
+    "value": -9223372036854775806
+   }
+  },
+  {
+   "input": {
+    "unit": "U09",
+    "args": [
+     32,
+     true,
+     -2147483647
+    ]
+   },
+   "output": {
+    "value": -2147483646
+   }
+  },
+  {
+   "input": {
+    "unit": "U09",
+    "args": [
+     65,
+     true,
+     -18446744073709551615
+    ]
+   },
+   "output": {
+    "value": -18446744073709551614
+   }
+  },
+  {
+   "input": {
+    "unit": "U09",
+    "args": [
+     32,
+     false,
+     1653704647
+    ]
+   },
+   "output": {
+    "value": 1653704647
+   }
+  },
+  {
+   "input": {
+    "unit": "U09",
+    "args": [
+     8,
+     false,
+     254
+    ]
+   },
+   "output": {
+    "value": -1
+   }
+  },
+  {
+   "input": {
+    "unit": "U09",
+    "args": [
+     4,
+     false,
+     4
+    ]
+   },
+   "output": {
+    "value": 4
+   }
+  },
+  {
+   "input": {
+    "unit": "U09",
+    "args": [
+     1,
+     false,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U09",
+    "args": [
+     -1,
+     true,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U10",
+    "args": [
+     32,
+     false,
+     2147483649
+    ]
+   },
+   "output": {
+    "value": 2147483649
+   }
+  },
+  {
+   "input": {
+    "unit": "U10",
+    "args": [
+     16,
+     false,
+     65534
+    ]
+   },
+   "output": {
+    "value": 65534
+   }
+  },
+  {
+   "input": {
+    "unit": "U10",
+    "args": [
+     16,
+     true,
+     -49647
+    ]
+   },
+   "output": {
+    "value": 15889
+   }
+  },
+  {
+   "input": {
+    "unit": "U10",
+    "args": [
+     2,
+     true,
+     2
+    ]
+   },
+   "output": {
+    "value": 2
+   }
+  },
+  {
+   "input": {
+    "unit": "U10",
+    "args": [
+     65,
+     true,
+     36893488147419103230
+    ]
+   },
+   "output": {
+    "value": 36893488147419103230
+   }
+  },
+  {
+   "input": {
+    "unit": "U10",
+    "args": [
+     32,
+     true,
+     2147483647
+    ]
+   },
+   "output": {
+    "value": 2147483647
+   }
+  },
+  {
+   "input": {
+    "unit": "U10",
+    "args": [
+     1,
+     true,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U10",
+    "args": [
+     0,
+     false,
+     1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U11",
+    "args": [
+     948810647246396563006916981558328164,
+     19
+    ]
+   },
+   "output": {
+    "value": 470839
+   }
+  },
+  {
+   "input": {
+    "unit": "U11",
+    "args": [
+     141422428544286871133151138436768172,
+     97
+    ]
+   },
+   "output": {
+    "value": 1
+   }
+  },
+  {
+   "input": {
+    "unit": "U11",
+    "args": [
+     268435457,
+     28
+    ]
+   },
+   "output": {
+    "value": 2
+   }
+  },
+  {
+   "input": {
+    "unit": "U11",
+    "args": [
+     452482392,
+     12
+    ]
+   },
+   "output": {
+    "value": 1272
+   }
+  },
+  {
+   "input": {
+    "unit": "U11",
+    "args": [
+     33433761,
+     22
+    ]
+   },
+   "output": {
+    "value": 4073640
+   }
+  },
+  {
+   "input": {
+    "unit": "U11",
+    "args": [
+     9,
+     5
+    ]
+   },
+   "output": {
+    "value": 9
+   }
+  },
+  {
+   "input": {
+    "unit": "U11",
+    "args": [
+     -1,
+     0
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U11",
+    "args": [
+     0,
+     0
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U12",
+    "args": [
+     36028797018963966,
+     55
+    ]
+   },
+   "output": {
+    "value": 36028797018963966
+   }
+  },
+  {
+   "input": {
+    "unit": "U12",
+    "args": [
+     34,
+     5
+    ]
+   },
+   "output": {
+    "value": 1
+   }
+  },
+  {
+   "input": {
+    "unit": "U12",
+    "args": [
+     6,
+     3
+    ]
+   },
+   "output": {
+    "value": 6
+   }
+  },
+  {
+   "input": {
+    "unit": "U12",
+    "args": [
+     147573952589676412928,
+     67
+    ]
+   },
+   "output": {
+    "value": 147573952589676412928
+   }
+  },
+  {
+   "input": {
+    "unit": "U12",
+    "args": [
+     11,
+     3
+    ]
+   },
+   "output": {
+    "value": 2
+   }
+  },
+  {
+   "input": {
+    "unit": "U12",
+    "args": [
+     649037107316853453566312041152511,
+     109
+    ]
+   },
+   "output": {
+    "value": 649037107316853453566312041152511
+   }
+  },
+  {
+   "input": {
+    "unit": "U12",
+    "args": [
+     -1,
+     3
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U12",
+    "args": [
+     -1,
+     0
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U13",
+    "args": [
+     3,
+     true,
+     273
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     1,
+     3,
+     25
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U13",
+    "args": [
+     31,
+     false,
+     1
+    ]
+   },
+   "output": {
+    "value": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U13",
+    "args": [
+     3,
+     true,
+     105
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     1,
+     6,
+     12
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U13",
+    "args": [
+     4,
+     false,
+     2099
+    ]
+   },
+   "output": {
+    "value": [
+     14,
+     3,
+     8
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U13",
+    "args": [
+     33,
+     true,
+     1
+    ]
+   },
+   "output": {
+    "value": [
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U13",
+    "args": [
+     3,
+     true,
+     315
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     3,
+     0,
+     5
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U13",
+    "args": [
+     22,
+     false,
+     73786976294834012160
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U13",
+    "args": [
+     -1,
+     true,
+     5
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U14",
+    "args": [
+     41,
+     true,
+     [
+      -9223372036854775808,
+      67159284819,
+      2199023255554,
+      -1
+     ]
+    ]
+   },
+   "output": {
+    "value": 4992139468159111922554921437064420435
+   }
+  },
+  {
+   "input": {
+    "unit": "U14",
+    "args": [
+     20,
+     false,
+     [
+      16256187431301075451,
+      1048575,
+      -1,
+      7
+     ]
+    ]
+   },
+   "output": {
+    "value": 211025069921533951
+   }
+  },
+  {
+   "input": {
+    "unit": "U14",
+    "args": [
+     33,
+     true,
+     [
+      -1,
+      0
+     ]
+    ]
+   },
+   "output": {
+    "value": 316912650020163862218166763520
+   }
+  },
+  {
+   "input": {
+    "unit": "U14",
+    "args": [
+     2,
+     false,
+     [
+      0,
+      -1,
+      0
+     ]
+    ]
+   },
+   "output": {
+    "value": 15
+   }
+  },
+  {
+   "input": {
+    "unit": "U14",
+    "args": [
+     20,
+     true,
+     [
+      299227,
+      578550,
+      17331,
+      1005599
+     ]
+    ]
+   },
+   "output": {
+    "value": 690828801084019702
+   }
+  },
+  {
+   "input": {
+    "unit": "U14",
+    "args": [
+     3,
+     true,
+     [
+      0,
+      3,
+      0,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "value": 315
+   }
+  },
+  {
+   "input": {
+    "unit": "U14",
+    "args": [
+     1,
+     true,
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U14",
+    "args": [
+     1,
+     false,
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U15",
+    "args": [
+     42,
+     false,
+     [
+      4398046511102,
+      18446744073709551615,
+      0,
+      8
+     ],
+     [
+      -1,
+      18446744073709551615,
+      -1
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     4398046511101,
+     4398046511102,
+     4398046511104
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U15",
+    "args": [
+     20,
+     false,
+     [
+      1048574,
+      148403,
+      1048576
+     ],
+     [
+      1048574,
+      1,
+      -9223372036854775808
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     1048573,
+     148404,
+     7
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U15",
+    "args": [
+     16,
+     true,
+     [
+      29880,
+      13600760680685619614,
+      0
+     ],
+     [
+      65534,
+      1,
+      65536,
+      92627
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     29879,
+     51615,
+     65536
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U15",
+    "args": [
+     11,
+     false,
+     [
+      2046
+     ],
+     [
+      8697476744028644997,
+      1,
+      12044861618706604139
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     167
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U15",
+    "args": [
+     41,
+     true,
+     [
+      1470899186148,
+      869641546831,
+      1807967339058,
+      0
+     ],
+     [
+      2199023255550,
+      2199023255552,
+      2199023255552,
+      8796093022206
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     1470899186147,
+     869641546831,
+     1807967339057,
+     8796093022206
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U15",
+    "args": [
+     32,
+     false,
+     [
+      5476309772675734570,
+      1467335038,
+      0,
+      -9
+     ],
+     [
+      0,
+      4294967295,
+      909190272604432227
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     2220236515,
+     1467335037,
+     1396035495
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U15",
+    "args": [
+     10,
+     false,
+     [
+      1,
+      1023,
+      1
+     ],
+     []
+    ]
+   },
+   "output": {
+    "value": []
+   }
+  },
+  {
+   "input": {
+    "unit": "U15",
+    "args": [
+     0,
+     false,
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U15",
+    "args": [
+     1,
+     false,
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U16",
+    "args": [
+     42,
+     true,
+     [
+      0,
+      4398046511103,
+      1,
+      0
+     ],
+     [
+      4398046511102,
+      -9223372036854775808,
+      -1,
+      8796093022206
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     1,
+     4398046511103,
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U16",
+    "args": [
+     31,
+     true,
+     [
+      18446744073709551615,
+      14872788364368163756
+     ],
+     [
+      1807622132,
+      3321051750398592728,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     339861518,
+     646425812
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U16",
+    "args": [
+     3,
+     true,
+     [
+      1,
+      9080106796735811156
+     ],
+     [
+      0,
+      2,
+      4,
+      -1
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U16",
+    "args": [
+     33,
+     true,
+     [
+      7624315588,
+      6034600399,
+      18446744073709551615,
+      1
+     ],
+     [
+      0,
+      8589934592,
+      8142431060,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     7624315588,
+     6034600399,
+     6889954477,
+     0
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U16",
+    "args": [
+     33,
+     false,
+     [
+      -8589934591,
+      1,
+      2903858251
+     ],
+     [
+      -9223372036854775808,
+      6541249314
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     1073741824,
+     2048685279
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U16",
+    "args": [
+     42,
+     true,
+     [
+      3691876480826,
+      3338357491820,
+      1,
+      1
+     ],
+     [
+      1,
+      4230161543829,
+      4188273078947,
+      814189103488
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     3691876480825,
+     3506242459095,
+     209773432159,
+     7981903918720
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U16",
+    "args": [
+     8,
+     true,
+     [],
+     [
+      0,
+      -9223372036854775808,
+      0,
+      511,
+      2
+     ]
+    ]
+   },
+   "output": {
+    "value": []
+   }
+  },
+  {
+   "input": {
+    "unit": "U16",
+    "args": [
+     1,
+     true,
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U16",
+    "args": [
+     0,
+     true,
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U17",
+    "args": [
+     15,
+     false,
+     [
+      7244,
+      1,
+      0
+     ],
+     [
+      20151
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     29626
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U17",
+    "args": [
+     2,
+     true,
+     [
+      2,
+      1,
+      4,
+      -9223372036854775808
+     ],
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U17",
+    "args": [
+     8,
+     true,
+     [
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      202,
+      1,
+      188
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U17",
+    "args": [
+     4,
+     false,
+     [
+      14,
+      1,
+      10
+     ],
+     [
+      -1,
+      2,
+      1,
+      6,
+      0
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     1,
+     2,
+     10
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U17",
+    "args": [
+     11,
+     false,
+     [
+      892,
+      0,
+      -1
+     ],
+     [
+      1863,
+      2049,
+      372
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     1679,
+     0,
+     1677
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U17",
+    "args": [
+     10,
+     true,
+     [
+      981,
+      904,
+      900
+     ],
+     [
+      0
+     ]
+    ]
+   },
+   "output": {
+    "value": [
+     0
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U17",
+    "args": [
+     33,
+     false,
+     [],
+     [
+      18446744073709551615,
+      1680589370,
+      3554606133
+     ]
+    ]
+   },
+   "output": {
+    "value": []
+   }
+  },
+  {
+   "input": {
+    "unit": "U17",
+    "args": [
+     1,
+     true,
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U17",
+    "args": [
+     -1,
+     true,
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U18",
+    "args": [
+     2,
+     true,
+     [
+      1,
+      0,
+      3,
+      0,
+      3,
+      5
+     ]
+    ]
+   },
+   "output": {
+    "value": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U18",
+    "args": [
+     2,
+     true,
+     [
+      0,
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "output": {
+    "value": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U18",
+    "args": [
+     11,
+     true,
+     [
+      893,
+      2471,
+      551,
+      4068
+     ]
+    ]
+   },
+   "output": {
+    "value": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U18",
+    "args": [
+     15,
+     true,
+     [
+      22141,
+      7310,
+      22621
+     ]
+    ]
+   },
+   "output": {
+    "value": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U18",
+    "args": [
+     7,
+     true,
+     [
+      118,
+      -237,
+      122,
+      441
+     ]
+    ]
+   },
+   "output": {
+    "value": false
+   }
+  },
+  {
+   "input": {
+    "unit": "U18",
+    "args": [
+     42,
+     true,
+     [
+      1792192430866,
+      3816183987064,
+      1885397762070
+     ]
+    ]
+   },
+   "output": {
+    "value": false
+   }
+  },
+  {
+   "input": {
+    "unit": "U18",
+    "args": [
+     15,
+     true,
+     [
+      7830,
+      22558,
+      16786,
+      235951
+     ]
+    ]
+   },
+   "output": {
+    "value": false
+   }
+  },
+  {
+   "input": {
+    "unit": "U18",
+    "args": [
+     42,
+     true,
+     [
+      2341976178160,
+      3618456710659,
+      -4350536140945,
+      2486634034900
+     ]
+    ]
+   },
+   "output": {
+    "value": false
+   }
+  },
+  {
+   "input": {
+    "unit": "U18",
+    "args": [
+     0,
+     true,
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U18",
+    "args": [
+     1,
+     false,
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U19",
+    "args": [
+     64,
+     true
+    ]
+   },
+   "output": {
+    "value": 36893488147419103231
+   }
+  },
+  {
+   "input": {
+    "unit": "U19",
+    "args": [
+     85,
+     true
+    ]
+   },
+   "output": {
+    "value": 154742504910672534362390527
+   }
+  },
+  {
+   "input": {
+    "unit": "U19",
+    "args": [
+     46,
+     true
+    ]
+   },
+   "output": {
+    "value": 140737488355327
+   }
+  },
+  {
+   "input": {
+    "unit": "U19",
+    "args": [
+     44,
+     true
+    ]
+   },
+   "output": {
+    "value": 35184372088831
+   }
+  },
+  {
+   "input": {
+    "unit": "U19",
+    "args": [
+     107,
+     true
+    ]
+   },
+   "output": {
+    "value": 649037107316853453566312041152511
+   }
+  },
+  {
+   "input": {
+    "unit": "U19",
+    "args": [
+     49,
+     true
+    ]
+   },
+   "output": {
+    "value": 2251799813685247
+   }
+  },
+  {
+   "input": {
+    "unit": "U19",
+    "args": [
+     0,
+     false
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U19",
+    "args": [
+     -1,
+     true
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U20",
+    "args": [
+     21
+    ]
+   },
+   "output": {
+    "value": [
+     2,
+     3,
+     5,
+     7,
+     11,
+     13,
+     17,
+     19
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U20",
+    "args": [
+     5
+    ]
+   },
+   "output": {
+    "value": [
+     2,
+     3,
+     5
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U20",
+    "args": [
+     15
+    ]
+   },
+   "output": {
+    "value": [
+     2,
+     3,
+     5,
+     7,
+     11,
+     13
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U20",
+    "args": [
+     122
+    ]
+   },
+   "output": {
+    "value": [
+     2,
+     3,
+     5,
+     7,
+     11,
+     13,
+     17,
+     19,
+     23,
+     29,
+     31,
+     37,
+     41,
+     43,
+     47,
+     53,
+     59,
+     61,
+     67,
+     71,
+     73,
+     79,
+     83,
+     89,
+     97,
+     101,
+     103,
+     107,
+     109,
+     113
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U20",
+    "args": [
+     24
+    ]
+   },
+   "output": {
+    "value": [
+     2,
+     3,
+     5,
+     7,
+     11,
+     13,
+     17,
+     19,
+     23
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U20",
+    "args": [
+     48
+    ]
+   },
+   "output": {
+    "value": [
+     2,
+     3,
+     5,
+     7,
+     11,
+     13,
+     17,
+     19,
+     23,
+     29,
+     31,
+     37,
+     41,
+     43,
+     47
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U20",
+    "args": [
+     -2
+    ]
+   },
+   "output": {
+    "value": []
+   }
+  },
+  {
+   "input": {
+    "unit": "U21",
+    "args": [
+     43
+    ]
+   },
+   "output": {
+    "value": [
+     43
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U21",
+    "args": [
+     68719476736
+    ]
+   },
+   "output": {
+    "value": [
+     2
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U21",
+    "args": [
+     37
+    ]
+   },
+   "output": {
+    "value": [
+     37
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U21",
+    "args": [
+     8030472856
+    ]
+   },
+   "output": {
+    "value": [
+     2,
+     7,
+     61,
+     2350841
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U21",
+    "args": [
+     78290309
+    ]
+   },
+   "output": {
+    "value": [
+     4759,
+     16451
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U21",
+    "args": [
+     24960686
+    ]
+   },
+   "output": {
+    "value": [
+     2,
+     12480343
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U21",
+    "args": [
+     -1
+    ]
+   },
+   "output": {
+    "value": []
+   }
+  },
+  {
+   "input": {
+    "unit": "U22",
+    "args": [
+     84303
+    ]
+   },
+   "output": {
+    "value": 84302
+   }
+  },
+  {
+   "input": {
+    "unit": "U22",
+    "args": [
+     2400225
+    ]
+   },
+   "output": {
+    "value": 2400224
+   }
+  },
+  {
+   "input": {
+    "unit": "U22",
+    "args": [
+     3977426761
+    ]
+   },
+   "output": {
+    "value": 3977426760
+   }
+  },
+  {
+   "input": {
+    "unit": "U22",
+    "args": [
+     2047
+    ]
+   },
+   "output": {
+    "value": 11
+   }
+  },
+  {
+   "input": {
+    "unit": "U22",
+    "args": [
+     25
+    ]
+   },
+   "output": {
+    "value": 24
+   }
+  },
+  {
+   "input": {
+    "unit": "U22",
+    "args": [
+     1096627
+    ]
+   },
+   "output": {
+    "value": 1096626
+   }
+  },
+  {
+   "input": {
+    "unit": "U22",
+    "args": [
+     6
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U22",
+    "args": [
+     66
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U23",
+    "args": [
+     100,
+     [
+      "cyc",
+      5
+     ]
+    ]
+   },
+   "output": {
+    "value": 7
+   }
+  },
+  {
+   "input": {
+    "unit": "U23",
+    "args": [
+     11,
+     [
+      "neg",
+      1
+     ]
+    ]
+   },
+   "output": {
+    "value": 2
+   }
+  },
+  {
+   "input": {
+    "unit": "U23",
+    "args": [
+     10,
+     [
+      "cyc",
+      5
+     ]
+    ]
+   },
+   "output": {
+    "value": 10
+   }
+  },
+  {
+   "input": {
+    "unit": "U23",
+    "args": [
+     16777214,
+     [
+      "neg",
+      24
+     ]
+    ]
+   },
+   "output": {
+    "value": 16777214
+   }
+  },
+  {
+   "input": {
+    "unit": "U23",
+    "args": [
+     65808361224686886553564079146203252338,
+     [
+      "neg",
+      30
+     ]
+    ]
+   },
+   "output": {
+    "value": 356238938
+   }
+  },
+  {
+   "input": {
+    "unit": "U23",
+    "args": [
+     7,
+     [
+      "cyc",
+      2
+     ]
+    ]
+   },
+   "output": {
+    "value": 1
+   }
+  },
+  {
+   "input": {
+    "unit": "U23",
+    "args": [
+     0,
+     [
+      "cyc",
+      0
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U23",
+    "args": [
+     5,
+     [
+      "neg",
+      0
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U24",
+    "args": [
+     2,
+     37,
+     30030
+    ]
+   },
+   "output": {
+    "value": [
+     3,
+     5
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U24",
+    "args": [
+     52,
+     100,
+     7749703
+    ]
+   },
+   "output": {
+    "value": [
+     13
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U24",
+    "args": [
+     12,
+     200,
+     2047
+    ]
+   },
+   "output": {
+    "value": [
+     23,
+     89
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U24",
+    "args": [
+     64,
+     2956,
+     4165694054041
+    ]
+   },
+   "output": {
+    "value": [
+     13,
+     41,
+     89,
+     127,
+     331,
+     2089
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U24",
+    "args": [
+     18,
+     500,
+     4294967295
+    ]
+   },
+   "output": {
+    "value": [
+     3,
+     5,
+     17,
+     257
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U24",
+    "args": [
+     12,
+     200,
+     18446744073709551615
+    ]
+   },
+   "output": {
+    "value": [
+     3,
+     5,
+     17
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U24",
+    "args": [
+     0,
+     3000,
+     4294967295
+    ]
+   },
+   "output": {
+    "value": []
+   }
+  },
+  {
+   "input": {
+    "unit": "U24",
+    "args": [
+     64,
+     3000,
+     -1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U24",
+    "args": [
+     64,
+     100,
+     -1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U25",
+    "args": [
+     64,
+     3000,
+     18446744073709551615
+    ]
+   },
+   "output": {
+    "value": 3
+   }
+  },
+  {
+   "input": {
+    "unit": "U25",
+    "args": [
+     64,
+     3000,
+     83
+    ]
+   },
+   "output": {
+    "value": 83
+   }
+  },
+  {
+   "input": {
+    "unit": "U25",
+    "args": [
+     31,
+     367,
+     82914499
+    ]
+   },
+   "output": {
+    "value": 19
+   }
+  },
+  {
+   "input": {
+    "unit": "U25",
+    "args": [
+     57,
+     100,
+     35596765
+    ]
+   },
+   "output": {
+    "value": 5
+   }
+  },
+  {
+   "input": {
+    "unit": "U25",
+    "args": [
+     64,
+     3000,
+     667
+    ]
+   },
+   "output": {
+    "value": 23
+   }
+  },
+  {
+   "input": {
+    "unit": "U25",
+    "args": [
+     31,
+     1877,
+     319
+    ]
+   },
+   "output": {
+    "value": 11
+   }
+  },
+  {
+   "input": {
+    "unit": "U25",
+    "args": [
+     12,
+     200,
+     1093
+    ]
+   },
+   "output": {
+    "value": null
+   }
+  },
+  {
+   "input": {
+    "unit": "U25",
+    "args": [
+     1,
+     100,
+     -1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U25",
+    "args": [
+     31,
+     100,
+     -1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U26",
+    "args": [
+     35,
+     100,
+     41044
+    ]
+   },
+   "output": {
+    "value": 31
+   }
+  },
+  {
+   "input": {
+    "unit": "U26",
+    "args": [
+     31,
+     2297,
+     359628075
+    ]
+   },
+   "output": {
+    "value": 3
+   }
+  },
+  {
+   "input": {
+    "unit": "U26",
+    "args": [
+     31,
+     1881,
+     54229
+    ]
+   },
+   "output": {
+    "value": 7
+   }
+  },
+  {
+   "input": {
+    "unit": "U26",
+    "args": [
+     12,
+     200,
+     2047
+    ]
+   },
+   "output": {
+    "value": 23
+   }
+  },
+  {
+   "input": {
+    "unit": "U26",
+    "args": [
+     31,
+     1452,
+     599807
+    ]
+   },
+   "output": {
+    "value": 13
+   }
+  },
+  {
+   "input": {
+    "unit": "U26",
+    "args": [
+     64,
+     3000,
+     83
+    ]
+   },
+   "output": {
+    "value": 83
+   }
+  },
+  {
+   "input": {
+    "unit": "U26",
+    "args": [
+     5,
+     4,
+     35
+    ]
+   },
+   "output": {
+    "value": null
+   }
+  },
+  {
+   "input": {
+    "unit": "U26",
+    "args": [
+     64,
+     100,
+     -1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U26",
+    "args": [
+     5,
+     100,
+     -1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U27",
+    "args": [
+     "a",
+     0.48727755270870454,
+     4,
+     32
+    ]
+   },
+   "output": {
+    "value": 1.9491102108348182
+   }
+  },
+  {
+   "input": {
+    "unit": "U27",
+    "args": [
+     "clock",
+     0.1,
+     -7,
+     18446744073709551615
+    ]
+   },
+   "output": {
+    "value": -0.7000000000000001
+   }
+  },
+  {
+   "input": {
+    "unit": "U27",
+    "args": [
+     "",
+     8.5e-12,
+     36,
+     3
+    ]
+   },
+   "output": {
+    "value": 3.06e-10
+   }
+  },
+  {
+   "input": {
+    "unit": "U27",
+    "args": [
+     "",
+     1000000.0,
+     1000000,
+     4
+    ]
+   },
+   "output": {
+    "value": 1000000000000.0
+   }
+  },
+  {
+   "input": {
+    "unit": "U27",
+    "args": [
+     "a",
+     0.3,
+     3,
+     1
+    ]
+   },
+   "output": {
+    "value": 0.8999999999999999
+   }
+  },
+  {
+   "input": {
+    "unit": "U27",
+    "args": [
+     "a",
+     1.0,
+     -1,
+     59
+    ]
+   },
+   "output": {
+    "value": -1.0
+   }
+  },
+  {
+   "input": {
+    "unit": "U27",
+    "args": [
+     "a",
+     0.0,
+     -1,
+     3
+    ]
+   },
+   "output": {
+    "value": -0.0
+   }
+  },
+  {
+   "input": {
+    "unit": "U28",
+    "args": [
+     "a",
+     1e-300,
+     36,
+     4
+    ]
+   },
+   "output": {
+    "value": 1.44e-298
+   }
+  },
+  {
+   "input": {
+    "unit": "U28",
+    "args": [
+     "",
+     0.1,
+     18446744073709551615,
+     -7
+    ]
+   },
+   "output": {
+    "value": -1.2912720851596687e+19
+   }
+  },
+  {
+   "input": {
+    "unit": "U28",
+    "args": [
+     "clock",
+     0.3,
+     32,
+     18
+    ]
+   },
+   "output": {
+    "value": 172.79999999999998
+   }
+  },
+  {
+   "input": {
+    "unit": "U28",
+    "args": [
+     "пример",
+     0.3,
+     1010406809547,
+     36
+    ]
+   },
+   "output": {
+    "value": 10912393543107.6
+   }
+  },
+  {
+   "input": {
+    "unit": "U28",
+    "args": [
+     "",
+     3.3e-07,
+     32,
+     4
+    ]
+   },
+   "output": {
+    "value": 4.224e-05
+   }
+  },
+  {
+   "input": {
+    "unit": "U28",
+    "args": [
+     "",
+     0.3,
+     1000000,
+     -7
+    ]
+   },
+   "output": {
+    "value": -2100000.0
+   }
+  },
+  {
+   "input": {
+    "unit": "U28",
+    "args": [
+     "clock",
+     3.3e-07,
+     -1,
+     0
+    ]
+   },
+   "output": {
+    "value": -0.0
+   }
+  },
+  {
+   "input": {
+    "unit": "U29",
+    "args": [
+     "clock",
+     0.3,
+     36,
+     4,
+     1
+    ]
+   },
+   "output": {
+    "value": 43.199999999999996
+   }
+  },
+  {
+   "input": {
+    "unit": "U29",
+    "args": [
+     "пример",
+     3.3e-07,
+     477973888965,
+     1000000,
+     18446744073709551615
+    ]
+   },
+   "output": {
+    "value": 2.9096304612054966e+30
+   }
+  },
+  {
+   "input": {
+    "unit": "U29",
+    "args": [
+     "a",
+     0.1,
+     1000000,
+     32,
+     -1
+    ]
+   },
+   "output": {
+    "value": -3200000.0
+   }
+  },
+  {
+   "input": {
+    "unit": "U29",
+    "args": [
+     "",
+     8.5e-06,
+     4,
+     -9223372036854775808,
+     9007199254740991
+    ]
+   },
+   "output": {
+    "value": -2.8246094910429456e+30
+   }
+  },
+  {
+   "input": {
+    "unit": "U29",
+    "args": [
+     "",
+     0.1,
+     32,
+     1,
+     -2
+    ]
+   },
+   "output": {
+    "value": -6.4
+   }
+  },
+  {
+   "input": {
+    "unit": "U29",
+    "args": [
+     "",
+     8.5e-12,
+     -1,
+     -7,
+     1000000
+    ]
+   },
+   "output": {
+    "value": 5.95e-05
+   }
+  },
+  {
+   "input": {
+    "unit": "U29",
+    "args": [
+     "пример",
+     1000000.0,
+     0,
+     -2,
+     3
+    ]
+   },
+   "output": {
+    "value": -0.0
+   }
+  },
+  {
+   "input": {
+    "unit": "U30",
+    "args": [
+     5e-324,
+     36,
+     -2
+    ]
+   },
+   "output": {
+    "value": {
+     "sync": -4.4e-323,
+     "execute": 1.83e-322,
+     "vote": 5e-324,
+     "verify": 1.8e-322,
+     "total": 3.2e-322
+    }
+   }
+  },
+  {
+   "input": {
+    "unit": "U30",
+    "args": [
+     1.0,
+     36,
+     3
+    ]
+   },
+   "output": {
+    "value": {
+     "sync": 6.0,
+     "execute": 37.0,
+     "vote": 1.0,
+     "verify": 36.0,
+     "total": 80.0
+    }
+   }
+  },
+  {
+   "input": {
+    "unit": "U30",
+    "args": [
+     0.0,
+     32,
+     4
+    ]
+   },
+   "output": {
+    "value": {
+     "sync": 0.0,
+     "execute": 0.0,
+     "vote": 0.0,
+     "verify": 0.0,
+     "total": 0.0
+    }
+   }
+  },
+  {
+   "input": {
+    "unit": "U30",
+    "args": [
+     8.5e-12,
+     36,
+     4
+    ]
+   },
+   "output": {
+    "value": {
+     "sync": 3.825e-11,
+     "execute": 3.145e-10,
+     "vote": 8.5e-12,
+     "verify": 3.06e-10,
+     "total": 6.672499999999999e-10
+    }
+   }
+  },
+  {
+   "input": {
+    "unit": "U30",
+    "args": [
+     8.5e-06,
+     18446744073709551614,
+     9007199254740993
+    ]
+   },
+   "output": {
+    "value": {
+     "sync": 0.008704,
+     "execute": 156797324626531.2,
+     "vote": 8.5e-06,
+     "verify": 156797324626531.2,
+     "total": 313594649253062.4
+    }
+   }
+  },
+  {
+   "input": {
+    "unit": "U30",
+    "args": [
+     0.3,
+     -1,
+     4
+    ]
+   },
+   "output": {
+    "value": {
+     "sync": -0.0375,
+     "execute": 0.0,
+     "vote": 0.3,
+     "verify": -0.3,
+     "total": -0.0375
+    }
+   }
+  },
+  {
+   "input": {
+    "unit": "U30",
+    "args": [
+     1e-300,
+     -1,
+     -2
+    ]
+   },
+   "output": {
+    "value": {
+     "sync": 2.5e-301,
+     "execute": 0.0,
+     "vote": 1e-300,
+     "verify": -1e-300,
+     "total": 2.5e-301
+    }
+   }
+  },
+  {
+   "input": {
+    "unit": "U30",
+    "args": [
+     0.9125984500117779,
+     18446744073709551614,
+     32
+    ]
+   },
+   "output": {
+    "value": {
+     "sync": 2.6303859452236384e+17,
+     "execute": 1.6834470049431286e+19,
+     "vote": 0.9125984500117779,
+     "verify": 1.6834470049431286e+19,
+     "total": 3.3931978693384933e+19
+    }
+   }
+  },
+  {
+   "input": {
+    "unit": "U30",
+    "args": [
+     8.5e-12,
+     36,
+     32
+    ]
+   },
+   "output": {
+    "value": {
+     "sync": 4.78125e-12,
+     "execute": 3.145e-10,
+     "vote": 8.5e-12,
+     "verify": 3.06e-10,
+     "total": 6.337812499999999e-10
+    }
+   }
+  },
+  {
+   "input": {
+    "unit": "U30",
+    "args": [
+     0.3,
+     0,
+     0
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U30",
+    "args": [
+     1e-300,
+     32,
+     0
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U31",
+    "args": [
+     -204,
+     97050,
+     194,
+     -193,
+     111,
+     39
+    ]
+   },
+   "output": {
+    "value": 36
+   }
+  },
+  {
+   "input": {
+    "unit": "U31",
+    "args": [
+     -9348311173302920154,
+     74170,
+     17296840207373878232,
+     12575170099319356783,
+     3679250349694072045,
+     7274438356034524983
+    ]
+   },
+   "output": {
+    "value": 1172062353071849472
+   }
+  },
+  {
+   "input": {
+    "unit": "U31",
+    "args": [
+     65535,
+     70000,
+     43690,
+     52428,
+     61680,
+     65280
+    ]
+   },
+   "output": {
+    "value": 4464
+   }
+  },
+  {
+   "input": {
+    "unit": "U31",
+    "args": [
+     -1,
+     -1,
+     -2,
+     -3,
+     -3,
+     -9
+    ]
+   },
+   "output": {
+    "value": -1
+   }
+  },
+  {
+   "input": {
+    "unit": "U31",
+    "args": [
+     3604083744665858277,
+     -43141,
+     17434588206668493530,
+     7159347251443388299,
+     13729812598731701825,
+     5615894058040993335
+    ]
+   },
+   "output": {
+    "value": 1298239635780096229
+   }
+  },
+  {
+   "input": {
+    "unit": "U31",
+    "args": [
+     18446744073709551615,
+     118234,
+     7658423859335575470,
+     7537124450877865105,
+     -18363735476014251788,
+     5835121735075033195
+    ]
+   },
+   "output": {
+    "value": 8907115942333151121
+   }
+  },
+  {
+   "input": {
+    "unit": "U32",
+    "args": [
+     [
+      12145,
+      443,
+      14,
+      2422,
+      19733,
+      3442,
+      20,
+      15,
+      325,
+      22816,
+      15,
+      819,
+      16,
+      3,
+      1,
+      64,
+      24645,
+      53,
+      14702,
+      101,
+      8,
+      28,
+      1035,
+      9,
+      7,
+      5728
+     ],
+     16
+    ]
+   },
+   "output": {
+    "value": [
+     30109075,
+     21245102,
+     19858908,
+     15991942,
+     2234491,
+     34474539,
+     34439465,
+     2,
+     265019,
+     33556481,
+     37748785,
+     262713,
+     33817088,
+     327681,
+     66064,
+     0
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U32",
+    "args": [
+     [
+      1,
+      1,
+      2,
+      0,
+      3,
+      3,
+      0,
+      0,
+      2,
+      3,
+      3,
+      2,
+      1,
+      1,
+      1,
+      3
+     ],
+     8
+    ]
+   },
+   "output": {
+    "value": [
+     63027,
+     36660,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U32",
+    "args": [
+     [
+      1099511627775
+     ],
+     40
+    ]
+   },
+   "output": {
+    "value": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U32",
+    "args": [
+     [
+      15,
+      0,
+      1934,
+      0,
+      1846,
+      42,
+      1445,
+      46,
+      22,
+      1
+     ],
+     17
+    ]
+   },
+   "output": {
+    "value": [
+     577,
+     437,
+     469,
+     165,
+     272,
+     240,
+     0,
+     68,
+     84,
+     20,
+     84,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U32",
+    "args": [
+     [
+      5
+     ],
+     64
+    ]
+   },
+   "output": {
+    "value": [
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U32",
+    "args": [
+     [
+      1
+     ],
+     1
+    ]
+   },
+   "output": {
+    "value": [
+     1
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U32",
+    "args": [
+     [
+      0,
+      0
+     ],
+     0
+    ]
+   },
+   "output": {
+    "value": []
+   }
+  },
+  {
+   "input": {
+    "unit": "U32",
+    "args": [
+     [
+      0
+     ],
+     -1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U32",
+    "args": [
+     [
+      -1
+     ],
+     4
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U33",
+    "args": [
+     [
+      16260195,
+      3,
+      3,
+      12758034,
+      5287641,
+      16573849,
+      26425351,
+      7,
+      6659534686
+     ],
+     25
+    ]
+   },
+   "output": {
+    "value": [
+     247,
+     463,
+     448,
+     304,
+     312,
+     1,
+     273,
+     48,
+     288,
+     272,
+     313,
+     345,
+     65,
+     376,
+     288,
+     56,
+     64,
+     72,
+     32,
+     33,
+     369,
+     289,
+     313,
+     361,
+     64
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U33",
+    "args": [
+     [
+      7,
+      1,
+      3,
+      0,
+      2161,
+      998,
+      3264,
+      3394,
+      5,
+      4,
+      2,
+      965,
+      6,
+      0,
+      2834,
+      5,
+      3,
+      7,
+      3,
+      2,
+      963,
+      3,
+      2,
+      2132,
+      2,
+      0,
+      0,
+      6,
+      7,
+      5,
+      1,
+      2,
+      1679,
+      6,
+      339,
+      1993,
+      0,
+      5,
+      2060,
+      1715,
+      5,
+      0
+     ],
+     3
+    ]
+   },
+   "output": {
+    "value": [
+     1844423657751,
+     582395843749,
+     1525661473569
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U33",
+    "args": [
+     [
+      403,
+      0,
+      106,
+      203,
+      1,
+      273,
+      2,
+      3,
+      1,
+      0,
+      126,
+      0,
+      2,
+      780,
+      5,
+      0,
+      1,
+      6,
+      1,
+      407
+     ],
+     1
+    ]
+   },
+   "output": {
+    "value": [
+     868793
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U33",
+    "args": [
+     [
+      5893977125813452,
+      978933033332,
+      951669481832182
+     ],
+     44
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     4,
+     7,
+     1,
+     6,
+     6,
+     7,
+     5,
+     2,
+     4,
+     5,
+     7,
+     5,
+     7,
+     5,
+     3,
+     1,
+     0,
+     3,
+     4,
+     2,
+     7,
+     7,
+     3,
+     4,
+     0,
+     3,
+     3,
+     5,
+     3,
+     7,
+     6,
+     6,
+     3,
+     0,
+     5,
+     0,
+     2,
+     2,
+     7,
+     4,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U33",
+    "args": [
+     [],
+     5
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U33",
+    "args": [
+     [
+      34573,
+      0,
+      5,
+      4152,
+      29704,
+      44804,
+      588,
+      43737927,
+      44099,
+      75263,
+      99102,
+      129056,
+      6,
+      5,
+      56180208,
+      115802,
+      25965187,
+      6,
+      0,
+      3,
+      20115077,
+      4787430
+     ],
+     17
+    ]
+   },
+   "output": {
+    "value": [
+     1647493,
+     2856832,
+     3290853,
+     34393,
+     50696,
+     2116104,
+     2147264,
+     3228160,
+     18081,
+     1115361,
+     3195697,
+     3164448,
+     83992,
+     1133488,
+     1083536,
+     1084705,
+     2150016
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U33",
+    "args": [
+     [
+      7,
+      5
+     ],
+     0
+    ]
+   },
+   "output": {
+    "value": []
+   }
+  },
+  {
+   "input": {
+    "unit": "U33",
+    "args": [
+     [
+      0
+     ],
+     -1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U33",
+    "args": [
+     [
+      5
+     ],
+     -1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U34",
+    "args": [
+     567315657923092886,
+     96
+    ]
+   },
+   "output": {
+    "value": 1
+   }
+  },
+  {
+   "input": {
+    "unit": "U34",
+    "args": [
+     12333319088007467233349468160,
+     34
+    ]
+   },
+   "output": {
+    "value": 34
+   }
+  },
+  {
+   "input": {
+    "unit": "U34",
+    "args": [
+     12779552468668650518216704,
+     29
+    ]
+   },
+   "output": {
+    "value": 26
+   }
+  },
+  {
+   "input": {
+    "unit": "U34",
+    "args": [
+     8,
+     130
+    ]
+   },
+   "output": {
+    "value": 3
+   }
+  },
+  {
+   "input": {
+    "unit": "U34",
+    "args": [
+     12,
+     64
+    ]
+   },
+   "output": {
+    "value": 2
+   }
+  },
+  {
+   "input": {
+    "unit": "U34",
+    "args": [
+     18446744073709551616,
+     63
+    ]
+   },
+   "output": {
+    "value": 63
+   }
+  },
+  {
+   "input": {
+    "unit": "U35",
+    "args": [
+     363972062945494943,
+     [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13
+     ]
+    ]
+   },
+   "output": {
+    "value": 1
+   }
+  },
+  {
+   "input": {
+    "unit": "U35",
+    "args": [
+     2817628587,
+     [
+      2,
+      3,
+      5
+     ]
+    ]
+   },
+   "output": {
+    "value": 939209529
+   }
+  },
+  {
+   "input": {
+    "unit": "U35",
+    "args": [
+     871476314,
+     [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19
+     ]
+    ]
+   },
+   "output": {
+    "value": 435738157
+   }
+  },
+  {
+   "input": {
+    "unit": "U35",
+    "args": [
+     7364577,
+     [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+     ]
+    ]
+   },
+   "output": {
+    "value": 2454859
+   }
+  },
+  {
+   "input": {
+    "unit": "U35",
+    "args": [
+     743267894,
+     [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19
+     ]
+    ]
+   },
+   "output": {
+    "value": 371633947
+   }
+  },
+  {
+   "input": {
+    "unit": "U35",
+    "args": [
+     3201439984,
+     [
+      2,
+      3,
+      5,
+      7
+     ]
+    ]
+   },
+   "output": {
+    "value": 1600719992
+   }
+  },
+  {
+   "input": {
+    "unit": "U35",
+    "args": [
+     10,
+     [
+      3,
+      0
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U35",
+    "args": [
+     10,
+     [
+      0
+     ]
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U36",
+    "args": [
+     9
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     5,
+     2,
+     7,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U36",
+    "args": [
+     4
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     1,
+     2,
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U36",
+    "args": [
+     16
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     5,
+     2,
+     7,
+     2,
+     3,
+     2,
+     11,
+     2,
+     13,
+     2,
+     3,
+     2
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U36",
+    "args": [
+     24
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     5,
+     2,
+     7,
+     2,
+     3,
+     2,
+     11,
+     2,
+     13,
+     2,
+     3,
+     2,
+     17,
+     2,
+     19,
+     2,
+     3,
+     2,
+     23,
+     2
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U36",
+    "args": [
+     12
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     5,
+     2,
+     7,
+     2,
+     3,
+     2,
+     11,
+     2
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U36",
+    "args": [
+     29
+    ]
+   },
+   "output": {
+    "value": [
+     0,
+     1,
+     2,
+     3,
+     2,
+     5,
+     2,
+     7,
+     2,
+     3,
+     2,
+     11,
+     2,
+     13,
+     2,
+     3,
+     2,
+     17,
+     2,
+     19,
+     2,
+     3,
+     2,
+     23,
+     2,
+     5,
+     2,
+     3,
+     2,
+     29
+    ]
+   }
+  },
+  {
+   "input": {
+    "unit": "U36",
+    "args": [
+     -3
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  },
+  {
+   "input": {
+    "unit": "U36",
+    "args": [
+     -1
+    ]
+   },
+   "output": {
+    "error": true
+   }
+  }
+ ]
+}

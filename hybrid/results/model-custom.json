@@ -1,0 +1,51 @@
+{
+  "model": "qwen/qwen3-4b-2507",
+  "tool": "veer_check",
+  "answer": "\u0417\u043d\u0430\u0447\u0435\u043d\u0438\u0435, \u043a\u043e\u0442\u043e\u0440\u043e\u0435 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043b \u0433\u0438\u0431\u0440\u0438\u0434 \u043f\u043e\u0441\u043b\u0435 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0438, \u2014 \u044d\u0442\u043e 2858853737.",
+  "facts": {
+    "verified": true,
+    "model": {
+      "ticks": 12,
+      "formula": "^^e&AC&dB",
+      "raw": 2858853737,
+      "effective": 2858853737,
+      "vote": 2858852454,
+      "known_mask": 4294967295,
+      "locked": 4281593904,
+      "forks": []
+    },
+    "checks": 768,
+    "event": {
+      "operands": [
+        248,
+        16
+      ],
+      "limit": 544,
+      "after": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "accepted": false,
+      "used": 264,
+      "shadow": 264,
+      "audit": {
+        "expected": 264,
+        "decoded": 9,
+        "range_ok": true,
+        "consistent": true,
+        "mismatched_moduli": [
+          16,
+          31
+        ],
+        "matches_operands": false,
+        "used": 264,
+        "used_ok": true
+      }
+    },
+    "recorded_words": 1,
+    "reconstructed_scores": 767,
+    "trace_mismatches": 1
+  }
+}

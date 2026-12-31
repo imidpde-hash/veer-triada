@@ -1,0 +1,171 @@
+{
+  "kit": {
+    "VEER-portable-1.1.zip": "6469f329e9f91fb4d1c2ae14bd7f656774c045188d1b0b38296157f02dc85500"
+  },
+  "runs": [
+    {
+      "label": "Игровой ПК",
+      "cpu": "Intel Core i9-12900KF",
+      "match": true,
+      "version": "1.1.0",
+      "os": "Windows",
+      "machine": "AMD64",
+      "python": "3.15.2",
+      "implementation": "CPython",
+      "mini": "35236bc69c0cbb29d4d7dc4fe23f064d0b2574f57669333bf359279b43fdec5e",
+      "parity": "365895821cbd202688da00051b1e55f42afe59841528cb8bbb788bd99be95391",
+      "control": {
+        "swarm": 752,
+        "lookup": 817,
+        "table": 501,
+        "functions": 128,
+        "total": 1024,
+        "wins": 25,
+        "ties": 49,
+        "losses": 54
+      },
+      "elapsedSeconds": 13.299,
+      "sources": {
+        "reproduce.py": "67c17bb962084639165f4c6e537a8ea9581870253f2fbfad6f6f0a0f3232eb64",
+        "veer_mini.py": "5c055227da7964565fff77b3a88d90ba9387b72978c9e80cd67a5ceb415f2625",
+        "veer/__init__.py": "e388d07f5234e207b3995a873d8df433670572cc59ebf71574d2d87d92208d6c",
+        "veer/bench.py": "00973bf5bf49d098f568e3290616bf88db053b0f412b87c5fd5fe591952734d8",
+        "veer/engine.py": "907285de9c09eb59cbface65fbb66fe23a8a35954c87220163ee2ca4812cb493",
+        "veer/formula.py": "7d1e2703c972636d89c0f5199c43a77592a3c95da49c2e855d7f5c2b7b42c26a",
+        "veer/lab.py": "37c11bcf78b03154e0815df2565ea3963aa68f1a50d985f20688a00075ab5f0f",
+        "veer/research.py": "f71fbf5d656e21368be3ebf26e903a0df8c33436836fe73df4278c3038881331"
+      },
+      "outputs": {
+        "mini.csv": "0563199cf37d0f1686d2f57fed24c7762d3d845e7a29ccdb5b0b063a85072cd2",
+        "blind.csv": "e03644cdd5406611b912648dca8a694142e5cedc889844120706f30c25c8bed2",
+        "holdout.csv": "3df11753c99c43adeb8ea306ecdef0cdedb8a6850ee56a876931bc79a579528a",
+        "summary.json": "0269f0b8038f596685e6f54e352bcb9d7b7dd3761a93869295d396b38f1673b0",
+        "control.csv": "19e58282d987e7d09a0acd4a3742c93b0fabcf8b435a7591e53ce8a193b1237d",
+        "control.json": "3e72b3293a6a843e002958a10245cf7ca0f5a878501c04f4a4efb75581616da2"
+      }
+    },
+    {
+      "label": "NUCBOX M8",
+      "cpu": "AMD Ryzen 5 PRO 6650H",
+      "match": true,
+      "version": "1.1.0",
+      "os": "Windows",
+      "machine": "AMD64",
+      "python": "3.15.1",
+      "implementation": "CPython",
+      "mini": "35236bc69c0cbb29d4d7dc4fe23f064d0b2574f57669333bf359279b43fdec5e",
+      "parity": "365895821cbd202688da00051b1e55f42afe59841528cb8bbb788bd99be95391",
+      "control": {
+        "swarm": 752,
+        "lookup": 817,
+        "table": 501,
+        "functions": 128,
+        "total": 1024,
+        "wins": 25,
+        "ties": 49,
+        "losses": 54
+      },
+      "elapsedSeconds": 14.644,
+      "sources": {
+        "reproduce.py": "67c17bb962084639165f4c6e537a8ea9581870253f2fbfad6f6f0a0f3232eb64",
+        "veer_mini.py": "5c055227da7964565fff77b3a88d90ba9387b72978c9e80cd67a5ceb415f2625",
+        "veer/__init__.py": "e388d07f5234e207b3995a873d8df433670572cc59ebf71574d2d87d92208d6c",
+        "veer/bench.py": "00973bf5bf49d098f568e3290616bf88db053b0f412b87c5fd5fe591952734d8",
+        "veer/engine.py": "907285de9c09eb59cbface65fbb66fe23a8a35954c87220163ee2ca4812cb493",
+        "veer/formula.py": "7d1e2703c972636d89c0f5199c43a77592a3c95da49c2e855d7f5c2b7b42c26a",
+        "veer/lab.py": "37c11bcf78b03154e0815df2565ea3963aa68f1a50d985f20688a00075ab5f0f",
+        "veer/research.py": "f71fbf5d656e21368be3ebf26e903a0df8c33436836fe73df4278c3038881331"
+      },
+      "outputs": {
+        "mini.csv": "0563199cf37d0f1686d2f57fed24c7762d3d845e7a29ccdb5b0b063a85072cd2",
+        "blind.csv": "e03644cdd5406611b912648dca8a694142e5cedc889844120706f30c25c8bed2",
+        "holdout.csv": "3df11753c99c43adeb8ea306ecdef0cdedb8a6850ee56a876931bc79a579528a",
+        "summary.json": "0269f0b8038f596685e6f54e352bcb9d7b7dd3761a93869295d396b38f1673b0",
+        "control.csv": "19e58282d987e7d09a0acd4a3742c93b0fabcf8b435a7591e53ce8a193b1237d",
+        "control.json": "3e72b3293a6a843e002958a10245cf7ca0f5a878501c04f4a4efb75581616da2"
+      }
+    },
+    {
+      "label": "ASUS UX303LB",
+      "cpu": "Intel Core i5-5200U",
+      "match": true,
+      "version": "1.1.0",
+      "os": "Windows",
+      "machine": "AMD64",
+      "python": "3.14.6",
+      "implementation": "CPython",
+      "mini": "35236bc69c0cbb29d4d7dc4fe23f064d0b2574f57669333bf359279b43fdec5e",
+      "parity": "365895821cbd202688da00051b1e55f42afe59841528cb8bbb788bd99be95391",
+      "control": {
+        "swarm": 752,
+        "lookup": 817,
+        "table": 501,
+        "functions": 128,
+        "total": 1024,
+        "wins": 25,
+        "ties": 49,
+        "losses": 54
+      },
+      "elapsedSeconds": 36.751,
+      "sources": {
+        "reproduce.py": "67c17bb962084639165f4c6e537a8ea9581870253f2fbfad6f6f0a0f3232eb64",
+        "veer_mini.py": "5c055227da7964565fff77b3a88d90ba9387b72978c9e80cd67a5ceb415f2625",
+        "veer/__init__.py": "e388d07f5234e207b3995a873d8df433670572cc59ebf71574d2d87d92208d6c",
+        "veer/bench.py": "00973bf5bf49d098f568e3290616bf88db053b0f412b87c5fd5fe591952734d8",
+        "veer/engine.py": "907285de9c09eb59cbface65fbb66fe23a8a35954c87220163ee2ca4812cb493",
+        "veer/formula.py": "7d1e2703c972636d89c0f5199c43a77592a3c95da49c2e855d7f5c2b7b42c26a",
+        "veer/lab.py": "37c11bcf78b03154e0815df2565ea3963aa68f1a50d985f20688a00075ab5f0f",
+        "veer/research.py": "f71fbf5d656e21368be3ebf26e903a0df8c33436836fe73df4278c3038881331"
+      },
+      "outputs": {
+        "mini.csv": "0563199cf37d0f1686d2f57fed24c7762d3d845e7a29ccdb5b0b063a85072cd2",
+        "blind.csv": "e03644cdd5406611b912648dca8a694142e5cedc889844120706f30c25c8bed2",
+        "holdout.csv": "3df11753c99c43adeb8ea306ecdef0cdedb8a6850ee56a876931bc79a579528a",
+        "summary.json": "0269f0b8038f596685e6f54e352bcb9d7b7dd3761a93869295d396b38f1673b0",
+        "control.csv": "19e58282d987e7d09a0acd4a3742c93b0fabcf8b435a7591e53ce8a193b1237d",
+        "control.json": "3e72b3293a6a843e002958a10245cf7ca0f5a878501c04f4a4efb75581616da2"
+      }
+    },
+    {
+      "label": "Игровой ПК · Docker",
+      "cpu": "Intel Core i9-12900KF",
+      "match": true,
+      "version": "1.1.0",
+      "os": "Linux",
+      "machine": "x86_64",
+      "python": "3.12.16",
+      "implementation": "CPython",
+      "mini": "35236bc69c0cbb29d4d7dc4fe23f064d0b2574f57669333bf359279b43fdec5e",
+      "parity": "365895821cbd202688da00051b1e55f42afe59841528cb8bbb788bd99be95391",
+      "control": {
+        "swarm": 752,
+        "lookup": 817,
+        "table": 501,
+        "functions": 128,
+        "total": 1024,
+        "wins": 25,
+        "ties": 49,
+        "losses": 54
+      },
+      "elapsedSeconds": 15.187,
+      "sources": {
+        "reproduce.py": "67c17bb962084639165f4c6e537a8ea9581870253f2fbfad6f6f0a0f3232eb64",
+        "veer_mini.py": "5c055227da7964565fff77b3a88d90ba9387b72978c9e80cd67a5ceb415f2625",
+        "veer/__init__.py": "e388d07f5234e207b3995a873d8df433670572cc59ebf71574d2d87d92208d6c",
+        "veer/bench.py": "00973bf5bf49d098f568e3290616bf88db053b0f412b87c5fd5fe591952734d8",
+        "veer/engine.py": "907285de9c09eb59cbface65fbb66fe23a8a35954c87220163ee2ca4812cb493",
+        "veer/formula.py": "7d1e2703c972636d89c0f5199c43a77592a3c95da49c2e855d7f5c2b7b42c26a",
+        "veer/lab.py": "37c11bcf78b03154e0815df2565ea3963aa68f1a50d985f20688a00075ab5f0f",
+        "veer/research.py": "f71fbf5d656e21368be3ebf26e903a0df8c33436836fe73df4278c3038881331"
+      },
+      "outputs": {
+        "mini.csv": "0563199cf37d0f1686d2f57fed24c7762d3d845e7a29ccdb5b0b063a85072cd2",
+        "blind.csv": "e03644cdd5406611b912648dca8a694142e5cedc889844120706f30c25c8bed2",
+        "holdout.csv": "3df11753c99c43adeb8ea306ecdef0cdedb8a6850ee56a876931bc79a579528a",
+        "summary.json": "0269f0b8038f596685e6f54e352bcb9d7b7dd3761a93869295d396b38f1673b0",
+        "control.csv": "19e58282d987e7d09a0acd4a3742c93b0fabcf8b435a7591e53ce8a193b1237d",
+        "control.json": "3e72b3293a6a843e002958a10245cf7ca0f5a878501c04f4a4efb75581616da2"
+      }
+    }
+  ]
+}

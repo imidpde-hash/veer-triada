@@ -1,0 +1,2447 @@
+{
+  "root": "<local-path>",
+  "files": 31,
+  "lines": 5148,
+  "functions": 237,
+  "logic": [
+    {
+      "module": "netlist_re",
+      "name": "_graph",
+      "init": 0,
+      "params": [
+        {
+          "name": "module",
+          "type": null
+        }
+      ],
+      "lines": 24,
+      "calls": []
+    },
+    {
+      "module": "netlist_re",
+      "name": "_longest",
+      "init": 0,
+      "params": [
+        {
+          "name": "cells",
+          "type": null
+        },
+        {
+          "name": "order",
+          "type": null
+        },
+        {
+          "name": "driver",
+          "type": null
+        },
+        {
+          "name": "sinks",
+          "type": null
+        },
+        {
+          "name": "wl",
+          "type": null
+        },
+        {
+          "name": "wc",
+          "type": null
+        }
+      ],
+      "lines": 10,
+      "calls": []
+    },
+    {
+      "module": "netlist_re",
+      "name": "_order",
+      "init": 0,
+      "params": [
+        {
+          "name": "cells",
+          "type": null
+        }
+      ],
+      "lines": 16,
+      "calls": []
+    },
+    {
+      "module": "triada.lpd",
+      "name": "Result.verified",
+      "init": 6,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "answer",
+          "type": "int"
+        },
+        {
+          "name": "spf",
+          "type": "int"
+        },
+        {
+          "name": "path",
+          "type": "str"
+        },
+        {
+          "name": "counters",
+          "type": "Counters"
+        },
+        {
+          "name": "checks",
+          "type": "dict"
+        }
+      ],
+      "lines": 2,
+      "calls": []
+    },
+    {
+      "module": "triada.programs",
+      "name": "figure8_data",
+      "init": 0,
+      "params": [
+        {
+          "name": "N",
+          "type": "int"
+        },
+        {
+          "name": "ring",
+          "type": "Ring"
+        }
+      ],
+      "lines": 8,
+      "calls": [
+        "triada.ring.Ring.__init__",
+        "triada.ring.Ring.encode"
+      ]
+    },
+    {
+      "module": "triada.programs",
+      "name": "kilburn_data",
+      "init": 0,
+      "params": [
+        {
+          "name": "N",
+          "type": "int"
+        },
+        {
+          "name": "ring",
+          "type": "Ring"
+        }
+      ],
+      "lines": 5,
+      "calls": [
+        "triada.ring.Ring.__init__",
+        "triada.ring.Ring.encode"
+      ]
+    },
+    {
+      "module": "triada.ring",
+      "name": "Ring.add",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "canonical_zero",
+          "type": "bool"
+        },
+        {
+          "name": "a",
+          "type": "int"
+        },
+        {
+          "name": "b",
+          "type": "int"
+        }
+      ],
+      "lines": 5,
+      "calls": [
+        "triada.ring.Ring.__init__",
+        "triada.ring.Ring.norm"
+      ]
+    },
+    {
+      "module": "triada.ring",
+      "name": "Ring.ctz",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "canonical_zero",
+          "type": "bool"
+        },
+        {
+          "name": "a",
+          "type": "int"
+        }
+      ],
+      "lines": 6,
+      "calls": [
+        "triada.ring.Ring.__init__"
+      ]
+    },
+    {
+      "module": "triada.ring",
+      "name": "Ring.decode",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "canonical_zero",
+          "type": "bool"
+        },
+        {
+          "name": "a",
+          "type": "int"
+        }
+      ],
+      "lines": 3,
+      "calls": [
+        "triada.ring.Ring.__init__"
+      ]
+    },
+    {
+      "module": "triada.ring",
+      "name": "Ring.encode",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "canonical_zero",
+          "type": "bool"
+        },
+        {
+          "name": "v",
+          "type": "int"
+        }
+      ],
+      "lines": 5,
+      "calls": [
+        "triada.ring.Ring.__init__",
+        "triada.ring.Ring.neg"
+      ]
+    },
+    {
+      "module": "triada.ring",
+      "name": "Ring.is_negative",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "canonical_zero",
+          "type": "bool"
+        },
+        {
+          "name": "a",
+          "type": "int"
+        }
+      ],
+      "lines": 2,
+      "calls": [
+        "triada.ring.Ring.__init__"
+      ]
+    },
+    {
+      "module": "triada.ring",
+      "name": "Ring.neg",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "canonical_zero",
+          "type": "bool"
+        },
+        {
+          "name": "a",
+          "type": "int"
+        }
+      ],
+      "lines": 3,
+      "calls": [
+        "triada.ring.Ring.__init__",
+        "triada.ring.Ring.norm"
+      ]
+    },
+    {
+      "module": "triada.ring",
+      "name": "Ring.norm",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "canonical_zero",
+          "type": "bool"
+        },
+        {
+          "name": "x",
+          "type": "int"
+        }
+      ],
+      "lines": 5,
+      "calls": [
+        "triada.ring.Ring.__init__"
+      ]
+    },
+    {
+      "module": "triada.ring",
+      "name": "Ring.residue",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "canonical_zero",
+          "type": "bool"
+        },
+        {
+          "name": "a",
+          "type": "int"
+        }
+      ],
+      "lines": 3,
+      "calls": [
+        "triada.ring.Ring.__init__"
+      ]
+    },
+    {
+      "module": "triada.ring",
+      "name": "Ring.rot",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "canonical_zero",
+          "type": "bool"
+        },
+        {
+          "name": "a",
+          "type": "int"
+        },
+        {
+          "name": "k",
+          "type": "int"
+        }
+      ],
+      "lines": 5,
+      "calls": [
+        "triada.ring.Ring.__init__",
+        "triada.ring.Ring.norm"
+      ]
+    },
+    {
+      "module": "triada.ring",
+      "name": "Ring.sub",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "canonical_zero",
+          "type": "bool"
+        },
+        {
+          "name": "a",
+          "type": "int"
+        },
+        {
+          "name": "b",
+          "type": "int"
+        }
+      ],
+      "lines": 2,
+      "calls": [
+        "triada.ring.Ring.__init__",
+        "triada.ring.Ring.add",
+        "triada.ring.Ring.neg"
+      ]
+    },
+    {
+      "module": "triada.ring",
+      "name": "fold",
+      "init": 0,
+      "params": [
+        {
+          "name": "x",
+          "type": "int"
+        },
+        {
+          "name": "k",
+          "type": "int"
+        }
+      ],
+      "lines": 12,
+      "calls": []
+    },
+    {
+      "module": "triada.ring",
+      "name": "nfold",
+      "init": 0,
+      "params": [
+        {
+          "name": "x",
+          "type": "int"
+        },
+        {
+          "name": "k",
+          "type": "int"
+        }
+      ],
+      "lines": 12,
+      "calls": []
+    },
+    {
+      "module": "triada.rns",
+      "name": "RNS._pick_redundant",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "redundant",
+          "type": "bool"
+        }
+      ],
+      "lines": 7,
+      "calls": [
+        "triada.rns.RNS.__init__"
+      ]
+    },
+    {
+      "module": "triada.rns",
+      "name": "RNS.add",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "redundant",
+          "type": "bool"
+        },
+        {
+          "name": "a",
+          "type": null
+        },
+        {
+          "name": "b",
+          "type": null
+        }
+      ],
+      "lines": 2,
+      "calls": [
+        "triada.rns.RNS.__init__"
+      ]
+    },
+    {
+      "module": "triada.rns",
+      "name": "RNS.consistent",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "redundant",
+          "type": "bool"
+        },
+        {
+          "name": "r",
+          "type": null
+        }
+      ],
+      "lines": 6,
+      "calls": [
+        "triada.rns.RNS.__init__"
+      ]
+    },
+    {
+      "module": "triada.rns",
+      "name": "RNS.from_rns",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "redundant",
+          "type": "bool"
+        },
+        {
+          "name": "r",
+          "type": null
+        }
+      ],
+      "lines": 3,
+      "calls": [
+        "triada.rns.RNS.__init__"
+      ]
+    },
+    {
+      "module": "triada.rns",
+      "name": "RNS.mul",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "redundant",
+          "type": "bool"
+        },
+        {
+          "name": "a",
+          "type": null
+        },
+        {
+          "name": "b",
+          "type": null
+        }
+      ],
+      "lines": 2,
+      "calls": [
+        "triada.rns.RNS.__init__"
+      ]
+    },
+    {
+      "module": "triada.rns",
+      "name": "RNS.sub",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "redundant",
+          "type": "bool"
+        },
+        {
+          "name": "a",
+          "type": null
+        },
+        {
+          "name": "b",
+          "type": null
+        }
+      ],
+      "lines": 2,
+      "calls": [
+        "triada.rns.RNS.__init__"
+      ]
+    },
+    {
+      "module": "triada.rns",
+      "name": "RNS.to_rns",
+      "init": 2,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "redundant",
+          "type": "bool"
+        },
+        {
+          "name": "x",
+          "type": "int"
+        }
+      ],
+      "lines": 4,
+      "calls": [
+        "triada.rns.RNS.__init__"
+      ]
+    },
+    {
+      "module": "triada.rns",
+      "name": "_crt",
+      "init": 0,
+      "params": [
+        {
+          "name": "moduli",
+          "type": null
+        }
+      ],
+      "lines": 4,
+      "calls": []
+    },
+    {
+      "module": "triada.sieve",
+      "name": "FoldSieve.divisors",
+      "init": 2,
+      "params": [
+        {
+          "name": "K",
+          "type": "int"
+        },
+        {
+          "name": "prime_limit",
+          "type": "int"
+        },
+        {
+          "name": "N",
+          "type": "int"
+        }
+      ],
+      "lines": 4,
+      "calls": [
+        "triada.sieve.FoldSieve.__init__",
+        "triada.sieve.FoldSieve.residue"
+      ]
+    },
+    {
+      "module": "triada.sieve",
+      "name": "FoldSieve.residue",
+      "init": 0,
+      "params": [
+        {
+          "name": "N",
+          "type": "int"
+        },
+        {
+          "name": "key",
+          "type": null
+        }
+      ],
+      "lines": 3,
+      "calls": [
+        "triada.ring.fold",
+        "triada.ring.nfold",
+        "triada.sieve.FoldSieve.__init__"
+      ]
+    },
+    {
+      "module": "triada.sieve",
+      "name": "FoldSieve.smallest_certain",
+      "init": 2,
+      "params": [
+        {
+          "name": "K",
+          "type": "int"
+        },
+        {
+          "name": "prime_limit",
+          "type": "int"
+        },
+        {
+          "name": "N",
+          "type": "int"
+        }
+      ],
+      "lines": 10,
+      "calls": [
+        "triada.sieve.FoldSieve.__init__",
+        "triada.sieve.FoldSieve.residue"
+      ]
+    },
+    {
+      "module": "triada.sieve",
+      "name": "FoldSieve.smallest_hit",
+      "init": 2,
+      "params": [
+        {
+          "name": "K",
+          "type": "int"
+        },
+        {
+          "name": "prime_limit",
+          "type": "int"
+        },
+        {
+          "name": "N",
+          "type": "int"
+        }
+      ],
+      "lines": 4,
+      "calls": [
+        "triada.sieve.FoldSieve.__init__",
+        "triada.sieve.FoldSieve.divisors"
+      ]
+    },
+    {
+      "module": "triada.sieve",
+      "name": "_prime_factors",
+      "init": 0,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        }
+      ],
+      "lines": 10,
+      "calls": []
+    },
+    {
+      "module": "triada.sieve",
+      "name": "order_of_two",
+      "init": 0,
+      "params": [
+        {
+          "name": "p",
+          "type": "int"
+        }
+      ],
+      "lines": 9,
+      "calls": [
+        "triada.sieve._prime_factors"
+      ]
+    },
+    {
+      "module": "triada.sieve",
+      "name": "primes_upto",
+      "init": 0,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        }
+      ],
+      "lines": 9,
+      "calls": []
+    },
+    {
+      "module": "triada.timing",
+      "name": "Timing.beat_s",
+      "init": 4,
+      "params": [
+        {
+          "name": "name",
+          "type": "str"
+        },
+        {
+          "name": "bit_s",
+          "type": "float"
+        },
+        {
+          "name": "bits_per_beat",
+          "type": "int"
+        },
+        {
+          "name": "beats_per_instr",
+          "type": "int"
+        }
+      ],
+      "lines": 2,
+      "calls": []
+    },
+    {
+      "module": "triada.timing",
+      "name": "Timing.instr_s",
+      "init": 4,
+      "params": [
+        {
+          "name": "name",
+          "type": "str"
+        },
+        {
+          "name": "bit_s",
+          "type": "float"
+        },
+        {
+          "name": "bits_per_beat",
+          "type": "int"
+        },
+        {
+          "name": "beats_per_instr",
+          "type": "int"
+        }
+      ],
+      "lines": 2,
+      "calls": [
+        "triada.timing.Timing.beat_s"
+      ]
+    },
+    {
+      "module": "triada.timing",
+      "name": "Timing.time",
+      "init": 4,
+      "params": [
+        {
+          "name": "name",
+          "type": "str"
+        },
+        {
+          "name": "bit_s",
+          "type": "float"
+        },
+        {
+          "name": "bits_per_beat",
+          "type": "int"
+        },
+        {
+          "name": "beats_per_instr",
+          "type": "int"
+        },
+        {
+          "name": "instructions",
+          "type": "int"
+        }
+      ],
+      "lines": 2,
+      "calls": [
+        "triada.timing.Timing.instr_s"
+      ]
+    },
+    {
+      "module": "triada.timing",
+      "name": "nuclear_trigger_budget",
+      "init": 0,
+      "params": [
+        {
+          "name": "bit_s",
+          "type": "float"
+        },
+        {
+          "name": "word_bits",
+          "type": "int"
+        },
+        {
+          "name": "eights",
+          "type": "int"
+        }
+      ],
+      "lines": 11,
+      "calls": []
+    },
+    {
+      "module": "triada.verify",
+      "name": "_ctz_reference",
+      "init": 0,
+      "params": [
+        {
+          "name": "a",
+          "type": "int"
+        },
+        {
+          "name": "n",
+          "type": "int"
+        }
+      ],
+      "lines": 5,
+      "calls": []
+    },
+    {
+      "module": "triada.verify",
+      "name": "_lpd_trial",
+      "init": 0,
+      "params": [
+        {
+          "name": "n",
+          "type": "int"
+        },
+        {
+          "name": "primes",
+          "type": "list"
+        }
+      ],
+      "lines": 7,
+      "calls": []
+    },
+    {
+      "module": "triada.verify",
+      "name": "_spf_table",
+      "init": 0,
+      "params": [
+        {
+          "name": "limit",
+          "type": "int"
+        }
+      ],
+      "lines": 8,
+      "calls": []
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_fold_exhaustive",
+      "init": 0,
+      "params": [
+        {
+          "name": "ctx",
+          "type": null
+        }
+      ],
+      "lines": 9,
+      "calls": [
+        "triada.ring.fold",
+        "triada.ring.nfold"
+      ]
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_ring_n16",
+      "init": 0,
+      "params": [
+        {
+          "name": "ctx",
+          "type": null
+        }
+      ],
+      "lines": 12,
+      "calls": [
+        "triada.ring.Ring.__init__",
+        "triada.ring.Ring.ctz",
+        "triada.ring.Ring.neg",
+        "triada.ring.Ring.residue",
+        "triada.ring.Ring.rot",
+        "triada.sieve.FoldSieve.residue",
+        "triada.verify._ctz_reference"
+      ]
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_ring_n8",
+      "init": 0,
+      "params": [
+        {
+          "name": "ctx",
+          "type": null
+        }
+      ],
+      "lines": 23,
+      "calls": [
+        "triada.ring.Ring.__init__",
+        "triada.ring.Ring.decode",
+        "triada.ring.Ring.encode",
+        "triada.ring.Ring.neg",
+        "triada.ring.Ring.residue",
+        "triada.ring.Ring.rot",
+        "triada.ring.Ring.sub",
+        "triada.rns.RNS.sub",
+        "triada.sieve.FoldSieve.residue"
+      ]
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_rns_roundtrip",
+      "init": 0,
+      "params": [
+        {
+          "name": "ctx",
+          "type": null
+        }
+      ],
+      "lines": 10,
+      "calls": [
+        "triada.rns.RNS.__init__",
+        "triada.rns.RNS.consistent",
+        "triada.rns.RNS.from_rns",
+        "triada.rns.RNS.to_rns"
+      ]
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_rrns",
+      "init": 0,
+      "params": [
+        {
+          "name": "ctx",
+          "type": null
+        }
+      ],
+      "lines": 15,
+      "calls": [
+        "triada.rns.RNS.__init__",
+        "triada.rns.RNS.consistent",
+        "triada.rns.RNS.to_rns"
+      ]
+    },
+    {
+      "module": "triada.verify",
+      "name": "dur",
+      "init": 0,
+      "params": [
+        {
+          "name": "seconds",
+          "type": "float"
+        }
+      ],
+      "lines": 6,
+      "calls": [
+        "triada.verify.num"
+      ]
+    },
+    {
+      "module": "triada.verify",
+      "name": "num",
+      "init": 0,
+      "params": [
+        {
+          "name": "x",
+          "type": null
+        },
+        {
+          "name": "digits",
+          "type": null
+        }
+      ],
+      "lines": 5,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "_residue_width",
+      "init": 0,
+      "params": [
+        {
+          "name": "modulus",
+          "type": null
+        }
+      ],
+      "lines": 2,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "_columns",
+      "init": 0,
+      "params": [
+        {
+          "name": "rows",
+          "type": null
+        },
+        {
+          "name": "names",
+          "type": null
+        }
+      ],
+      "lines": 2,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "covered_primes",
+      "init": 0,
+      "params": [
+        {
+          "name": "K",
+          "type": null
+        },
+        {
+          "name": "limit",
+          "type": null
+        }
+      ],
+      "lines": 12,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "sieve_comparator_values",
+      "init": 0,
+      "params": [
+        {
+          "name": "plan",
+          "type": null
+        }
+      ],
+      "lines": 27,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.center_proof",
+      "name": "_header",
+      "init": 0,
+      "params": [
+        {
+          "name": "ports",
+          "type": null
+        }
+      ],
+      "lines": 3,
+      "calls": [
+        "triada_rtl.center_proof.esc"
+      ]
+    },
+    {
+      "module": "triada_rtl.center_proof",
+      "name": "esc",
+      "init": 0,
+      "params": [
+        {
+          "name": "name",
+          "type": null
+        }
+      ],
+      "lines": 3,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.center_proof",
+      "name": "spec_drivers",
+      "init": 0,
+      "params": [
+        {
+          "name": "ports",
+          "type": null
+        },
+        {
+          "name": "wrong",
+          "type": null
+        }
+      ],
+      "lines": 14,
+      "calls": [
+        "triada_rtl.center_proof._header"
+      ]
+    },
+    {
+      "module": "triada_rtl.core",
+      "name": "Image.address",
+      "init": 4,
+      "params": [
+        {
+          "name": "words",
+          "type": "tuple"
+        },
+        {
+          "name": "cells",
+          "type": "tuple"
+        },
+        {
+          "name": "fold_ks",
+          "type": "tuple"
+        },
+        {
+          "name": "nfold_ks",
+          "type": "tuple"
+        },
+        {
+          "name": "name",
+          "type": "str"
+        }
+      ],
+      "lines": 2,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.core",
+      "name": "Image.memory",
+      "init": 4,
+      "params": [
+        {
+          "name": "words",
+          "type": "tuple"
+        },
+        {
+          "name": "cells",
+          "type": "tuple"
+        },
+        {
+          "name": "fold_ks",
+          "type": "tuple"
+        },
+        {
+          "name": "nfold_ks",
+          "type": "tuple"
+        },
+        {
+          "name": "data",
+          "type": "dict"
+        }
+      ],
+      "lines": 6,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "num",
+      "init": 0,
+      "params": [
+        {
+          "name": "x",
+          "type": null
+        }
+      ],
+      "lines": 2,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.exhaustive",
+      "name": "_low_columns",
+      "init": 0,
+      "params": [],
+      "lines": 11,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.exhaustive",
+      "name": "_multiples_mask",
+      "init": 0,
+      "params": [
+        {
+          "name": "p",
+          "type": null
+        }
+      ],
+      "lines": 5,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.exhaustive",
+      "name": "_residue_masks",
+      "init": 0,
+      "params": [
+        {
+          "name": "m",
+          "type": null
+        },
+        {
+          "name": "width",
+          "type": null
+        }
+      ],
+      "lines": 9,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "_error",
+      "init": 0,
+      "params": [
+        {
+          "name": "detail",
+          "type": "str"
+        }
+      ],
+      "lines": 2,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "_miter",
+      "init": 0,
+      "params": [
+        {
+          "name": "gold",
+          "type": "str"
+        },
+        {
+          "name": "gate",
+          "type": "str"
+        },
+        {
+          "name": "pairs",
+          "type": "list"
+        }
+      ],
+      "lines": 5,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "_sieve_spec",
+      "init": 0,
+      "params": [
+        {
+          "name": "K",
+          "type": null
+        }
+      ],
+      "lines": 21,
+      "calls": [
+        "triada.sieve.FoldSieve.__init__",
+        "triada_rtl.formal.sieve_cover"
+      ]
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "sieve_cover",
+      "init": 0,
+      "params": [
+        {
+          "name": "K",
+          "type": null
+        },
+        {
+          "name": "limit",
+          "type": null
+        }
+      ],
+      "lines": 13,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.gatesim",
+      "name": "_lut4",
+      "init": 0,
+      "params": [
+        {
+          "name": "m",
+          "type": null
+        },
+        {
+          "name": "init",
+          "type": null
+        },
+        {
+          "name": "i0",
+          "type": null
+        },
+        {
+          "name": "i1",
+          "type": null
+        },
+        {
+          "name": "i2",
+          "type": null
+        },
+        {
+          "name": "i3",
+          "type": null
+        }
+      ],
+      "lines": 7,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.gatesim",
+      "name": "_pack",
+      "init": 0,
+      "params": [
+        {
+          "name": "values",
+          "type": null
+        },
+        {
+          "name": "width",
+          "type": null
+        }
+      ],
+      "lines": 6,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.gatesim",
+      "name": "_param",
+      "init": 0,
+      "params": [
+        {
+          "name": "value",
+          "type": null
+        }
+      ],
+      "lines": 6,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.gatesim",
+      "name": "_unpack",
+      "init": 0,
+      "params": [
+        {
+          "name": "columns",
+          "type": null
+        },
+        {
+          "name": "count",
+          "type": null
+        }
+      ],
+      "lines": 3,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.pnr",
+      "name": "summarize",
+      "init": 0,
+      "params": [
+        {
+          "name": "r",
+          "type": null
+        }
+      ],
+      "lines": 21,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.redundancy",
+      "name": "_low_columns",
+      "init": 0,
+      "params": [],
+      "lines": 9,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "_components",
+      "init": 0,
+      "params": [
+        {
+          "name": "plan",
+          "type": null
+        },
+        {
+          "name": "only",
+          "type": null
+        },
+        {
+          "name": "variant",
+          "type": null
+        }
+      ],
+      "lines": 18,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "div_inv_spec",
+      "init": 0,
+      "params": [
+        {
+          "name": "width",
+          "type": null
+        },
+        {
+          "name": "p",
+          "type": null
+        }
+      ],
+      "lines": 10,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "div_spec",
+      "init": 0,
+      "params": [
+        {
+          "name": "k",
+          "type": null
+        },
+        {
+          "name": "p",
+          "type": null
+        }
+      ],
+      "lines": 4,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "residue_spec",
+      "init": 0,
+      "params": [
+        {
+          "name": "cyc",
+          "type": null
+        },
+        {
+          "name": "k",
+          "type": null
+        }
+      ],
+      "lines": 6,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "residue_wsum_spec",
+      "init": 0,
+      "params": [
+        {
+          "name": "cyc",
+          "type": null
+        },
+        {
+          "name": "k",
+          "type": null
+        }
+      ],
+      "lines": 13,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "select_spec",
+      "init": 0,
+      "params": [
+        {
+          "name": "plan_certain",
+          "type": null
+        },
+        {
+          "name": "idx",
+          "type": null
+        },
+        {
+          "name": "n_hits",
+          "type": null
+        },
+        {
+          "name": "width",
+          "type": null
+        }
+      ],
+      "lines": 15,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "_md",
+      "init": 0,
+      "params": [
+        {
+          "name": "text",
+          "type": null
+        }
+      ],
+      "lines": 3,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "_mismatches",
+      "init": 0,
+      "params": [
+        {
+          "name": "got",
+          "type": null
+        },
+        {
+          "name": "expected",
+          "type": null
+        }
+      ],
+      "lines": 2,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "_output_bits",
+      "init": 0,
+      "params": [
+        {
+          "name": "net",
+          "type": null
+        }
+      ],
+      "lines": 2,
+      "calls": []
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "num",
+      "init": 0,
+      "params": [
+        {
+          "name": "x",
+          "type": null
+        },
+        {
+          "name": "digits",
+          "type": null
+        }
+      ],
+      "lines": 4,
+      "calls": []
+    }
+  ],
+  "left_out": [
+    {
+      "module": "export_golden",
+      "name": "case",
+      "why": "calls triada.isa.Program.__init__"
+    },
+    {
+      "module": "export_golden",
+      "name": "main",
+      "why": "uses variable LIVE"
+    },
+    {
+      "module": "netlist_re",
+      "name": "_module",
+      "why": "calls .loads() on something unknown"
+    },
+    {
+      "module": "netlist_re",
+      "name": "analyse",
+      "why": "calls .hexdigest() on something unknown"
+    },
+    {
+      "module": "netlist_re",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "pcb_sweep",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "pcb_sweep",
+      "name": "write_report",
+      "why": "uses variable EMU"
+    },
+    {
+      "module": "triada.isa",
+      "name": "Machine.run",
+      "why": "calls triada.isa.Program.__init__"
+    },
+    {
+      "module": "triada.isa",
+      "name": "Program.__init__",
+      "why": "uses variable OPS"
+    },
+    {
+      "module": "triada.lpd",
+      "name": "Engine.__init__",
+      "why": "calls .Random() on something unknown"
+    },
+    {
+      "module": "triada.lpd",
+      "name": "Engine._factor",
+      "why": "calls triada.lpd.Engine._rho"
+    },
+    {
+      "module": "triada.lpd",
+      "name": "Engine._mul",
+      "why": "changes an argument or object"
+    },
+    {
+      "module": "triada.lpd",
+      "name": "Engine._pow",
+      "why": "calls triada.lpd.Engine._mul"
+    },
+    {
+      "module": "triada.lpd",
+      "name": "Engine._rho",
+      "why": "calls .randrange() on something unknown"
+    },
+    {
+      "module": "triada.lpd",
+      "name": "Engine.center_check",
+      "why": "calls triada.lpd.Engine.__init__"
+    },
+    {
+      "module": "triada.lpd",
+      "name": "Engine.is_prime",
+      "why": "calls triada.lpd.Engine._mul"
+    },
+    {
+      "module": "triada.lpd",
+      "name": "Engine.largest_proper_divisor",
+      "why": "calls triada.lpd.Engine.__init__"
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_center_faults",
+      "why": "calls .randrange() on something unknown"
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_fold_random",
+      "why": "calls .getrandbits() on something unknown"
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_isa_regression",
+      "why": "uses variable EXPECTED_ISA"
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_isa_small",
+      "why": "calls triada_rtl.gatesim.Netlist.run"
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_lpd_exhaustive",
+      "why": "uses from Counter"
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_lpd_random",
+      "why": "uses from Counter"
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_ring_n32",
+      "why": "calls .randrange() on something unknown"
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_rns_ops",
+      "why": "calls .randrange() on something unknown"
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_sieve",
+      "why": "uses variable EXPECTED_SIEVE"
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_timing",
+      "why": "uses variable SSEM_1948"
+    },
+    {
+      "module": "triada.verify",
+      "name": "check_traps",
+      "why": "calls triada_rtl.gatesim.Netlist.run"
+    },
+    {
+      "module": "triada.verify",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "triada.verify",
+      "name": "write_report",
+      "why": "calls .now() on something unknown"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "CenterCheck.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "CenterCheck.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "Ctz.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "Ctz.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "Fold.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "Fold.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "FoldBank.__init__",
+      "why": "uses from In"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "FoldBank.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "FoldSieve.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "FoldSieve.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "NFold.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "NFold.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "Negator.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "Negator.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "RingAdder.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "RingAdder.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "Rotator.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "Rotator.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "ToRNS.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "ToRNS.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "_divisible_expr",
+      "why": "uses from Mux"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "_reduce",
+      "why": "uses from Mux"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "_sum_tree",
+      "why": "uses from Const"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "fold_expr",
+      "why": "uses from Mux"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "nfold_expr",
+      "why": "calls triada_rtl.blocks._sum_tree"
+    },
+    {
+      "module": "triada_rtl.blocks",
+      "name": "residue_expr",
+      "why": "calls triada_rtl.blocks.fold_expr"
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "_fold_values",
+      "why": "uses variable EDGES"
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "_near_multiples",
+      "why": "calls .randrange() on something unknown"
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "center_check32",
+      "why": "calls .getrandbits() on something unknown"
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "ctz32",
+      "why": "uses variable EDGES"
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "fold32_k16",
+      "why": "calls triada_rtl.cases._fold_values"
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "fold_sieve32",
+      "why": "uses variable EDGES"
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "negator32",
+      "why": "uses variable EDGES"
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "nfold32_k16",
+      "why": "calls triada_rtl.cases._fold_values"
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "ring_adder32",
+      "why": "uses variable EDGES"
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "rotator32",
+      "why": "uses variable EDGES"
+    },
+    {
+      "module": "triada_rtl.cases",
+      "name": "to_rns32",
+      "why": "uses variable EDGES"
+    },
+    {
+      "module": "triada_rtl.center_proof",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "triada_rtl.center_proof",
+      "name": "prove",
+      "why": "calls .write_text() on something unknown"
+    },
+    {
+      "module": "triada_rtl.center_proof",
+      "name": "spec_consumers",
+      "why": "uses variable PROD_WIDTH"
+    },
+    {
+      "module": "triada_rtl.center_proof",
+      "name": "variant",
+      "why": "calls .mkdir() on something unknown"
+    },
+    {
+      "module": "triada_rtl.core",
+      "name": "Core.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.core",
+      "name": "Core.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.core",
+      "name": "assemble",
+      "why": "uses variable OPCODES"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "_check",
+      "why": "calls triada_rtl.coresim.run_core"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "_research",
+      "why": "uses variable RING"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "all_ops_program",
+      "why": "calls triada.isa.Program.__init__"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "check_fault",
+      "why": "calls triada.isa.Program.__init__"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "check_figure8_all",
+      "why": "uses variable FIGURE8"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "check_figure8_research",
+      "why": "uses variable FIGURE8"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "check_kilburn_all",
+      "why": "uses variable KILBURN"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "check_kilburn_research",
+      "why": "uses variable KILBURN"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "check_lockstep",
+      "why": "uses variable KILBURN"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "check_negative_zero_trap",
+      "why": "uses variable KILBURN"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "check_netlists",
+      "why": "loads or opens something inside"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "check_random_programs",
+      "why": "uses variable OPCODES"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "compare",
+      "why": "calls triada_rtl.coresim.reference"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "controls",
+      "why": "calls .Random() on something unknown"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "netlist_datasets",
+      "why": "calls .choice() on something unknown"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "random_program",
+      "why": "calls .randint() on something unknown"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "run_netlist",
+      "why": "calls triada_rtl.seqsim.SeqNetlist.tick"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "synthesis",
+      "why": "uses variable KILBURN"
+    },
+    {
+      "module": "triada_rtl.core_verify",
+      "name": "write_report",
+      "why": "calls .strftime() on something unknown"
+    },
+    {
+      "module": "triada_rtl.coresim",
+      "name": "image_for",
+      "why": "calls triada_rtl.core.assemble"
+    },
+    {
+      "module": "triada_rtl.coresim",
+      "name": "reference",
+      "why": "calls triada_rtl.gatesim.Netlist.run"
+    },
+    {
+      "module": "triada_rtl.coresim",
+      "name": "run_core",
+      "why": "calls .set() on something unknown"
+    },
+    {
+      "module": "triada_rtl.exhaustive",
+      "name": "_evaluate",
+      "why": "uses variable _GATES"
+    },
+    {
+      "module": "triada_rtl.exhaustive",
+      "name": "check",
+      "why": "loads or opens something inside"
+    },
+    {
+      "module": "triada_rtl.exhaustive",
+      "name": "lowered",
+      "why": "calls triada_rtl.sieve_proof.emit"
+    },
+    {
+      "module": "triada_rtl.exhaustive",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "triada_rtl.exhaustive",
+      "name": "run_job",
+      "why": "calls .perf_counter() on something unknown"
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "_classify",
+      "why": "calls triada_rtl.formal._counterexample"
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "_counterexample",
+      "why": "calls .find() on something unknown"
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "_ice40_models",
+      "why": "loads or opens something inside"
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "_ports_json",
+      "why": "calls .loads() on something unknown"
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "_ports_rtl",
+      "why": "calls triada_rtl.toolchain.run_yosys_raw"
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "_run",
+      "why": "calls .perf_counter() on something unknown"
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "_targets",
+      "why": "uses variable _SPLIT_BITS"
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "prove_netlist",
+      "why": "uses OSError"
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "prove_spec",
+      "why": "calls triada_rtl.formal.spec_verilog"
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "prove_text",
+      "why": "calls .write_text() on something unknown"
+    },
+    {
+      "module": "triada_rtl.formal",
+      "name": "spec_verilog",
+      "why": "uses variable _SIMPLE"
+    },
+    {
+      "module": "triada_rtl.gatesim",
+      "name": "Netlist.__init__",
+      "why": "calls .loads() on something unknown"
+    },
+    {
+      "module": "triada_rtl.gatesim",
+      "name": "Netlist._order",
+      "why": "uses from defaultdict"
+    },
+    {
+      "module": "triada_rtl.gatesim",
+      "name": "Netlist._run_chunk",
+      "why": "uses variable _GATES"
+    },
+    {
+      "module": "triada_rtl.gatesim",
+      "name": "Netlist.run",
+      "why": "calls triada_rtl.gatesim.Netlist._run_chunk"
+    },
+    {
+      "module": "triada_rtl.netlist_cec",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "triada_rtl.pnr",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "triada_rtl.pnr",
+      "name": "place",
+      "why": "calls .mkdir() on something unknown"
+    },
+    {
+      "module": "triada_rtl.pnr",
+      "name": "run_nextpnr",
+      "why": "calls .with_name() on something unknown"
+    },
+    {
+      "module": "triada_rtl.redundancy",
+      "name": "_eval",
+      "why": "changes an argument or object"
+    },
+    {
+      "module": "triada_rtl.redundancy",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "triada_rtl.redundancy",
+      "name": "picks_f1",
+      "why": "calls .sample() on something unknown"
+    },
+    {
+      "module": "triada_rtl.redundancy",
+      "name": "plan",
+      "why": "uses from defaultdict"
+    },
+    {
+      "module": "triada_rtl.redundancy",
+      "name": "scan",
+      "why": "calls triada_rtl.redundancy.plan"
+    },
+    {
+      "module": "triada_rtl.redundancy",
+      "name": "screen",
+      "why": "calls .Random() on something unknown"
+    },
+    {
+      "module": "triada_rtl.seqsim",
+      "name": "SeqNetlist.__init__",
+      "why": "calls .loads() on something unknown"
+    },
+    {
+      "module": "triada_rtl.seqsim",
+      "name": "SeqNetlist._eval",
+      "why": "uses variable _GATES"
+    },
+    {
+      "module": "triada_rtl.seqsim",
+      "name": "SeqNetlist.peek",
+      "why": "calls triada_rtl.seqsim.SeqNetlist._eval"
+    },
+    {
+      "module": "triada_rtl.seqsim",
+      "name": "SeqNetlist.reset",
+      "why": "changes an argument or object"
+    },
+    {
+      "module": "triada_rtl.seqsim",
+      "name": "SeqNetlist.tick",
+      "why": "changes an argument or object"
+    },
+    {
+      "module": "triada_rtl.seqsim",
+      "name": "_ff_spec",
+      "why": "calls .match() on something unknown"
+    },
+    {
+      "module": "triada_rtl.sieve_fit",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "triada_rtl.sieve_fit",
+      "name": "one",
+      "why": "calls .perf_counter() on something unknown"
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "Div.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "Div.elaborate",
+      "why": "uses from Module"
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "Select.__init__",
+      "why": "uses super"
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "Select.elaborate",
+      "why": "loads or opens something inside"
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "emit",
+      "why": "calls .mkdir() on something unknown"
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "prove_gates",
+      "why": "calls .write_text() on something unknown"
+    },
+    {
+      "module": "triada_rtl.sieve_proof",
+      "name": "run_job",
+      "why": "calls .perf_counter() on something unknown"
+    },
+    {
+      "module": "triada_rtl.synth",
+      "name": "_parse_stat",
+      "why": "calls .match() on something unknown"
+    },
+    {
+      "module": "triada_rtl.synth",
+      "name": "_write",
+      "why": "calls .write_text() on something unknown"
+    },
+    {
+      "module": "triada_rtl.synth",
+      "name": "sha256",
+      "why": "calls .hexdigest() on something unknown"
+    },
+    {
+      "module": "triada_rtl.synth",
+      "name": "synthesize",
+      "why": "calls .perf_counter() on something unknown"
+    },
+    {
+      "module": "triada_rtl.synth",
+      "name": "yosys_version",
+      "why": "calls triada_rtl.toolchain.run_yosys_args"
+    },
+    {
+      "module": "triada_rtl.toolchain",
+      "name": "_kill_tree",
+      "why": "calls .kill() on something unknown"
+    },
+    {
+      "module": "triada_rtl.toolchain",
+      "name": "run_yosys",
+      "why": "calls triada_rtl.toolchain.run_yosys_args"
+    },
+    {
+      "module": "triada_rtl.toolchain",
+      "name": "run_yosys_args",
+      "why": "calls triada_rtl.toolchain.run_yosys_raw"
+    },
+    {
+      "module": "triada_rtl.toolchain",
+      "name": "run_yosys_raw",
+      "why": "calls .mkdir() on something unknown"
+    },
+    {
+      "module": "triada_rtl.toolchain",
+      "name": "yosys_executable",
+      "why": "calls .with_name() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "_file_hash",
+      "why": "calls .urlsafe_b64encode() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "_fold_step",
+      "why": "calls .set() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "_internal_score",
+      "why": "calls .sample() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "_invert",
+      "why": "calls .__new__() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "_mutant",
+      "why": "calls triada_rtl.verify._invert"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "_norm",
+      "why": "uses module re"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "check_center",
+      "why": "calls .set() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "check_ctz",
+      "why": "calls .set() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "check_environment",
+      "why": "calls .match() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "check_fold_exhaustive",
+      "why": "calls triada_rtl.verify.simulate"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "check_fold_random",
+      "why": "calls .getrandbits() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "check_negator",
+      "why": "calls .set() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "check_netlist",
+      "why": "calls .Random() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "check_ring_adder",
+      "why": "calls .set() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "check_rotator",
+      "why": "calls .getrandbits() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "check_sieve",
+      "why": "calls .set() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "check_to_rns",
+      "why": "calls .set() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "formal_controls",
+      "why": "calls .loads() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "main",
+      "why": "calls .reconfigure() on something unknown"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "simulate",
+      "why": "uses from Simulator"
+    },
+    {
+      "module": "triada_rtl.verify",
+      "name": "write_report",
+      "why": "uses variable BLOCKS"
+    }
+  ],
+  "unreadable": []
+}

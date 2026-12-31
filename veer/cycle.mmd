@@ -1,0 +1,25 @@
+flowchart TD
+    input(["Строка из 64 клеток"]) --> swarm["64 таблицы или формулы"]
+    swarm --> pred["Зафиксировать прогноз"]
+    pred --> observe["Открыть следующую строку"]
+    observe --> score["Сверить предсказания"]
+    score --> memory["Обновить память наблюдений"]
+    memory --> thaw{"Есть противоречие?"}
+    thaw -->|"Да"| melt["Снять спорную фиксацию"]
+    thaw -->|"Нет"| elite["Выбрать 16 сильнейших"]
+    melt --> elite
+    elite --> lock["Закрепить при 12 голосах трижды"]
+    lock --> children["Заменить 24 слабых мира"]
+    children --> again{"Продолжить обучение?"}
+    again -->|"Да"| pred
+    again -->|"Нет"| freeze["Зафиксировать закон лидера"]
+    freeze --> fan["Построить веер прогнозов"]
+    fan --> check{"Будущее доступно?"}
+    check -->|"Да"| report(["Проверить отложенные строки"])
+    check -->|"Нет"| unknown(["Сохранить непроверенный прогноз"])
+    style pred fill:#C2E5FF,stroke:#3DADFF
+    style lock fill:#CDF4D3,stroke:#66D575
+    style melt fill:#FFE0C2,stroke:#FF9E42
+    style freeze fill:#C2E5FF,stroke:#3DADFF
+    style unknown fill:#FFECBD,stroke:#FFC943
+    style report fill:#CDF4D3,stroke:#66D575

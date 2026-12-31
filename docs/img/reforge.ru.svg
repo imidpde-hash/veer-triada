@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="680" height="680" role="img" aria-label="Reforge: чистая комната для кода" font-family="'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif">
+<title>Reforge: чистая комната для кода</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606D"/></marker></defs>
+<rect width="680" height="680" rx="14" fill="#FFFFFF" stroke="#C9D1D9"/>
+<text x="28" y="44" font-size="24" fill="#17212B" font-weight="700" text-anchor="start">Reforge: чистая комната для кода</text>
+<text x="28" y="72" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">Одна сторона видит оригинал. Другая видит только письменное</text>
+<text x="28" y="94" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">описание.</text>
+<rect x="28" y="124" width="290" height="176" rx="10" fill="#F8EBE0" stroke="#B8621B" stroke-width="1.5"/>
+<rect x="362" y="124" width="290" height="176" rx="10" fill="#E3F3EE" stroke="#0E8A6D" stroke-width="1.5"/>
+<text x="44" y="154" font-size="18" fill="#17212B" font-weight="650" text-anchor="start">Аналитик видит оригинал</text>
+<text x="44" y="182" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">разбирает его на атомы</text>
+<text x="44" y="210" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">спрашивает у ВЕЕРа правила</text>
+<text x="44" y="238" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">записывает входы и ответы</text>
+<text x="44" y="266" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">отмечает, что неизвестно</text>
+<text x="378" y="154" font-size="18" fill="#17212B" font-weight="650" text-anchor="start">Сборщик его не видит</text>
+<text x="378" y="182" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">читает принятое описание</text>
+<text x="378" y="210" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">проектирует заново</text>
+<text x="378" y="238" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">пишет тесты, потом код</text>
+<text x="378" y="266" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">суммы сторожит Триада</text>
+<rect x="326" y="118" width="28" height="188" rx="6" fill="#17212B"/>
+<text transform="translate(346 212) rotate(-90)" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">барьер + ваше «да»</text>
+<rect x="28" y="326" width="624" height="58" rx="10" fill="#F4F6F8" stroke="#C9D1D9" stroke-width="1.5"/>
+<text x="340.0" y="362" font-size="17" fill="#17212B" font-weight="650" text-anchor="middle">Сверка: обе программы, те же входы</text>
+<path d="M173 302 L173 323" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#a)"/>
+<path d="M507 302 L507 323" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#a)"/>
+<text x="28" y="418" font-size="14.5" fill="#52606D" font-weight="650" text-anchor="start">Законченные опыты</text>
+<text x="392" y="418" font-size="14.5" fill="#52606D" font-weight="650" text-anchor="end">записано</text>
+<text x="534" y="418" font-size="14.5" fill="#52606D" font-weight="650" text-anchor="end">придумано</text>
+<text x="652" y="418" font-size="14.5" fill="#52606D" font-weight="650" text-anchor="end">расхождений</text>
+<path d="M28 432 L652 432" fill="none" stroke="#C9D1D9" stroke-width="1"/>
+<text x="28" y="463" font-size="16" fill="#17212B" font-weight="400" text-anchor="start">Кольцевая арифметика, Python</text>
+<text x="392" y="463" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">1 177</text>
+<text x="534" y="463" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">2 720</text>
+<text x="652" y="463" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">0</text>
+<path d="M28 482 L652 482" fill="none" stroke="#C9D1D9" stroke-width="1"/>
+<text x="28" y="513" font-size="16" fill="#17212B" font-weight="400" text-anchor="start">Проверка сумм, из готового файла</text>
+<text x="392" y="513" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">1 751</text>
+<text x="534" y="513" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">215 742</text>
+<text x="652" y="513" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">0</text>
+<path d="M28 532 L652 532" fill="none" stroke="#C9D1D9" stroke-width="1"/>
+<text x="28" y="563" font-size="16" fill="#17212B" font-weight="400" text-anchor="start">36 расчётов, с Python на Rust</text>
+<text x="392" y="563" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">6 653</text>
+<text x="534" y="563" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">660 000</text>
+<text x="652" y="563" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">0</text>
+<text x="28" y="612" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">Равенство показано на испытанных входах, это не доказательство для всех.</text>
+<text x="28" y="632" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">Обе стороны были ИИ-агентами под руководством автора. Это дисциплина</text>
+<text x="28" y="652" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">работы, а не юридическая «чистая комната».</text>
+</svg>

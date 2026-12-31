@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="680" height="680" role="img" aria-label="Reforge: a clean room for code" font-family="'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif">
+<title>Reforge: a clean room for code</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606D"/></marker></defs>
+<rect width="680" height="680" rx="14" fill="#FFFFFF" stroke="#C9D1D9"/>
+<text x="28" y="44" font-size="24" fill="#17212B" font-weight="700" text-anchor="start">Reforge: a clean room for code</text>
+<text x="28" y="72" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">One side may see the original. The other side sees only a written</text>
+<text x="28" y="94" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">specification.</text>
+<rect x="28" y="124" width="290" height="176" rx="10" fill="#F8EBE0" stroke="#B8621B" stroke-width="1.5"/>
+<rect x="362" y="124" width="290" height="176" rx="10" fill="#E3F3EE" stroke="#0E8A6D" stroke-width="1.5"/>
+<text x="44" y="154" font-size="18" fill="#17212B" font-weight="650" text-anchor="start">Analyst sees the original</text>
+<text x="44" y="182" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">breaks it into atoms</text>
+<text x="44" y="210" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">asks VEER for yes/no rules</text>
+<text x="44" y="238" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">records inputs and answers</text>
+<text x="44" y="266" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">marks what is not known</text>
+<text x="378" y="154" font-size="18" fill="#17212B" font-weight="650" text-anchor="start">Builder never sees it</text>
+<text x="378" y="182" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">reads the approved spec</text>
+<text x="378" y="210" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">designs a new structure</text>
+<text x="378" y="238" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">writes tests, then code</text>
+<text x="378" y="266" font-size="15.5" fill="#52606D" font-weight="400" text-anchor="start">Triada guards the sums</text>
+<rect x="326" y="118" width="28" height="188" rx="6" fill="#17212B"/>
+<text transform="translate(346 212) rotate(-90)" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">barrier + your approval</text>
+<rect x="28" y="326" width="624" height="58" rx="10" fill="#F4F6F8" stroke="#C9D1D9" stroke-width="1.5"/>
+<text x="340.0" y="362" font-size="17" fill="#17212B" font-weight="650" text-anchor="middle">Oracle: both programs, same inputs, compare</text>
+<path d="M173 302 L173 323" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#a)"/>
+<path d="M507 302 L507 323" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#a)"/>
+<text x="28" y="418" font-size="14.5" fill="#52606D" font-weight="650" text-anchor="start">Finished runs</text>
+<text x="392" y="418" font-size="14.5" fill="#52606D" font-weight="650" text-anchor="end">recorded</text>
+<text x="534" y="418" font-size="14.5" fill="#52606D" font-weight="650" text-anchor="end">invented</text>
+<text x="652" y="418" font-size="14.5" fill="#52606D" font-weight="650" text-anchor="end">differences</text>
+<path d="M28 432 L652 432" fill="none" stroke="#C9D1D9" stroke-width="1"/>
+<text x="28" y="463" font-size="16" fill="#17212B" font-weight="400" text-anchor="start">Ring arithmetic, Python</text>
+<text x="392" y="463" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">1,177</text>
+<text x="534" y="463" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">2,720</text>
+<text x="652" y="463" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">0</text>
+<path d="M28 482 L652 482" fill="none" stroke="#C9D1D9" stroke-width="1"/>
+<text x="28" y="513" font-size="16" fill="#17212B" font-weight="400" text-anchor="start">Compiled checker, from the binary</text>
+<text x="392" y="513" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">1,751</text>
+<text x="534" y="513" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">215,742</text>
+<text x="652" y="513" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">0</text>
+<path d="M28 532 L652 532" fill="none" stroke="#C9D1D9" stroke-width="1"/>
+<text x="28" y="563" font-size="16" fill="#17212B" font-weight="400" text-anchor="start">36 calculations, Python to Rust</text>
+<text x="392" y="563" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">6,653</text>
+<text x="534" y="563" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">660,000</text>
+<text x="652" y="563" font-size="16" fill="#17212B" font-weight="650" text-anchor="end">0</text>
+<text x="28" y="612" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">Equality is shown on the inputs that were tried, it is not a proof for all</text>
+<text x="28" y="632" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">inputs. The two sides were AI agents led by the author. That is a</text>
+<text x="28" y="652" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">discipline, not a legal clean room.</text>
+</svg>

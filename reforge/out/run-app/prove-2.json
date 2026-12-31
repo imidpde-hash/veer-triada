@@ -1,0 +1,160 @@
+{
+  "recorded": {
+    "cases": 6653,
+    "disagreements": 0,
+    "first": [],
+    "units_never_giving_a_value": [],
+    "per_unit": {
+      "U01": {
+        "values": 220,
+        "refused": 6
+      },
+      "U02": {
+        "values": 374,
+        "refused": 6
+      },
+      "U03": {
+        "values": 219,
+        "refused": 6
+      },
+      "U04": {
+        "values": 373,
+        "refused": 6
+      },
+      "U05": {
+        "values": 403,
+        "refused": 6
+      },
+      "U06": {
+        "values": 219,
+        "refused": 6
+      },
+      "U07": {
+        "values": 224,
+        "refused": 6
+      },
+      "U08": {
+        "values": 135,
+        "refused": 137
+      },
+      "U09": {
+        "values": 219,
+        "refused": 6
+      },
+      "U10": {
+        "values": 218,
+        "refused": 6
+      },
+      "U11": {
+        "values": 186,
+        "refused": 6
+      },
+      "U12": {
+        "values": 183,
+        "refused": 6
+      },
+      "U23": {
+        "values": 195,
+        "refused": 6
+      },
+      "U13": {
+        "values": 204,
+        "refused": 43
+      },
+      "U14": {
+        "values": 96,
+        "refused": 6
+      },
+      "U15": {
+        "values": 100,
+        "refused": 6
+      },
+      "U16": {
+        "values": 100,
+        "refused": 6
+      },
+      "U17": {
+        "values": 100,
+        "refused": 6
+      },
+      "U18": {
+        "values": 321,
+        "refused": 16
+      },
+      "U19": {
+        "values": 123,
+        "refused": 3
+      },
+      "U20": {
+        "values": 51,
+        "refused": 0
+      },
+      "U21": {
+        "values": 126,
+        "refused": 0
+      },
+      "U22": {
+        "values": 106,
+        "refused": 47
+      },
+      "U24": {
+        "values": 227,
+        "refused": 11
+      },
+      "U25": {
+        "values": 229,
+        "refused": 11
+      },
+      "U26": {
+        "values": 227,
+        "refused": 11
+      },
+      "U27": {
+        "values": 130,
+        "refused": 0
+      },
+      "U28": {
+        "values": 129,
+        "refused": 0
+      },
+      "U29": {
+        "values": 130,
+        "refused": 0
+      },
+      "U30": {
+        "values": 113,
+        "refused": 17
+      },
+      "U31": {
+        "values": 110,
+        "refused": 0
+      },
+      "U32": {
+        "values": 61,
+        "refused": 17
+      },
+      "U33": {
+        "values": 72,
+        "refused": 2
+      },
+      "U34": {
+        "values": 150,
+        "refused": 0
+      },
+      "U35": {
+        "values": 120,
+        "refused": 3
+      },
+      "U36": {
+        "values": 43,
+        "refused": 3
+      }
+    }
+  },
+  "fuzz": {
+    "inputs_tried": 192000,
+    "seed": 2,
+    "disagreements": 0,
+    "first": []
+  }
+}

@@ -1,0 +1,901 @@
+{
+ "designs": {
+  "fmax_ring_adder32": {
+   "key": "ring_adder32",
+   "tag": "Триада",
+   "text": "Кольцевой сумматор, 32 бита (блок Ф1)",
+   "synth": "ok",
+   "lut4": 76,
+   "carry": 63,
+   "ff": 96,
+   "runs": {
+    "2": {
+     "fmax": 55.73,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 175,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.0
+    },
+    "1": {
+     "fmax": 56.59,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 175,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.0
+    },
+    "3": {
+     "fmax": 56.46,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 175,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.0
+    },
+    "5": {
+     "fmax": 61.01,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 175,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.9
+    },
+    "4": {
+     "fmax": 57.62,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 175,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.0
+    }
+   }
+  },
+  "fmax_base_ring_adder32_formula": {
+   "key": "ring_adder32",
+   "tag": "B1",
+   "text": "(a + b) mod (2^32 − 1) вычитанием модуля",
+   "synth": "ok",
+   "lut4": 202,
+   "carry": 154,
+   "ff": 96,
+   "runs": {
+    "1": {
+     "fmax": 78.93,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 336,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.4
+    },
+    "2": {
+     "fmax": 78.71,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 336,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.3
+    },
+    "3": {
+     "fmax": 79.76,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 336,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.3
+    },
+    "4": {
+     "fmax": 81.82,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 336,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.4
+    },
+    "5": {
+     "fmax": 77.14,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 336,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.2
+    }
+   }
+  },
+  "fmax_base_bin_adder32": {
+   "key": "ring_adder32",
+   "tag": "масштаб",
+   "text": "обычный сумматор mod 2^32 (другая функция)",
+   "synth": "ok",
+   "lut4": 32,
+   "carry": 31,
+   "ff": 96,
+   "runs": {
+    "1": {
+     "fmax": 157.51,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 98,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.9
+    },
+    "2": {
+     "fmax": 157.51,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 98,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.9
+    },
+    "3": {
+     "fmax": 157.51,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 98,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.0
+    },
+    "4": {
+     "fmax": 157.51,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 98,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.0
+    },
+    "5": {
+     "fmax": 157.51,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 98,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.9
+    }
+   }
+  },
+  "fmax_fold32_k16": {
+   "key": "fold32_k16",
+   "tag": "Триада",
+   "text": "FOLD: x mod 65535, вход 32 бита (блок Ф1)",
+   "synth": "ok",
+   "lut4": 39,
+   "carry": 32,
+   "ff": 48,
+   "runs": {
+    "1": {
+     "fmax": 83.13,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 91,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.8
+    },
+    "2": {
+     "fmax": 80.65,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 91,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.7
+    },
+    "3": {
+     "fmax": 78.3,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 91,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.8
+    },
+    "4": {
+     "fmax": 85.37,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 91,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.8
+    },
+    "5": {
+     "fmax": 85.37,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 91,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.8
+    }
+   }
+  },
+  "fmax_base_fold32_k16_formula": {
+   "key": "fold32_k16",
+   "tag": "B1",
+   "text": "x % 65535",
+   "synth": "ok",
+   "lut4": 678,
+   "carry": 749,
+   "ff": 48,
+   "runs": {
+    "1": {
+     "fmax": 8.3,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 1131,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 4.7
+    },
+    "2": {
+     "fmax": 8.3,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 1131,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 5.8
+    },
+    "3": {
+     "fmax": 8.38,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 1131,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 5.8
+    },
+    "4": {
+     "fmax": 8.33,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 1131,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 6.9
+    },
+    "5": {
+     "fmax": 8.3,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 1131,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 5.5
+    }
+   }
+  },
+  "fmax_base_fold32_k16_sum": {
+   "key": "fold32_k16",
+   "tag": "B2",
+   "text": "взвешенная сумма битов + сведение",
+   "synth": "ok",
+   "lut4": 91,
+   "carry": 66,
+   "ff": 48,
+   "runs": {
+    "1": {
+     "fmax": 60.64,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 143,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.9
+    },
+    "2": {
+     "fmax": 58.74,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 143,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.9
+    },
+    "3": {
+     "fmax": 61.68,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 143,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.8
+    },
+    "4": {
+     "fmax": 59.18,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 143,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.8
+    },
+    "5": {
+     "fmax": 57.49,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 143,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.9
+    }
+   }
+  },
+  "fmax_nfold32_k16": {
+   "key": "nfold32_k16",
+   "tag": "Триада",
+   "text": "NFOLD: x mod 65537, вход 32 бита (блок Ф1)",
+   "synth": "ok",
+   "lut4": 73,
+   "carry": 48,
+   "ff": 49,
+   "runs": {
+    "1": {
+     "fmax": 110.31,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 127,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.9
+    },
+    "2": {
+     "fmax": 106.93,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 127,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.9
+    },
+    "3": {
+     "fmax": 115.02,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 127,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 0.9
+    },
+    "4": {
+     "fmax": 109.89,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 127,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.0
+    },
+    "5": {
+     "fmax": 110.66,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 127,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.0
+    }
+   }
+  },
+  "fmax_base_nfold32_k16_formula": {
+   "key": "nfold32_k16",
+   "tag": "B1",
+   "text": "x % 65537",
+   "synth": "ok",
+   "lut4": 703,
+   "carry": 721,
+   "ff": 49,
+   "runs": {
+    "2": {
+     "fmax": 8.76,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 1135,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 6.3
+    },
+    "1": {
+     "fmax": 8.65,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 1135,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 6.6
+    },
+    "3": {
+     "fmax": 8.59,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 1135,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 5.8
+    },
+    "4": {
+     "fmax": 8.61,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 1135,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 6.6
+    },
+    "5": {
+     "fmax": 8.49,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 1135,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 6.5
+    }
+   }
+  },
+  "fmax_base_nfold32_k16_sum": {
+   "key": "nfold32_k16",
+   "tag": "B2",
+   "text": "взвешенная сумма битов + сведение",
+   "synth": "ok",
+   "lut4": 515,
+   "carry": 137,
+   "ff": 49,
+   "runs": {
+    "1": {
+     "fmax": 21.0,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 582,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 2.6
+    },
+    "2": {
+     "fmax": 20.8,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 582,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 2.0
+    },
+    "3": {
+     "fmax": 20.71,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 582,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 2.1
+    },
+    "5": {
+     "fmax": 20.81,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 582,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 2.0
+    },
+    "4": {
+     "fmax": 21.11,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 582,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 2.4
+    }
+   }
+  },
+  "fmax_to_rns32": {
+   "key": "to_rns32",
+   "tag": "Триада",
+   "text": "Перевод в 4 канала RNS (блок Ф1)",
+   "synth": "ok",
+   "lut4": 152,
+   "carry": 114,
+   "ff": 98,
+   "runs": {
+    "1": {
+     "fmax": 72.13,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 259,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.2
+    },
+    "2": {
+     "fmax": 70.43,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 259,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.1
+    },
+    "3": {
+     "fmax": 74.97,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 259,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.1
+    },
+    "4": {
+     "fmax": 76.42,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 259,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.1
+    },
+    "5": {
+     "fmax": 72.61,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 259,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 1.1
+    }
+   }
+  },
+  "fmax_base_to_rns32_formula": {
+   "key": "to_rns32",
+   "tag": "B1",
+   "text": "x % m по четырём модулям",
+   "synth": "ok",
+   "lut4": 1870,
+   "carry": 2191,
+   "ff": 98,
+   "runs": {
+    "3": {
+     "fmax": 7.94,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 3158,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 22.8
+    },
+    "2": {
+     "fmax": 8.05,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 3158,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 23.1
+    },
+    "1": {
+     "fmax": 8.14,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 3158,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 27.0
+    },
+    "4": {
+     "fmax": 8.08,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 3158,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 24.2
+    },
+    "5": {
+     "fmax": 8.05,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 3158,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 28.0
+    }
+   }
+  },
+  "fmax_base_to_rns32_sum": {
+   "key": "to_rns32",
+   "tag": "B2",
+   "text": "взвешенная сумма по каждому каналу",
+   "synth": "ok",
+   "lut4": 602,
+   "carry": 252,
+   "ff": 98,
+   "runs": {
+    "1": {
+     "fmax": 20.95,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 735,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 2.8
+    },
+    "2": {
+     "fmax": 21.13,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 735,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 3.0
+    },
+    "3": {
+     "fmax": 21.27,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 735,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 2.8
+    },
+    "4": {
+     "fmax": 21.21,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 735,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 2.8
+    },
+    "5": {
+     "fmax": 20.78,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 735,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 2.7
+    }
+   }
+  },
+  "fmax_fold_sieve32": {
+   "key": "fold_sieve32",
+   "tag": "Триада",
+   "text": "FOLD-сито, 47 простых (блок Ф1)",
+   "synth": "ok",
+   "lut4": 7308,
+   "carry": 2294,
+   "ff": 86,
+   "runs": {
+    "1": {
+     "lc_used": 8348,
+     "lc_total": 7680,
+     "status": "error",
+     "detail": "ERROR: Failed to expand region (0, 0) |_> (33, 33) of 8348 ICESTORM_LCs",
+     "seconds": 4.3
+    },
+    "2": {
+     "lc_used": 8348,
+     "lc_total": 7680,
+     "status": "error",
+     "detail": "ERROR: Failed to expand region (0, 0) |_> (33, 33) of 8348 ICESTORM_LCs",
+     "seconds": 4.4
+    },
+    "3": {
+     "lc_used": 8348,
+     "lc_total": 7680,
+     "status": "error",
+     "detail": "ERROR: Failed to expand region (0, 0) |_> (33, 33) of 8348 ICESTORM_LCs",
+     "seconds": 4.4
+    },
+    "4": {
+     "lc_used": 8348,
+     "lc_total": 7680,
+     "status": "error",
+     "detail": "ERROR: Failed to expand region (0, 0) |_> (33, 33) of 8348 ICESTORM_LCs",
+     "seconds": 4.2
+    },
+    "5": {
+     "lc_used": 8348,
+     "lc_total": 7680,
+     "status": "error",
+     "detail": "ERROR: Failed to expand region (0, 0) |_> (33, 33) of 8348 ICESTORM_LCs",
+     "seconds": 4.3
+    }
+   }
+  },
+  "fmax_base_fold_sieve32_sum": {
+   "key": "fold_sieve32",
+   "tag": "B2",
+   "text": "взвешенная сумма всех 32 битов по каждому p",
+   "synth": "ok",
+   "lut4": 8056,
+   "carry": 470,
+   "ff": 86,
+   "runs": {
+    "1": {
+     "lc_used": 8170,
+     "lc_total": 7680,
+     "status": "error",
+     "detail": "ERROR: Failed to expand region (0, 0) |_> (33, 33) of 8170 ICESTORM_LCs",
+     "seconds": 3.8
+    },
+    "2": {
+     "lc_used": 8170,
+     "lc_total": 7680,
+     "status": "error",
+     "detail": "ERROR: Failed to expand region (0, 0) |_> (33, 33) of 8170 ICESTORM_LCs",
+     "seconds": 3.6
+    },
+    "3": {
+     "lc_used": 8170,
+     "lc_total": 7680,
+     "status": "error",
+     "detail": "ERROR: Failed to expand region (0, 0) |_> (33, 33) of 8170 ICESTORM_LCs",
+     "seconds": 3.9
+    },
+    "4": {
+     "lc_used": 8170,
+     "lc_total": 7680,
+     "status": "error",
+     "detail": "ERROR: Failed to expand region (0, 0) |_> (33, 33) of 8170 ICESTORM_LCs",
+     "seconds": 3.9
+    },
+    "5": {
+     "lc_used": 8170,
+     "lc_total": 7680,
+     "status": "error",
+     "detail": "ERROR: Failed to expand region (0, 0) |_> (33, 33) of 8170 ICESTORM_LCs",
+     "seconds": 3.9
+    }
+   }
+  },
+  "fmax_center_check32": {
+   "key": "center_check32",
+   "tag": "Триада",
+   "text": "Центр сверки (с умножителем 32×32) (блок Ф1)",
+   "synth": "ok",
+   "lut4": 6159,
+   "carry": 616,
+   "ff": 102,
+   "runs": {
+    "3": {
+     "fmax": 21.22,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 6343,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 68.6
+    },
+    "1": {
+     "fmax": 20.97,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 6343,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 74.2
+    },
+    "2": {
+     "fmax": 20.35,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 6343,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 83.3
+    },
+    "4": {
+     "fmax": 20.71,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 6343,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 75.1
+    },
+    "5": {
+     "fmax": 21.01,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 6343,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 83.8
+    }
+   }
+  },
+  "fmax_base_center_binary32": {
+   "key": "center_check32",
+   "tag": "B1",
+   "text": "только двоичная сверка answer · spf == N",
+   "synth": "ok",
+   "lut4": 2836,
+   "carry": 60,
+   "ff": 97,
+   "runs": {
+    "1": {
+     "fmax": 37.36,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 2934,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 36.6
+    },
+    "2": {
+     "fmax": 37.83,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 2934,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 34.0
+    },
+    "3": {
+     "fmax": 37.95,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 2934,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 33.4
+    },
+    "4": {
+     "fmax": 37.55,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 2934,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 28.0
+    },
+    "5": {
+     "fmax": 36.49,
+     "clock": "clk$SB_IO_IN_$glb_clk",
+     "target_met": false,
+     "lc_used": 2934,
+     "lc_total": 7680,
+     "status": "ok",
+     "seconds": 25.5
+    }
+   }
+  }
+ },
+ "meta": {
+  "yosys": "Yosys 0.70 (git sha1 28ba3cb92, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+  "nextpnr": "\"yowasp-nextpnr-ice40\" -- Next Generation Place and Route (Version nextpnr-0.11.1)",
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "jobs": 3,
+  "target_mhz": 200,
+  "controls": {
+   "determinism": {
+    "stem": "fmax_ring_adder32",
+    "first": 56.59,
+    "again": 56.59,
+    "same": true
+   }
+  }
+ }
+}

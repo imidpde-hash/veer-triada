@@ -1,0 +1,70 @@
+{
+  "baseline": {
+    "trace": [
+      "dafe19c4d58211192ec61211ac6bf3ed40b4270bba98e513c7d42d3da10c220d",
+      "5bfb5df6fcde58915d57178c76ba2a8ea6cf95798e58ea29817706bff613e604",
+      "0671c331fc848a0a125bd06c19b039812650a3fef4036fcd08215751fbe3b742",
+      "851fc84a1c8d69727c56397c3e6b9e4c9076db9273371bc0a3b61c9c7bef212b",
+      "2c5500270783ee06abce7d1da6b371f28032413e73d4c6475880a57e6de36749",
+      "8c00be155b60f64d0f67fde7adbe2ceca9311c7a0625898da16a3725986bb20c",
+      "c251f221ef86f33f833a9ec296e189e6d1e0d966b9c56e76d8411921f8a4246d",
+      "f04104cdd10243a3837f0120fa28de7a8a3a374ec60bfbbe3ccbd8c3bfee0c95",
+      "b193cac9a944d67d2b003ab41e58e2b900a0ab3de449b886a8ad9c329d426241",
+      "302ddfeb717369680fb2b7e00e59b418c22d0d6b1d762222d8c483e91728a6c3",
+      "8a3c41bf3852db030ef9554804e5f71d88e20f5f8818703e4b4c15822a182745",
+      "5aacfbc991a5c9b59b16d5ecf716d5fe53d0c22b59e53bcb85c8c6bbcbd02729"
+    ],
+    "law": "10101010011001101010010101101001",
+    "effective": "10101010011001101010010101101001",
+    "detected": 0,
+    "event": null,
+    "hits": 32,
+    "future": 4096
+  },
+  "trial": {
+    "trace": [
+      "f6b2d90a60545202eebe47bed5b586e35f6b67434eea7e0659086d94c79f2fe8",
+      "85d2c065799bb064dbde3573bcb6fe8569e70376b841636c940759d7cc379b16",
+      "1b0de54b006602cc90d191f4a56dd360e568ae434f85895ff2869fd36c6b1773",
+      "d35bbcd9008febad36d740835881865694f0b867f62725d353e2a2dbcd60cf68",
+      "4a1c063dc82a18f914eb505559c5a89f473b541d04f329efcd4e29fd3e7e7256",
+      "55c445696a171c3810e8bbac1a8f387fc2345fe6bf89f4b7f579611bee59562a",
+      "0c4ef0692386a6c42a0a203459175b5ee38bf2a7553ed0013e8de07831254c4e",
+      "2a369f36bb55e200dcacd9f7486c2acb119bc03286d866b1828c9c609375c9e5",
+      "918c903d9be3cd21693aa5b0f740405bfb238070c53e155b4cdc873afd55a4bd",
+      "0268a0e089b9a9c6346bb51097c571b0aa52b3d004dbc5bb627435f0c0e4ef76",
+      "c1d33bb96d53ef473d35284b1322f967276253068a402f79a5d05307f57639f4",
+      "ba7d9654beb910bf776fd3b5802e7f3c4e8df3bf392f19a2cb71cd334d2e2e56"
+    ],
+    "law": "10100000011011001010000001101100",
+    "effective": "10101010011011101010000001101100",
+    "detected": 0,
+    "event": {
+      "operands": [
+        248,
+        16
+      ],
+      "expected": 264,
+      "before": [
+        9,
+        8,
+        9
+      ],
+      "after": [
+        9,
+        9,
+        9
+      ],
+      "accepted": true,
+      "firstValue": 9,
+      "limit": 544,
+      "used": 9
+    },
+    "hits": 24,
+    "future": 2320
+  },
+  "same": false,
+  "sameLaw": false,
+  "rule": "10101010011001101010010101101001",
+  "wide": true
+}

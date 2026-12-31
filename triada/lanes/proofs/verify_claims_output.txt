@@ -1,0 +1,13 @@
+PASS | 255*257*65537 == 2^32-1 | 4294967295
+PASS | factors pairwise coprime | 
+PASS | fold(s) == s % (2^32-1) for 64-bit s | 200010 values incl. edges
+PASS | ring == eights+collector == tree == reference | 300 random inputs, edge values mixed in
+PASS | bit-flip coverage with (255,) | single-bit escapes 0; double-bit escape rate 3/62 = 4.8387%
+PASS | bit-flip coverage with (255, 257) | single-bit escapes 0; double-bit escape rate 1/62 = 1.6129%
+PASS | bit-flip coverage with (255, 257, 65537) | single-bit escapes 0; double-bit escape rate 0 = 0.0000%
+PASS | fault injection: 2-bit flips in main result caught by 3 residues | 20000/20000
+PASS | CRT bijection, 16-bit analogue (255*257 = 2^16-1) | all 65535 residues
+PASS | additions = N-1 for any topology | N-1 = 999999
+PASS | latency in add steps | single ring 999999; two-level with k=1000: 1999; binary tree 20
+
+11/11 checks passed

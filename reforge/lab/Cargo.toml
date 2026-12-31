@@ -1,0 +1,12 @@
+[package]
+name = "reforge-lab"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Proof, fuzzing and measurements for the unchanged VEER x Triada core in ../hybrid"
+
+[dependencies]
+veer-triada = { path = "../hybrid" }
+
+[profile.release]
+overflow-checks = true

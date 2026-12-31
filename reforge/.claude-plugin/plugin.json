@@ -1,0 +1,6 @@
+{
+  "name": "reforge",
+  "version": "0.2.0",
+  "description": "Reverse-forward engineering with a clean-room barrier, evidence ledger and the VEER x Triada x Rust core.",
+  "author": { "name": "Imre Mindak" }
+}

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src 'self' file:;">
+<title>ВЕЕР × Триада · Проверка расчёта</title>
+<style>
+@font-face{font-family:Golos;src:url(assets/latin.woff2) format('woff2');font-weight:400 900}
+@font-face{font-family:Golos;src:url(assets/cyrillic.woff2) format('woff2');font-weight:400 900;unicode-range:U+0400-045F,U+0490-0491,U+2116}
+*{box-sizing:border-box}body{margin:0;background:#0b1017;color:#edf4fc;font:14px/1.5 Golos,system-ui,sans-serif;color-scheme:dark;--dim:#aabacf;--mint:#68e0bf;--blue:#8eb1fc;--amber:#fac076;--border:#283647}
+main{width:min(1170px,94%);margin:24px auto 42px}header,.row,.controls,.modes,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row,.controls{justify-content:space-between}h1,h2,p{margin:0}h1{font-size:20px;letter-spacing:-.6px}h2{font-size:17px;letter-spacing:-.4px}
+small,p,.dim{color:var(--dim)}small{font-size:12px}header{margin-bottom:20px} header h1 span{color:var(--mint)}section,aside{background:#121923;border:1px solid var(--border);border-radius:15px;padding:20px;min-width:0}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);padding:17px 0;margin:16px 0}.metrics div{padding:0 24px;border-right:1px solid var(--border)}.metrics div:last-child{border:0}.metrics strong{display:block;font-size:28px;line-height:1.3;margin-top:3px;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+strong i{font:500 15px Golos,system-ui;color:var(--dim);letter-spacing:0}.mint{color:var(--mint)}.amber{color:var(--amber)}
+.layout{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(295px,1fr);gap:16px}
+select,button{font:inherit;font-weight:550;color:inherit;cursor:pointer}select{border-radius:9px;border:1px solid #36465c;background:#111a25;padding:8px 12px;max-width:100%}.modes{background:#0b121c;border:1px solid var(--border);border-radius:10px;padding:3px;gap:2px}.modes button{padding:6px 12px;border:0;border-radius:6px;color:var(--dim);background:transparent;font-size:13px}.modes button[aria-pressed=true]{background:#29384b;color:white}
+.legend{margin:16px 0 9px;font-size:12px;color:var(--dim)}.legend span:before{content:'';display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;background:var(--dot)}.chart{display:grid;grid-template-columns:23px repeat(64,minmax(0,1fr));gap:2px;align-items:center}
+.chart span{font:10px/13px Consolas,monospace;color:#9eb0c8}.chart b{display:block;height:14px;border-radius:2px;background:#224840}.chart b[data-v="1"]{background:var(--blue)}.chart b[data-v="2"]{background:var(--amber)}.chart b[data-v="3"]{background:#f09284}.axis{display:flex;justify-content:space-between;margin-left:24px;font:11px/25px Consolas,monospace;color:var(--dim)}hr{border:0;border-top:1px solid var(--border);margin:16px 0}
+#summary{margin-top:15px;font-size:13px}.word{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0;text-align:center}.word b{display:block;border:1px solid #2b574e;background:#142e2b;color:var(--mint);border-radius:5px;font:600 19px/36px Consolas,monospace;margin-top:5px}.word .wrong{background:#372c21;color:var(--amber);border-color:#745c39}.formula{font-size:25px;font-weight:650;margin-top:10px;font-variant-numeric:tabular-nums}
+.line{display:flex;align-items:center;justify-content:space-between;color:var(--dim);margin-top:8px}.line b{font:600 15px Consolas,monospace}
+.bottom{margin-top:16px}.bottom p{font-size:13px;margin-top:7px}.memory{display:grid;grid-template-columns:repeat(32,1fr);gap:4px;margin:16px 0 10px}.memory b{text-align:center;border-radius:4px;background:#1a293d;color:#aac6ff;font:600 15px/30px Consolas,monospace}.memory b.lock{background:#183732;color:var(--mint)}
+footer{margin-top:16px;color:var(--dim);font-size:12px}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}button:focus-visible,select:focus-visible{outline:2px solid var(--blue)}@media(max-width:850px){.layout{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr);gap:12px 0}.metrics div{padding:0 15px}.metrics div:nth-child(2){border:none}.memory{grid-template-columns:repeat(16,1fr)}.chart{gap:2px 1px}.chart b{height:11px}.metrics strong{font-size:23px}section,aside{padding:14px}.controls{gap:9px}h1{font-size:18px}}
+</style></head>
+<body><main>
+<header><h1><span>ВЕЕР × Триада</span> &nbsp; Проверка расчёта</h1><small>Сохранённый опыт · 64 мира · 12 тактов · 512 клеток</small></header>
+<div class="controls"><select id="case" aria-label="Вид сбоя"><option value="coherent">Согласованная подмена числа</option><option value="single">Сбой одного канала</option></select>
+<div class="modes" aria-label="Вид проверки"><button aria-pressed="true" data-mode="triada">Триада</button><button aria-pressed="false" data-mode="hybrid">Гибрид с пересчётом</button></div></div>
+<section class="metrics" aria-live="polite">
+<div><small>Сумма по наблюдениям</small><strong>264</strong></div>
+<div><small>Принято при отборе</small><strong id="used"></strong></div>
+<div><small>Совпало состояний</small><strong id="same"></strong></div>
+<div><small>Верных битов прогноза</small><strong id="future"></strong></div>
+</section>
+<div class="layout"><section><div class="row"><h2>Где изменился рой</h2><small>Столбец — позиция мира</small></div>
+<div class="legend"><span style="--dot:#347465">Совпало</span><span style="--dot:#8eb1fc">Формула</span><span style="--dot:#fac076">Сила</span><span style="--dot:#f09284">Оба поля</span></div>
+<div class="axis"><span>1</span><span>8</span><span>16</span><span>24</span><span>32</span><span>40</span><span>48</span><span>56</span><span>64</span></div>
+<div id="chart" class="chart" role="img"></div><p id="summary"></p></section>
+<aside><h2>Арифметика отбора</h2><div class="formula">248 + 16 = <span class="mint">264</span></div>
+<div class="word" id="word"></div>
+<div class="line">Из трёх остатков <b class="amber">9</b></div>
+<div class="line">Четвёртый канал <b id="valid"></b></div>
+<div class="line">Повтор сложения <b id="retry"></b></div><hr>
+<p id="why"></p></aside></div>
+<section class="bottom"><div class="row"><h2>Правило после 12 тактов</h2><small id="count"></small></div>
+<div class="memory" id="memory"></div><p>Зелёные биты закрепила память. Синие следуют из формулы лидера. Порядок входов от 00000 до 11111.</p>
+<hr><div class="row"><h2>Сверка на трёх ПК</h2><small id="score" class="mint"></small></div>
+<p>Игровой ПК, NUCBOX M8 и ASUS MiMi воспроизвели контрольный опыт с одиночным сбоем. Сверены все 12 состояний, принятое число, закон и прогноз. Языковая модель поясняет результат отдельно от вычислителя.</p>
+<p id="labels"></p></section>
+<footer class="row"><span>Имре Миндак · Локальная лаборатория · Синтетический опыт</span><span><a href="README.md">Инструкция</a> &nbsp;·&nbsp; <a href="results/verification.json">Результаты тестов</a> &nbsp;·&nbsp; <a href="results/model-tests-ru.json">Ответы модели</a></span></footer>
+</main><script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+let mode='triada';
+function metric(id,v,max){el(id).innerHTML=v+(id==='used'?'':' <i>/ '+max+'</i>');el(id).className=v===max?'mint':'amber'}
+function render(){
+ const name=el('case').value,ev=data[name],r=ev[mode],coherent=name==='coherent';
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+ const same=r.same;
+ metric('used',r.used,264);metric('same',same,12);metric('future',r.future,4096);
+ el('word').innerHTML=ev.word.map((v,i)=>'<div><small>mod '+[15,16,17,31][i]+'</small><b class="'+(v===[9,8,9,16][i]?'':'wrong')+'">'+v+'</b></div>').join('');
+ el('valid').textContent=coherent?'согласован':'расхождение';el('valid').className=coherent?'mint':'amber';
+ el('retry').textContent=r.used===264?'выполнен':'пропущен';
+ el('chart').innerHTML=r.cells.map((row,t)=>'<span>'+String(t+1).padStart(2,'0')+'</span>'+row.map((v,i)=>'<b data-v="'+v+'" title="Такт '+(t+1)+', позиция '+(i+1)+' · '+['совпало','формула','сила','формула и сила'][v]+'"></b>').join('')).join('');
+ el('summary').textContent=same===12?'Все позиции совпали с расчётом без сбоя. Рой получил верную сумму до отбора.':'Уже на первом такте изменились 11 формул и 11 оценок силы. Включите гибрид с пересчётом и сравните результат.';
+ el('chart').setAttribute('aria-label',el('summary').textContent);
+ el('why').textContent=!coherent?'Остаток по модулю 16 изменился с 8 на 9. Дополнительный канал заметил расхождение.':mode==='hybrid'?'Независимый подсчёт ошибок по исходным наблюдениям дал 264. Проверка отклонила число 9 до отбора.':'Все остатки соответствуют числу 9. Одной проверки согласованности недостаточно.';
+ el('memory').innerHTML=Array.from({length:32},(_,n)=>'<b class="'+(r.lock>>>n&1?'lock':'')+'">'+(r.rule>>>n&1)+'</b>').join('');
+ el('count').textContent='Закреплено '+r.lock.toString(2).replaceAll('0','').length+' из 32';
+ el('score').textContent=data.nodes+' из 3 · все состояния совпали';
+ el('labels').textContent='На одних и тех же 10 вопросах Qwen дала '+data.model[0]+' верных числовых ответов с исходными полями и '+data.model[1]+' с русскими подписями. Это проверка одного опыта.';
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{mode=b.dataset.mode;render()});
+el('case').onchange=render;render();
+</script></body></html>

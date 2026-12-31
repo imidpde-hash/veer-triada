@@ -1,0 +1,66 @@
+{
+ "evidence_id": "ev_354cae9d01366da3ac3fbf1157259a4a9feb5565a84fda6ac552c0565b8cd0fb",
+ "subject": {
+  "name": "hybrid.origin.bin",
+  "digest": {
+   "sha256": "4eea51f91c8cff1c45a8e8a12255fcd716cfbd592b9aa2b91f49190bbb7e2a51"
+  },
+  "local_path": "<local-path>",
+  "format": "elf",
+  "architecture": null
+ },
+ "provider": {
+  "id": "rea-native-exports",
+  "name": "REA PE/ELF export table reader",
+  "version": "1"
+ },
+ "analysis_profile": null,
+ "predicate_type": "rea.analysis",
+ "operation": "inspect_native_exports",
+ "parameters": {
+  "path": "<local-path>",
+  "max_file_bytes": 268435456
+ },
+ "raw_result": null,
+ "normalized_result": {
+  "artifact": {
+   "path": "<local-path>",
+   "sha256": "4eea51f91c8cff1c45a8e8a12255fcd716cfbd592b9aa2b91f49190bbb7e2a51",
+   "bytes": 568056
+  },
+  "format": "elf",
+  "architecture": "amd64",
+  "bits": 64,
+  "byte_order": "little",
+  "exports": [],
+  "coverage": {
+   "status": "complete",
+   "reason": null,
+   "examined_entries": 68,
+   "exports": 0
+  },
+  "issues": [],
+  "limitations": [
+   "Rows list defined default- or protected-visibility global, weak and unique dynamic symbols; local, hidden, internal and undefined symbols are not exports.",
+   "A hidden symbol version is not the default version that a by-name dlsym lookup selects.",
+   "Rows reproduce the dynamic symbol table; they do not establish that a symbol is reachable, safe to call or loaded at runtime."
+  ]
+ },
+ "confidence": "observed",
+ "authority": "shipped-artifact",
+ "environment": null,
+ "limitations": [
+  "Rows list defined default- or protected-visibility global, weak and unique dynamic symbols; local, hidden, internal and undefined symbols are not exports.",
+  "A hidden symbol version is not the default version that a by-name dlsym lookup selects.",
+  "Rows reproduce the dynamic symbol table; they do not establish that a symbol is reachable, safe to call or loaded at runtime."
+ ],
+ "relationship_coverage": null,
+ "locations": [
+  {
+   "kind": "artifact-path",
+   "path": "<local-path>"
+  }
+ ],
+ "evidence_links": [],
+ "caller_input_path": "<local-path>"
+}

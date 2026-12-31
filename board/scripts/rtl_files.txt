@@ -1,0 +1,17 @@
+rtl/pkg/triada_pkg.sv
+rtl/pkg/ecc_pkg.sv
+rtl/common/sync_lib.sv
+rtl/core/fold_unit.sv
+rtl/core/triad_x2_unit.sv
+rtl/core/core_mem.sv
+rtl/core/triada_core.sv
+rtl/core/core_complex.sv
+rtl/mem/sdram_chip.sv
+rtl/mem/sdram_ctrl.sv
+rtl/video/vram_dp.sv
+rtl/video/vga_fb_scan.sv
+rtl/video/pixel_engine.sv
+rtl/periph/csr_board.sv
+rtl/periph/uart_tx.sv
+rtl/bus/tbus_fabric.sv
+rtl/board/triada_board_top.sv

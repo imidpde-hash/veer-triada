@@ -1,0 +1,19 @@
+GATE-LEVEL ice40 RESULT K=8 AW=9 CHECK=1 tests=1000 pass=1000 fail=0 words=2010240
+real	0m25.485s
+build fail ecp5
+%Error: /usr/share/yosys/ecp5/cells_sim.v:678:10: Cannot find include file: cells_ff.vh
+%Error: /usr/share/yosys/ecp5/cells_sim.v:678:10: This may be because there's no search path specified with -I<dir>.
+%Error: /usr/share/yosys/ecp5/cells_sim.v:679:10: Cannot find include file: cells_io.vh
+%Error: Exiting due to 3 error(s)
+FAIL t=2 L=2 golden=000012e0 got=00000000 chk=1
+FAIL t=3 L=512 golden=ffefec9d got=00000000 chk=1
+FAIL t=5 L=74 golden=9a517c09 got=00000000 chk=1
+FAIL t=7 L=58 golden=0001cbdc got=00000000 chk=1
+FAIL t=8 L=404 golden=fff349ef got=00000000 chk=1
+FAIL t=10 L=46 golden=62dba651 got=00000000 chk=1
+FAIL t=12 L=2 golden=00000f25 got=00000000 chk=1
+FAIL t=13 L=496 golden=fff08798 got=00000000 chk=1
+FAIL t=15 L=111 golden=b9330a83 got=00000000 chk=1
+FAIL t=17 L=346 golden=000ae3e8 got=00000000 chk=1
+GATE-LEVEL ecp5 RESULT K=16 AW=9 CHECK=1 tests=1000 pass=177 fail=823 words=4097280
+real	4m53.461s

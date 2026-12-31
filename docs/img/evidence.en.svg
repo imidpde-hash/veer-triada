@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 824" width="680" height="824" role="img" aria-label="What stands behind each claim" font-family="'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif">
+<title>What stands behind each claim</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606D"/></marker></defs>
+<rect width="680" height="824" rx="14" fill="#FFFFFF" stroke="#C9D1D9"/>
+<text x="28" y="44" font-size="24" fill="#17212B" font-weight="700" text-anchor="start">What stands behind each claim</text>
+<text x="28" y="72" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">Filled: this kind of check exists and passed. Empty: it does not</text>
+<text x="28" y="94" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">exist yet.</text>
+<text transform="translate(341 252) rotate(-58)" font-size="14.5" fill="#17212B">machine proof</text>
+<text transform="translate(388 252) rotate(-58)" font-size="14.5" fill="#17212B">every case tried</text>
+<text transform="translate(435 252) rotate(-58)" font-size="14.5" fill="#17212B">test series</text>
+<text transform="translate(482 252) rotate(-58)" font-size="14.5" fill="#17212B">3 PCs, same bytes</text>
+<text transform="translate(529 252) rotate(-58)" font-size="14.5" fill="#17212B">repeated 31 Dec</text>
+<text transform="translate(576 252) rotate(-58)" font-size="14.5" fill="#17212B">chip model</text>
+<text transform="translate(623 252) rotate(-58)" font-size="14.5" fill="#17212B">real board</text>
+<rect x="20" y="264" width="640" height="46" rx="6" fill="#F4F6F8"/>
+<rect x="28" y="272" width="6" height="30" rx="3" fill="#3F51C7"/>
+<text x="42" y="284" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Seven circuit blocks equal the</text>
+<text x="42" y="302" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">formula</text>
+<circle cx="336" cy="287" r="9" fill="#3F51C7"/>
+<circle cx="383" cy="287" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="287" r="9" fill="#3F51C7"/>
+<circle cx="477" cy="287" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="287" r="9" fill="#3F51C7"/>
+<circle cx="571" cy="287" r="9" fill="#3F51C7"/>
+<circle cx="618" cy="287" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="320" width="6" height="30" rx="3" fill="#3F51C7"/>
+<text x="42" y="332" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">One wrong remainder is always</text>
+<text x="42" y="350" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">caught</text>
+<circle cx="336" cy="335" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="335" r="9" fill="#3F51C7"/>
+<circle cx="430" cy="335" r="9" fill="#3F51C7"/>
+<circle cx="477" cy="335" r="9" fill="#3F51C7"/>
+<circle cx="524" cy="335" r="9" fill="#3F51C7"/>
+<circle cx="571" cy="335" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="335" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="20" y="360" width="640" height="46" rx="6" fill="#F4F6F8"/>
+<rect x="28" y="368" width="6" height="30" rx="3" fill="#3F51C7"/>
+<text x="42" y="380" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">The core follows the model step</text>
+<text x="42" y="398" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">by step</text>
+<circle cx="336" cy="383" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="383" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="383" r="9" fill="#3F51C7"/>
+<circle cx="477" cy="383" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="383" r="9" fill="#3F51C7"/>
+<circle cx="571" cy="383" r="9" fill="#3F51C7"/>
+<circle cx="618" cy="383" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="416" width="6" height="30" rx="3" fill="#3F51C7"/>
+<text x="42" y="428" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Eights and a collector: same sum,</text>
+<text x="42" y="446" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">40 GB/s</text>
+<circle cx="336" cy="431" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="431" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="431" r="9" fill="#3F51C7"/>
+<circle cx="477" cy="431" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="431" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="571" cy="431" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="431" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="20" y="456" width="640" height="46" rx="6" fill="#F4F6F8"/>
+<rect x="28" y="464" width="6" height="30" rx="3" fill="#0E8A6D"/>
+<text x="42" y="484" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">VEER repeats to the last bit</text>
+<circle cx="336" cy="479" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="479" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="479" r="9" fill="#0E8A6D"/>
+<circle cx="477" cy="479" r="9" fill="#0E8A6D"/>
+<circle cx="524" cy="479" r="9" fill="#0E8A6D"/>
+<circle cx="571" cy="479" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="479" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="512" width="6" height="30" rx="3" fill="#0E8A6D"/>
+<text x="42" y="524" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">VEER guesses unseen cases of real</text>
+<text x="42" y="542" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">rules</text>
+<circle cx="336" cy="527" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="527" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="527" r="9" fill="#0E8A6D"/>
+<circle cx="477" cy="527" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="527" r="9" fill="#0E8A6D"/>
+<circle cx="571" cy="527" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="527" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="20" y="552" width="640" height="46" rx="6" fill="#F4F6F8"/>
+<rect x="28" y="560" width="6" height="30" rx="3" fill="#17212B"/>
+<text x="42" y="572" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Guarded learning survives one</text>
+<text x="42" y="590" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">fault</text>
+<circle cx="336" cy="575" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="575" r="9" fill="#17212B"/>
+<circle cx="430" cy="575" r="9" fill="#17212B"/>
+<circle cx="477" cy="575" r="9" fill="#17212B"/>
+<circle cx="524" cy="575" r="9" fill="#17212B"/>
+<circle cx="571" cy="575" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="575" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="608" width="6" height="30" rx="3" fill="#17212B"/>
+<text x="42" y="628" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Recount catches consistent damage</text>
+<circle cx="336" cy="623" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="623" r="9" fill="#17212B"/>
+<circle cx="430" cy="623" r="9" fill="#17212B"/>
+<circle cx="477" cy="623" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="623" r="9" fill="#17212B"/>
+<circle cx="571" cy="623" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="623" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="20" y="648" width="640" height="46" rx="6" fill="#F4F6F8"/>
+<rect x="28" y="656" width="6" height="30" rx="3" fill="#B8621B"/>
+<text x="42" y="676" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Rebuilt programs behave the same</text>
+<circle cx="336" cy="671" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="671" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="671" r="9" fill="#B8621B"/>
+<circle cx="477" cy="671" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="671" r="9" fill="#B8621B"/>
+<circle cx="571" cy="671" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="671" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="704" width="6" height="30" rx="3" fill="#17212B"/>
+<text x="42" y="724" font-size="15" fill="#17212B" font-weight="400" text-anchor="start">Speed or energy gain in hardware</text>
+<circle cx="336" cy="719" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="383" cy="719" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="430" cy="719" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="477" cy="719" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="524" cy="719" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="571" cy="719" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<circle cx="618" cy="719" r="5" fill="#FFFFFF" stroke="#C9D1D9" stroke-width="1.5"/>
+<text x="28" y="776" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">The last column is empty on purpose: no physical FPGA board has been</text>
+<text x="28" y="796" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">measured. The last row is a hypothesis.</text>
+</svg>

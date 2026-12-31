@@ -1,0 +1,11 @@
+# Smoke-тест: питание, сброс кнопкой, идентификатор платы, состояние шины
+power on
+wait 600
+print after_power
+reset
+sysid
+read 0x40000008          # SYS_STATUS: pwr_good, core_run, ker_busy, vid_on
+read 0x40000600          # MEM_CTRL: refresh_en
+read 0x10200000          # CR_CTRL (состояние ядра)
+read 0x40000018          # R_CYCLES
+print after_reset

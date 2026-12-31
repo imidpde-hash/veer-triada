@@ -1,0 +1,53 @@
+{
+  "plan": {
+    "plan_sha256": "af0202d65347cf1eca33eef5ca3a47180fae8ee4636b12543d245ee72a7dd27e",
+    "schema": "reforge.plan/2.4",
+    "setup": {
+      "control_sha256": "9745bdb8ec129e607f99bed0d14e9cf86a7e6f8b4cee1f9d59238f42f7f9d9a8",
+      "criteria": {
+        "abstain": "consensus unless leader, vote and direct agree",
+        "baseline": "majority",
+        "decision": "compare primary and baseline by count of correct predictions",
+        "duplicates": "collapse equal answers",
+        "majority_tie": 0,
+        "methods": [
+          "majority",
+          "vote",
+          "leader",
+          "direct",
+          "consensus"
+        ],
+        "metric": "correct / unique unseen controls, including abstentions in denominator",
+        "overlap": "exclude all known inputs, block if conflicting",
+        "padding": "right with zeros on prediction",
+        "primary": "vote",
+        "schema": "reforge.study/2.4",
+        "seed": 42,
+        "ticks": 12,
+        "worlds": 64
+      },
+      "forecast_sha256": "9657ff4151d687beb58e9efbd81a890639292d699ec91ebbf94431b5870fb155",
+      "implementation_sha256": "79e8ee7e82087e5a382acda7e3ef7329efeb39301d9ebfe766db68db6fe36cf8",
+      "repeated_control": 1,
+      "repeated_train": 0,
+      "trace_sha256": "4804ebcd49904ebe0a016f4d470e7226822a53cf52883240d935254fd295aea9",
+      "train_sha256": "01945517789bfcb00496811ee9239529bc169b6829eaab394da2c3313a6222bd",
+      "unique_control": 8,
+      "unique_train": 10,
+      "width": 4
+    }
+  },
+  "result_sha256": "abc9de2daab795c8937be1cc0f97f10b7a92a98ed9f78b5aadf0c438db2dd36a",
+  "summary": {
+    "conflicts": 1,
+    "delta": null,
+    "held_out": 6,
+    "overlap": 2,
+    "plan_sha256": "af0202d65347cf1eca33eef5ca3a47180fae8ee4636b12543d245ee72a7dd27e",
+    "schema": "reforge.result/2.4",
+    "score_allowed": false,
+    "scores": {},
+    "unmeasured": 0,
+    "verdict": "blocked"
+  }
+}

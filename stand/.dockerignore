@@ -1,0 +1,15 @@
+*
+!Dockerfile
+!.dockerignore
+!compose.yaml
+!*.py
+!*.cmd
+!*.md
+!SHA256SUMS.json
+!veer/
+!triada/
+!ui/
+!results/
+!data/
+**/__pycache__/
+**/*.pyc

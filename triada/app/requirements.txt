@@ -1,0 +1,14 @@
+# Circuit tools, the same versions as requirements.lock.txt.
+# That file holds the checksums of the Windows packages. Use this one on Linux and macOS.
+amaranth==0.5.10
+click==8.5.0
+jinja2==3.1.6
+jschon==0.11.1
+markupsafe==3.0.4
+platformdirs==4.13.0
+pyvcd==0.4.2
+rfc3986==2.0.0
+wasmtime==47.0.1
+yowasp-nextpnr-ice40==0.11.1.0.post826
+yowasp-runtime==1.96
+yowasp-yosys==0.70.0.0.post1259

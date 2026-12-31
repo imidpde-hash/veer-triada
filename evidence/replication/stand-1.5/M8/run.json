@@ -1,0 +1,38 @@
+{
+  "os": "Windows",
+  "python": "3.15.1",
+  "machine": "AMD64",
+  "elapsed": 96.749,
+  "inputs": {
+    "portable.py": "ac89a1549225b9b4604dbbef740aa8cb97ea9b5e431757110d7a3637f329260e",
+    "integration.py": "4359a5b304c8930678f13c479a7f958b54ed3bd2cffb3c4f626baf9057cf034a",
+    "sensors.py": "8dc6e8a51674c90c059b2e2a5cee455c44e30517b8702937d2c1c4abf50c85e0",
+    "stress.py": "31d6d7a470e87fbbc88805dd156be4cb8795885bbaac0a93d6aab767c4666fab",
+    "study.py": "fccb3b75264f463003f45517241c98461f7bb5f66d164c1f6ee84d1156fd03ad",
+    "wide.py": "e6da49412e620c5fd98e3b59ad01b994867e60fff98b26baf786e263b3c87697",
+    "bridge.py": "db5192290897f76a4077558d2910b5afe4305554fa2c4fd759a27132b416e4bf",
+    "veer_mini.py": "5c055227da7964565fff77b3a88d90ba9387b72978c9e80cd67a5ceb415f2625",
+    "veer/bench.py": "00973bf5bf49d098f568e3290616bf88db053b0f412b87c5fd5fe591952734d8",
+    "veer/engine.py": "f017cd325860825e4abaed72bd6216cc6ba8ac6e638a221790e65abd1849ed8f",
+    "veer/formula.py": "7d1e2703c972636d89c0f5199c43a77592a3c95da49c2e855d7f5c2b7b42c26a",
+    "veer/lab.py": "37c11bcf78b03154e0815df2565ea3963aa68f1a50d985f20688a00075ab5f0f",
+    "veer/research.py": "f71fbf5d656e21368be3ebf26e903a0df8c33436836fe73df4278c3038881331",
+    "veer/__init__.py": "e388d07f5234e207b3995a873d8df433670572cc59ebf71574d2d87d92208d6c",
+    "triada/rns.py": "d42c0b52270c1a7ddeacbca02c78453c013f216e7c56e51f190e6308fd63c38d",
+    "triada/__init__.py": "c667faa303c57ed770cdeb046ef2999f8766526b486cdbc7baab4ea886b85b7e",
+    "data/occupancy.zip": "4ae3f46aa98eedff564a9f6924d1635173e2fd2c816004342a9be93076d3a81a",
+    "data/README.md": "771fffb5a3c5cb22c142d3971ef1ac4de20468d2083241233c520dc6ce982a17"
+  },
+  "outputs": {
+    "transfer.csv": "0de26982958623e616e17f3ccd0e2ab5d373553f0a0920454682828d025c6449",
+    "drift.csv": "ea1bca01368384bd3728550974fdb5fbb3350324eab4594ae25a446f64dc153f",
+    "study.json": "07698c2e524e04a77e0d04c45ac33a025768171784e15cd4ba17ae5ec82ae091",
+    "injections.csv": "3e75da21576a1dec7c0f0cbe9baf1cb17888c22d071cdecbe1b4acc81a9c8b62",
+    "integration.json": "d3872af82f440b0c0eade89646ae8ec3b115482adc77af528069882a80fde74d",
+    "sensors.json": "b39cbd7ef2c72da5a2fd6b137b80a6f667426854e8c8067243d2c86a4639b23f",
+    "stress.csv": "2bc4c5daa325ec07db4e3a61322f8f0aed721070165a3401b46177991d76f30e",
+    "stress.json": "d7f408b82ed5ab4546fba0aace6e5884d5078d43cf1057859d9f2a3ff09a8da8",
+    "wide.csv": "2b2bf53957e2877667f0971cbcf34e0dd59959c833173a59fd07306d83f06985",
+    "wide.json": "f8b6c3122f69f8ac54a8cffb0f63139689e3248258f0d3d894b0c6b7e03a34bb"
+  }
+}

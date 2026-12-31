@@ -1,0 +1,109 @@
+{
+  "channels": {
+    "moduli": [
+      15,
+      16,
+      17,
+      31
+    ],
+    "values": 4080,
+    "changes": [
+      57120,
+      61200,
+      65280,
+      122400
+    ],
+    "missed": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "cleanRejected": 0,
+    "double": {
+      "from": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        0,
+        2,
+        23
+      ],
+      "acceptedByRNS": true,
+      "value": 240
+    }
+  },
+  "methods": {
+    "integer": {
+      "clean": 32,
+      "cleanMatch": 32,
+      "faults": 32,
+      "chainMatch": 7,
+      "lawMatch": 32,
+      "alarms": 0,
+      "retries": 0,
+      "blocked": 0
+    },
+    "duplicate": {
+      "clean": 32,
+      "cleanMatch": 32,
+      "faults": 32,
+      "chainMatch": 32,
+      "lawMatch": 32,
+      "alarms": 32,
+      "retries": 32,
+      "blocked": 0
+    },
+    "three": {
+      "clean": 32,
+      "cleanMatch": 32,
+      "faults": 96,
+      "chainMatch": 15,
+      "lawMatch": 96,
+      "alarms": 0,
+      "retries": 0,
+      "blocked": 0
+    },
+    "range": {
+      "clean": 32,
+      "cleanMatch": 32,
+      "faults": 96,
+      "chainMatch": 96,
+      "lawMatch": 96,
+      "alarms": 96,
+      "retries": 96,
+      "blocked": 0
+    },
+    "triada": {
+      "clean": 32,
+      "cleanMatch": 32,
+      "faults": 128,
+      "chainMatch": 128,
+      "lawMatch": 128,
+      "alarms": 128,
+      "retries": 128,
+      "blocked": 0
+    }
+  },
+  "limits": {
+    "common": {
+      "alarms": 0,
+      "blocked": 0,
+      "different": 25
+    },
+    "coherent": {
+      "alarms": 0,
+      "blocked": 0,
+      "different": 25
+    },
+    "persistent": {
+      "alarms": 32,
+      "blocked": 32,
+      "different": 32
+    }
+  }
+}

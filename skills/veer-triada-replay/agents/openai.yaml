@@ -1,0 +1,4 @@
+interface:
+  display_name: "ВЕЕР × Триада"
+  short_description: "Повторить испытания и сравнить защиту от ошибок"
+  default_prompt: "Используй $veer-triada-replay для проверки воспроизводимости и сбоев каналов."

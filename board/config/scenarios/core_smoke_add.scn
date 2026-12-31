@@ -1,0 +1,18 @@
+# Ручная проверка ядра: ANS = N + ONE (LDA N; ADD ONE; STO ANS; STP)
+power on
+wait 300
+reset
+write 0x10000000 5
+write 0x10000008 1
+write 0x10000010 0
+write 0x10100000 0x10000000
+write 0x10100008 0x30000001
+write 0x10100010 0x20000002
+write 0x10100018 0xB0000000
+write 0x10200018 4
+write 0x10200020 1000
+write 0x10200068 2
+run
+waithalt 100
+read 0x10000010
+read 0x10200028

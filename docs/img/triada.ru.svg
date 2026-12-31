@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 734" width="680" height="734" role="img" aria-label="Как Триада проверяет сумму" font-family="'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif">
+<title>Как Триада проверяет сумму</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#52606D"/></marker></defs>
+<rect width="680" height="734" rx="14" fill="#FFFFFF" stroke="#C9D1D9"/>
+<text x="28" y="44" font-size="24" fill="#17212B" font-weight="700" text-anchor="start">Как Триада проверяет сумму</text>
+<text x="28" y="72" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">Число раскладывается на остатки. Каждый канал складывает сам, а</text>
+<text x="28" y="94" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">четвёртый нужен только для того, чтобы возразить.</text>
+<text x="340.0" y="148" font-size="26" fill="#17212B" font-weight="700" text-anchor="middle">248 + 16 = 264</text>
+<path d="M340.0 162 L103 186" fill="none" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="188" width="150" height="92" rx="10" fill="#E8EAF9" stroke="#3F51C7" stroke-width="1.5"/>
+<text x="103" y="214" font-size="17" fill="#3F51C7" font-weight="700" text-anchor="middle">mod 15</text>
+<text x="103" y="240" font-size="17" fill="#52606D" font-weight="400" text-anchor="middle">8 + 1</text>
+<text x="103" y="267" font-size="22" fill="#17212B" font-weight="700" text-anchor="middle">9</text>
+<path d="M340.0 162 L261 186" fill="none" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="186" y="188" width="150" height="92" rx="10" fill="#E8EAF9" stroke="#3F51C7" stroke-width="1.5"/>
+<text x="261" y="214" font-size="17" fill="#3F51C7" font-weight="700" text-anchor="middle">mod 16</text>
+<text x="261" y="240" font-size="17" fill="#52606D" font-weight="400" text-anchor="middle">8 + 0</text>
+<text x="261" y="267" font-size="22" fill="#17212B" font-weight="700" text-anchor="middle">8</text>
+<path d="M340.0 162 L419 186" fill="none" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="344" y="188" width="150" height="92" rx="10" fill="#E8EAF9" stroke="#3F51C7" stroke-width="1.5"/>
+<text x="419" y="214" font-size="17" fill="#3F51C7" font-weight="700" text-anchor="middle">mod 17</text>
+<text x="419" y="240" font-size="17" fill="#52606D" font-weight="400" text-anchor="middle">10 + 16</text>
+<text x="419" y="267" font-size="22" fill="#17212B" font-weight="700" text-anchor="middle">9</text>
+<path d="M340.0 162 L577 186" fill="none" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="502" y="188" width="150" height="92" rx="10" fill="#E8EAF9" stroke="#3F51C7" stroke-width="1.5"/>
+<text x="577" y="214" font-size="17" fill="#3F51C7" font-weight="700" text-anchor="middle">mod 31</text>
+<text x="577" y="240" font-size="17" fill="#52606D" font-weight="400" text-anchor="middle">0 + 16</text>
+<text x="577" y="267" font-size="22" fill="#17212B" font-weight="700" text-anchor="middle">16</text>
+<text x="577" y="300" font-size="14" fill="#52606D" font-weight="400" text-anchor="middle">контрольный канал</text>
+<text x="28" y="330" font-size="18" fill="#C62F3B" font-weight="650" text-anchor="start">Один канал испорчен: 8 стало 9</text>
+<text x="28" y="356" font-size="16" fill="#52606D" font-weight="400" text-anchor="start">Числа взяты из записанного опыта, закон 22.</text>
+<rect x="28" y="384" width="624" height="66" rx="10" fill="#F4F6F8" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="384" width="8" height="66" rx="4" fill="#C62F3B"/>
+<text x="52" y="412" font-size="17" fill="#17212B" font-weight="650" text-anchor="start">Три канала и проверка диапазона</text>
+<text x="52" y="435" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">9, 9, 9 похоже на правду: это число 9, а не 264</text>
+<text x="636" y="425" font-size="17" fill="#C62F3B" font-weight="700" text-anchor="end">принято</text>
+<rect x="28" y="462" width="624" height="66" rx="10" fill="#F4F6F8" stroke="#C9D1D9" stroke-width="1.5"/>
+<rect x="28" y="462" width="8" height="66" rx="4" fill="#0E8A6D"/>
+<text x="52" y="490" font-size="17" fill="#17212B" font-weight="650" text-anchor="start">Четвёртый канал, mod 31</text>
+<text x="52" y="513" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">у числа 9 остаток 9, а в канале лежит 16</text>
+<text x="636" y="503" font-size="17" fill="#0E8A6D" font-weight="700" text-anchor="end">поймано</text>
+<text x="28" y="562" font-size="18" fill="#17212B" font-weight="650" text-anchor="start">Что происходит дальше</text>
+<rect x="28" y="578" width="196" height="58" rx="10" fill="#E8EAF9" stroke="#3F51C7" stroke-width="1.5"/>
+<text x="126" y="613" font-size="16" fill="#17212B" font-weight="600" text-anchor="middle">отказ</text>
+<rect x="239" y="578" width="196" height="58" rx="10" fill="#E8EAF9" stroke="#3F51C7" stroke-width="1.5"/>
+<text x="337" y="613" font-size="16" fill="#17212B" font-weight="600" text-anchor="middle">один пересчёт</text>
+<path d="M225 607 L237 607" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#a)"/>
+<rect x="450" y="578" width="196" height="58" rx="10" fill="#E8EAF9" stroke="#3F51C7" stroke-width="1.5"/>
+<text x="548" y="613" font-size="16" fill="#17212B" font-weight="600" text-anchor="middle">264 или стоп</text>
+<path d="M436 607 L448 607" fill="none" stroke="#52606D" stroke-width="2" marker-end="url(#a)"/>
+<text x="28" y="666" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">Любой один неверный остаток будет пойман, это проверено перебором всех</text>
+<text x="28" y="686" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">вариантов. Согласованную порчу всех каналов или неверное исходное число</text>
+<text x="28" y="706" font-size="15" fill="#52606D" font-weight="400" text-anchor="start">здесь не видно. Для этого есть независимый пересчёт.</text>
+</svg>

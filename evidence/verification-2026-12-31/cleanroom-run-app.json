@@ -1,0 +1,18 @@
+{
+  "recorded": {
+    "cases": 6653,
+    "compared": 6653,
+    "skipped": 0,
+    "first_skipped": [],
+    "disagreements": 0,
+    "first": [],
+    "units_never_giving_a_value": []
+  },
+  "fuzz": {
+    "inputs_tried": 660000,
+    "skipped": 0,
+    "seed": 1,
+    "disagreements": 0,
+    "first": []
+  }
+}

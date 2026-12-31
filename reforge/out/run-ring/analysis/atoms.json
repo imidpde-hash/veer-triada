@@ -1,0 +1,1076 @@
+{
+ "root": "triada",
+ "files": [
+  {
+   "path": "__init__.py",
+   "bytes": 147,
+   "sha256": "c667faa303c57ed770cdeb046ef2999f8766526b486cdbc7baab4ea886b85b7e",
+   "language": "python",
+   "functions": [],
+   "classes": [],
+   "imports": [],
+   "identifiers": [
+    "__version__"
+   ]
+  },
+  {
+   "path": "isa.py",
+   "bytes": 5120,
+   "sha256": "05d18961697235c2867ae9e332696e98cc77bcb1ea1e4519db3c419461ece03b",
+   "language": "python",
+   "functions": [
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "source"
+     ],
+     "line": 32
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "ring",
+      "max_steps"
+     ],
+     "line": 80
+    },
+    {
+     "name": "run",
+     "args": [
+      "self",
+      "program",
+      "data"
+     ],
+     "line": 84
+    }
+   ],
+   "classes": [
+    {
+     "name": "Instruction",
+     "line": 25
+    },
+    {
+     "name": "Program",
+     "line": 31
+    },
+    {
+     "name": "RunResult",
+     "line": 71
+    },
+    {
+     "name": "Machine",
+     "line": 79
+    }
+   ],
+   "imports": [
+    ".ring",
+    "dataclasses"
+   ],
+   "identifiers": [
+    "CONDS",
+    "Instruction",
+    "Machine",
+    "OPS",
+    "Program",
+    "RunResult",
+    "__all__",
+    "__init__",
+    "acc",
+    "add",
+    "answer",
+    "arg",
+    "args",
+    "code",
+    "ctz",
+    "data",
+    "ins",
+    "kind",
+    "limit",
+    "line",
+    "lineno",
+    "max_steps",
+    "mem",
+    "memory",
+    "name",
+    "neg",
+    "op",
+    "pc",
+    "program",
+    "raw",
+    "ring",
+    "rot",
+    "run",
+    "self",
+    "sign",
+    "size",
+    "source",
+    "status",
+    "steps",
+    "text"
+   ]
+  },
+  {
+   "path": "lpd.py",
+   "bytes": 4984,
+   "sha256": "c9dfd38199c3c4b505cee16239296f190ac6fdb76045409b3f50c3f20249a818",
+   "language": "python",
+   "functions": [
+    {
+     "name": "verified",
+     "args": [
+      "self"
+     ],
+     "line": 38
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "K",
+      "seed",
+      "rns_n"
+     ],
+     "line": 45
+    },
+    {
+     "name": "_mul",
+     "args": [
+      "a",
+      "b",
+      "m",
+      "c"
+     ],
+     "line": 51
+    },
+    {
+     "name": "_pow",
+     "args": [
+      "self",
+      "a",
+      "e",
+      "m",
+      "c"
+     ],
+     "line": 55
+    },
+    {
+     "name": "is_prime",
+     "args": [
+      "self",
+      "n",
+      "c"
+     ],
+     "line": 66
+    },
+    {
+     "name": "_rho",
+     "args": [
+      "self",
+      "n",
+      "c"
+     ],
+     "line": 90
+    },
+    {
+     "name": "_factor",
+     "args": [
+      "self",
+      "n",
+      "c"
+     ],
+     "line": 121
+    },
+    {
+     "name": "center_check",
+     "args": [
+      "self",
+      "n",
+      "answer",
+      "spf"
+     ],
+     "line": 129
+    },
+    {
+     "name": "largest_proper_divisor",
+     "args": [
+      "self",
+      "n"
+     ],
+     "line": 136
+    }
+   ],
+   "classes": [
+    {
+     "name": "Counters",
+     "line": 22
+    },
+    {
+     "name": "Result",
+     "line": 29
+    },
+    {
+     "name": "Engine",
+     "line": 42
+    }
+   ],
+   "imports": [
+    ".rns",
+    ".sieve",
+    "dataclasses",
+    "math",
+    "random"
+   ],
+   "identifiers": [
+    "Counters",
+    "DOMAIN_LIMIT",
+    "Engine",
+    "K",
+    "MR_BASES",
+    "Result",
+    "_",
+    "__all__",
+    "__init__",
+    "_factor",
+    "_mul",
+    "_pow",
+    "_rho",
+    "a",
+    "answer",
+    "b",
+    "c",
+    "center_check",
+    "checks",
+    "counters",
+    "d",
+    "e",
+    "g",
+    "gcd",
+    "is_prime",
+    "k",
+    "largest_proper_divisor",
+    "m",
+    "mulmod",
+    "n",
+    "p",
+    "path",
+    "q",
+    "r",
+    "result",
+    "rho_restarts",
+    "rns_n",
+    "s",
+    "seed",
+    "self",
+    "shift",
+    "spf",
+    "step",
+    "verified",
+    "x",
+    "y",
+    "ys"
+   ]
+  },
+  {
+   "path": "programs.py",
+   "bytes": 2831,
+   "sha256": "1057b519bda8a9aa4663bf809692b07fdddd588b406ea63d136a372eed1ea107",
+   "language": "python",
+   "functions": [
+    {
+     "name": "kilburn_data",
+     "args": [
+      "N",
+      "ring"
+     ],
+     "line": 106
+    },
+    {
+     "name": "figure8_data",
+     "args": [
+      "N",
+      "ring"
+     ],
+     "line": 113
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".ring"
+   ],
+   "identifiers": [
+    "FIGURE8_DIVISION",
+    "KILBURN_RING",
+    "N",
+    "__all__",
+    "figure8_data",
+    "kilburn_data",
+    "ring"
+   ]
+  },
+  {
+   "path": "ring.py",
+   "bytes": 3660,
+   "sha256": "ae92256ae4e4f14434e7b0b28de597d2618a262df46e2960ec7063cfc7b213d6",
+   "language": "python",
+   "functions": [
+    {
+     "name": "fold",
+     "args": [
+      "x",
+      "k"
+     ],
+     "line": 74
+    },
+    {
+     "name": "nfold",
+     "args": [
+      "x",
+      "k"
+     ],
+     "line": 88
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "n",
+      "canonical_zero"
+     ],
+     "line": 16
+    },
+    {
+     "name": "norm",
+     "args": [
+      "self",
+      "x"
+     ],
+     "line": 24
+    },
+    {
+     "name": "add",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 30
+    },
+    {
+     "name": "neg",
+     "args": [
+      "self",
+      "a"
+     ],
+     "line": 36
+    },
+    {
+     "name": "sub",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 40
+    },
+    {
+     "name": "rot",
+     "args": [
+      "self",
+      "a",
+      "k"
+     ],
+     "line": 43
+    },
+    {
+     "name": "ctz",
+     "args": [
+      "self",
+      "a"
+     ],
+     "line": 49
+    },
+    {
+     "name": "is_negative",
+     "args": [
+      "self",
+      "a"
+     ],
+     "line": 56
+    },
+    {
+     "name": "encode",
+     "args": [
+      "self",
+      "v"
+     ],
+     "line": 59
+    },
+    {
+     "name": "decode",
+     "args": [
+      "self",
+      "a"
+     ],
+     "line": 65
+    },
+    {
+     "name": "residue",
+     "args": [
+      "self",
+      "a"
+     ],
+     "line": 69
+    }
+   ],
+   "classes": [
+    {
+     "name": "Ring",
+     "line": 13
+    }
+   ],
+   "imports": [],
+   "identifiers": [
+    "Ring",
+    "__all__",
+    "__init__",
+    "a",
+    "add",
+    "b",
+    "canonical_zero",
+    "ctz",
+    "decode",
+    "encode",
+    "fold",
+    "is_negative",
+    "k",
+    "limit",
+    "m",
+    "n",
+    "neg",
+    "nfold",
+    "norm",
+    "residue",
+    "rot",
+    "s",
+    "self",
+    "sign",
+    "sub",
+    "v",
+    "x"
+   ]
+  },
+  {
+   "path": "rns.py",
+   "bytes": 2952,
+   "sha256": "d42c0b52270c1a7ddeacbca02c78453c013f216e7c56e51f190e6308fd63c38d",
+   "language": "python",
+   "functions": [
+    {
+     "name": "_crt",
+     "args": [
+      "moduli"
+     ],
+     "line": 16
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "n",
+      "redundant"
+     ],
+     "line": 23
+    },
+    {
+     "name": "_pick_redundant",
+     "args": [
+      "self"
+     ],
+     "line": 33
+    },
+    {
+     "name": "to_rns",
+     "args": [
+      "self",
+      "x"
+     ],
+     "line": 41
+    },
+    {
+     "name": "from_rns",
+     "args": [
+      "self",
+      "r"
+     ],
+     "line": 46
+    },
+    {
+     "name": "add",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 50
+    },
+    {
+     "name": "sub",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 53
+    },
+    {
+     "name": "mul",
+     "args": [
+      "self",
+      "a",
+      "b"
+     ],
+     "line": 56
+    },
+    {
+     "name": "consistent",
+     "args": [
+      "self",
+      "r"
+     ],
+     "line": 59
+    }
+   ],
+   "classes": [
+    {
+     "name": "RNS",
+     "line": 22
+    }
+   ],
+   "imports": [
+    "math"
+   ],
+   "identifiers": [
+    "RNS",
+    "__all__",
+    "__init__",
+    "_crt",
+    "_pick_redundant",
+    "a",
+    "add",
+    "b",
+    "consistent",
+    "from_rns",
+    "k",
+    "m",
+    "moduli",
+    "mul",
+    "n",
+    "q",
+    "r",
+    "redundant",
+    "ri",
+    "self",
+    "sub",
+    "to_rns",
+    "total",
+    "w",
+    "weights",
+    "x",
+    "y"
+   ]
+  },
+  {
+   "path": "sieve.py",
+   "bytes": 4027,
+   "sha256": "ac3c1737e9f3518713b46b4aa55c6f66a7ba522b76d692a697b9ba770d5ce61b",
+   "language": "python",
+   "functions": [
+    {
+     "name": "primes_upto",
+     "args": [
+      "n"
+     ],
+     "line": 16
+    },
+    {
+     "name": "_prime_factors",
+     "args": [
+      "n"
+     ],
+     "line": 27
+    },
+    {
+     "name": "order_of_two",
+     "args": [
+      "p"
+     ],
+     "line": 39
+    },
+    {
+     "name": "__init__",
+     "args": [
+      "self",
+      "K",
+      "prime_limit"
+     ],
+     "line": 57
+    },
+    {
+     "name": "residue",
+     "args": [
+      "N",
+      "key"
+     ],
+     "line": 79
+    },
+    {
+     "name": "divisors",
+     "args": [
+      "self",
+      "N"
+     ],
+     "line": 83
+    },
+    {
+     "name": "smallest_hit",
+     "args": [
+      "self",
+      "N"
+     ],
+     "line": 88
+    },
+    {
+     "name": "smallest_certain",
+     "args": [
+      "self",
+      "N"
+     ],
+     "line": 93
+    }
+   ],
+   "classes": [
+    {
+     "name": "FoldSieve",
+     "line": 50
+    }
+   ],
+   "imports": [
+    ".ring",
+    "math"
+   ],
+   "identifiers": [
+    "FoldSieve",
+    "K",
+    "N",
+    "__all__",
+    "__init__",
+    "_prime_factors",
+    "cache",
+    "covered",
+    "d",
+    "divisors",
+    "f",
+    "flags",
+    "hits",
+    "i",
+    "k",
+    "key",
+    "kind",
+    "limit",
+    "n",
+    "o",
+    "odd_primes",
+    "order_of_two",
+    "out",
+    "p",
+    "plan",
+    "prime_limit",
+    "primes_upto",
+    "ps",
+    "q",
+    "residue",
+    "residues",
+    "self",
+    "smallest_certain",
+    "smallest_hit"
+   ]
+  },
+  {
+   "path": "timing.py",
+   "bytes": 1792,
+   "sha256": "433b340a3e0947d94f186ec2d6491094c31f2c66e7a2c4f9dfd8d4ec5fa3f9d1",
+   "language": "python",
+   "functions": [
+    {
+     "name": "nuclear_trigger_budget",
+     "args": [
+      "bit_s",
+      "word_bits",
+      "eights"
+     ],
+     "line": 33
+    },
+    {
+     "name": "beat_s",
+     "args": [
+      "self"
+     ],
+     "line": 16
+    },
+    {
+     "name": "instr_s",
+     "args": [
+      "self"
+     ],
+     "line": 20
+    },
+    {
+     "name": "time",
+     "args": [
+      "self",
+      "instructions"
+     ],
+     "line": 23
+    }
+   ],
+   "classes": [
+    {
+     "name": "Timing",
+     "line": 9
+    }
+   ],
+   "imports": [
+    "dataclasses"
+   ],
+   "identifiers": [
+    "RING_1948",
+    "RING_X1E6",
+    "SSEM_1948",
+    "TRIADA_X1E6",
+    "Timing",
+    "__all__",
+    "beat_s",
+    "beats_per_instr",
+    "bit_s",
+    "bits_per_beat",
+    "eights",
+    "instr_s",
+    "instructions",
+    "name",
+    "nuclear_trigger_budget",
+    "parts",
+    "period",
+    "self",
+    "time",
+    "word_bits"
+   ]
+  },
+  {
+   "path": "verify.py",
+   "bytes": 20451,
+   "sha256": "bfbb8058fcb6209f2ebc735be6dffafd8a761b805163934cc421225fb337d394",
+   "language": "python",
+   "functions": [
+    {
+     "name": "num",
+     "args": [
+      "x",
+      "digits"
+     ],
+     "line": 40
+    },
+    {
+     "name": "dur",
+     "args": [
+      "seconds"
+     ],
+     "line": 47
+    },
+    {
+     "name": "_ctz_reference",
+     "args": [
+      "a",
+      "n"
+     ],
+     "line": 55
+    },
+    {
+     "name": "_spf_table",
+     "args": [
+      "limit"
+     ],
+     "line": 62
+    },
+    {
+     "name": "_lpd_trial",
+     "args": [
+      "n",
+      "primes"
+     ],
+     "line": 72
+    },
+    {
+     "name": "check_ring_n8",
+     "args": [
+      "ctx"
+     ],
+     "line": 84
+    },
+    {
+     "name": "check_ring_n16",
+     "args": [
+      "ctx"
+     ],
+     "line": 109
+    },
+    {
+     "name": "check_ring_n32",
+     "args": [
+      "ctx"
+     ],
+     "line": 123
+    },
+    {
+     "name": "check_fold_exhaustive",
+     "args": [
+      "ctx"
+     ],
+     "line": 147
+    },
+    {
+     "name": "check_fold_random",
+     "args": [
+      "ctx"
+     ],
+     "line": 158
+    },
+    {
+     "name": "check_rns_roundtrip",
+     "args": [
+      "ctx"
+     ],
+     "line": 169
+    },
+    {
+     "name": "check_rns_ops",
+     "args": [
+      "ctx"
+     ],
+     "line": 181
+    },
+    {
+     "name": "check_rrns",
+     "args": [
+      "ctx"
+     ],
+     "line": 211
+    },
+    {
+     "name": "check_sieve",
+     "args": [
+      "ctx"
+     ],
+     "line": 228
+    },
+    {
+     "name": "check_lpd_exhaustive",
+     "args": [
+      "ctx"
+     ],
+     "line": 249
+    },
+    {
+     "name": "check_lpd_random",
+     "args": [
+      "ctx"
+     ],
+     "line": 264
+    },
+    {
+     "name": "check_center_faults",
+     "args": [
+      "ctx"
+     ],
+     "line": 279
+    },
+    {
+     "name": "check_traps",
+     "args": [
+      "ctx"
+     ],
+     "line": 297
+    },
+    {
+     "name": "check_isa_regression",
+     "args": [
+      "ctx"
+     ],
+     "line": 320
+    },
+    {
+     "name": "check_isa_small",
+     "args": [
+      "ctx"
+     ],
+     "line": 340
+    },
+    {
+     "name": "check_timing",
+     "args": [
+      "ctx"
+     ],
+     "line": 358
+    },
+    {
+     "name": "write_report",
+     "args": [
+      "results",
+      "ctx",
+      "total_s"
+     ],
+     "line": 392
+    },
+    {
+     "name": "main",
+     "args": [],
+     "line": 475
+    }
+   ],
+   "classes": [],
+   "imports": [
+    ".",
+    ".__version__",
+    ".isa",
+    ".lpd",
+    ".programs",
+    ".ring",
+    ".rns",
+    ".sieve",
+    ".timing",
+    "collections",
+    "datetime",
+    "math",
+    "pathlib",
+    "platform",
+    "random",
+    "sys",
+    "time"
+   ],
+   "identifiers": [
+    "CHECKS",
+    "EXPECTED_ISA",
+    "EXPECTED_SIEVE",
+    "K",
+    "PATHS",
+    "REPORT",
+    "ROOT",
+    "SEED",
+    "_",
+    "_ctz_reference",
+    "_lpd_trial",
+    "_spf_table",
+    "a",
+    "answer",
+    "b",
+    "bad",
+    "binary_missed",
+    "bit",
+    "cases",
+    "check",
+    "check_center_faults",
+    "check_fold_exhaustive",
+    "check_fold_random",
+    "check_isa_regression",
+    "check_isa_small",
+    "check_lpd_exhaustive",
+    "check_lpd_random",
+    "check_ring_n16",
+    "check_ring_n32",
+    "check_ring_n8",
+    "check_rns_ops",
+    "check_rns_roundtrip",
+    "check_rrns",
+    "check_sieve",
+    "check_timing",
+    "check_traps",
+    "checks",
+    "ctx",
+    "cyc",
+    "d",
+    "details",
+    "digits",
+    "dur",
+    "engine",
+    "ex",
+    "ex_total",
+    "expected",
+    "f",
+    "f8",
+    "f8_steps",
+    "flip_answer",
+    "got",
+    "hi",
+    "i",
+    "j",
+    "k",
+    "kil",
+    "kil_steps",
+    "kind",
+    "lim",
+    "limit",
+    "lines",
+    "lo",
+    "m",
+    "machine",
+    "main",
+    "mark",
+    "modulus",
+    "n",
+    "naive",
+    "neg",
+    "note",
+    "num",
+    "odd_below",
+    "ok",
+    "orig",
+    "out",
+    "overflow",
+    "p",
+    "path",
+    "paths",
+    "primes",
+    "r",
+    "ra",
+    "raw",
+    "rb",
+    "res",
+    "results",
+    "rnd",
+    "rnd_total",
+    "rng",
+    "rows",
+    "s",
+    "scale",
+    "seconds",
+    "spf",
+    "started",
+    "steps",
+    "t",
+    "t0",
+    "title",
+    "total_s",
+    "unit",
+    "v",
+    "want",
+    "want_count",
+    "want_first",
+    "write_report",
+    "x",
+    "y"
+   ]
+  }
+ ],
+ "skipped": []
+}

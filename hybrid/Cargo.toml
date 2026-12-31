@@ -1,0 +1,10 @@
+[package]
+name = "veer-triada"
+version = "1.0.0"
+edition = "2021"
+publish = false
+description = "Deterministic VEER learning, checked RNS scores and offline trace replay"
+
+[profile.release]
+overflow-checks = true
+strip = true

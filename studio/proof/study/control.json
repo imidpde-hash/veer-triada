@@ -1,0 +1,89 @@
+{
+  "plan": {
+    "plan_sha256": "25ffc0a338a69fb4d6c4e49417fdc8d84edac2a8412a07ba560377012d34e389",
+    "schema": "reforge.plan/2.4",
+    "setup": {
+      "control_sha256": "1f09b027a7e2f30793a9c8bebd7fa2d8e3d38e1fc472c9f5fd6d7d8678c80751",
+      "criteria": {
+        "abstain": "consensus unless leader, vote and direct agree",
+        "baseline": "majority",
+        "decision": "compare primary and baseline by count of correct predictions",
+        "duplicates": "collapse equal answers",
+        "majority_tie": 0,
+        "methods": [
+          "majority",
+          "vote",
+          "leader",
+          "direct",
+          "consensus"
+        ],
+        "metric": "correct / unique unseen controls, including abstentions in denominator",
+        "overlap": "exclude all known inputs, block if conflicting",
+        "padding": "right with zeros on prediction",
+        "primary": "vote",
+        "schema": "reforge.study/2.4",
+        "seed": 42,
+        "ticks": 12,
+        "worlds": 64
+      },
+      "forecast_sha256": "9657ff4151d687beb58e9efbd81a890639292d699ec91ebbf94431b5870fb155",
+      "implementation_sha256": "79e8ee7e82087e5a382acda7e3ef7329efeb39301d9ebfe766db68db6fe36cf8",
+      "repeated_control": 1,
+      "repeated_train": 0,
+      "trace_sha256": "4804ebcd49904ebe0a016f4d470e7226822a53cf52883240d935254fd295aea9",
+      "train_sha256": "01945517789bfcb00496811ee9239529bc169b6829eaab394da2c3313a6222bd",
+      "unique_control": 8,
+      "unique_train": 10,
+      "width": 4
+    }
+  },
+  "result_sha256": "d36e3076cd514d88c7d3a3e9584527275a0c9586e4ed0b5a9332d20ca0345e6b",
+  "summary": {
+    "conflicts": 0,
+    "delta": 3,
+    "held_out": 6,
+    "overlap": 2,
+    "plan_sha256": "25ffc0a338a69fb4d6c4e49417fdc8d84edac2a8412a07ba560377012d34e389",
+    "schema": "reforge.result/2.4",
+    "score_allowed": true,
+    "scores": {
+      "consensus": {
+        "abstained": 0,
+        "answered": 6,
+        "correct": 6,
+        "total": 6,
+        "wrong": 0
+      },
+      "direct": {
+        "abstained": 0,
+        "answered": 6,
+        "correct": 6,
+        "total": 6,
+        "wrong": 0
+      },
+      "leader": {
+        "abstained": 0,
+        "answered": 6,
+        "correct": 6,
+        "total": 6,
+        "wrong": 0
+      },
+      "majority": {
+        "abstained": 0,
+        "answered": 6,
+        "correct": 3,
+        "total": 6,
+        "wrong": 3
+      },
+      "vote": {
+        "abstained": 0,
+        "answered": 6,
+        "correct": 6,
+        "total": 6,
+        "wrong": 0
+      }
+    },
+    "unmeasured": 0,
+    "verdict": "better"
+  }
+}

@@ -1,0 +1,28 @@
+name: veer-standalone
+services:
+  lab:
+    image: veer-standalone:1.1.0
+    build:
+      context: .
+      network: none
+    ports:
+      - "127.0.0.1:8765:8765"
+    restart: "no"
+    read_only: true
+    init: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    pids_limit: 96
+    mem_limit: 256m
+    cpus: 2
+    logging:
+      driver: json-file
+      options:
+        max-size: "2m"
+        max-file: "2"
+
+networks:
+  default:
+    driver: bridge
+    driver_opts:
+      com.docker.network.bridge.enable_icc: "false"

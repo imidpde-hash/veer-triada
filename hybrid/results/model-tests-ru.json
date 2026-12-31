@@ -1,0 +1,116 @@
+{
+  "model": "qwen/qwen3-4b-2507",
+  "correct": 10,
+  "count": 10,
+  "shared_verified_replay": {
+    "scenario": "VEER wide case 22, one simulated corrupted residue",
+    "matched_nodes": 3,
+    "nodes": [
+      "Gaming PC",
+      "NUCBOX M8",
+      "ASUS MiMi"
+    ],
+    "states_per_node": 12,
+    "worlds": 64,
+    "sum_expected": 264,
+    "decoded_first": 9,
+    "used": 264,
+    "affected_channel_modulus": 16,
+    "correct_residue": 8,
+    "recorded_residue": 9,
+    "checked_scores": 768,
+    "recorded_words": 1,
+    "reconstructed_scores": 767,
+    "future_matches": 4096,
+    "future_total": 4096,
+    "known_inputs": 32,
+    "crystallized": 18,
+    "unobserved": 0,
+    "rule": 2858853737,
+    "formula": "^^e&AC&dB",
+    "learner": "rust",
+    "checker": "cpp"
+  },
+  "cases": [
+    {
+      "field": "used",
+      "tool_called": true,
+      "correct": true,
+      "expected": 264,
+      "output": "264",
+      "seconds": 3.987
+    },
+    {
+      "field": "decoded_first",
+      "tool_called": true,
+      "correct": true,
+      "expected": 9,
+      "output": "9",
+      "seconds": 0.366
+    },
+    {
+      "field": "affected_channel_modulus",
+      "tool_called": true,
+      "correct": true,
+      "expected": 16,
+      "output": "16",
+      "seconds": 0.406
+    },
+    {
+      "field": "states_per_node",
+      "tool_called": true,
+      "correct": true,
+      "expected": 12,
+      "output": "12",
+      "seconds": 0.369
+    },
+    {
+      "field": "worlds",
+      "tool_called": true,
+      "correct": true,
+      "expected": 64,
+      "output": "64",
+      "seconds": 0.369
+    },
+    {
+      "field": "checked_scores",
+      "tool_called": true,
+      "correct": true,
+      "expected": 768,
+      "output": "768",
+      "seconds": 0.398
+    },
+    {
+      "field": "future_matches",
+      "tool_called": true,
+      "correct": true,
+      "expected": 4096,
+      "output": "4096",
+      "seconds": 0.41
+    },
+    {
+      "field": "known_inputs",
+      "tool_called": true,
+      "correct": true,
+      "expected": 32,
+      "output": "32",
+      "seconds": 0.404
+    },
+    {
+      "field": "recorded_words",
+      "tool_called": true,
+      "correct": true,
+      "expected": 1,
+      "output": "1",
+      "seconds": 0.385
+    },
+    {
+      "field": "reconstructed_scores",
+      "tool_called": true,
+      "correct": true,
+      "expected": 767,
+      "output": "767",
+      "seconds": 0.4
+    }
+  ]
+}

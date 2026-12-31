@@ -1,0 +1,10 @@
+RESULT PIPE=1 seed=20261127 K=16 AW=9 LAZY=1 CHECK=1 tests=1000 pass=1000 fail=0 words=4136784 cycles=4501998 injected=248 detected=248 benign=0 missed=0
+RESULT PIPE=0 seed=20261127 K=16 AW=9 LAZY=1 CHECK=1 tests=1000 pass=1000 fail=0 words=4136784 cycles=4499998 injected=248 detected=248 benign=0 missed=0
+RESULT PIPE=1 seed=20261127 K=16 AW=9 LAZY=0 CHECK=1 tests=1000 pass=1000 fail=0 words=3988496 cycles=4344506 injected=249 detected=249 benign=0 missed=0
+RESULT PIPE=0 seed=20261127 K=16 AW=9 LAZY=0 CHECK=1 tests=1000 pass=1000 fail=0 words=3988496 cycles=4342506 injected=249 detected=249 benign=0 missed=0
+RESULT PIPE=1 seed=20261127 K=16 AW=9 LAZY=1 CHECK=0 tests=1000 pass=1000 fail=0 words=4149520 cycles=4481641 injected=0 detected=0 benign=0 missed=0
+RESULT PIPE=1 seed=20261127 K=2 AW=9 LAZY=1 CHECK=1 tests=1000 pass=1000 fail=0 words=513768 cycles=821627 injected=250 detected=248 benign=2 missed=0
+RESULT PIPE=1 seed=20261127 K=64 AW=9 LAZY=1 CHECK=1 tests=1000 pass=1000 fail=0 words=16249024 cycles=16801151 injected=250 detected=250 benign=0 missed=0
+RESULT PIPE=1 seed=20261127 K=128 AW=9 LAZY=1 CHECK=1 tests=1000 pass=1000 fail=0 words=32579200 cycles=33387425 injected=248 detected=248 benign=0 missed=0
+RESULT PIPE=1 seed=1 K=16 AW=9 LAZY=1 CHECK=1 tests=1000 pass=1000 fail=0 words=4103376 cycles=4466583 injected=248 detected=248 benign=0 missed=0
+RESULT PIPE=1 seed=2 K=16 AW=9 LAZY=1 CHECK=1 tests=1000 pass=1000 fail=0 words=4009696 cycles=4366938 injected=249 detected=249 benign=0 missed=0
