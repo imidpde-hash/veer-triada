@@ -122,8 +122,6 @@ class Handler(BaseHTTPRequestHandler):
             or len(self.headers.get_all("Content-Length", [])) != 1
         ):
             return self.fail(400, "Нужна точная длина запроса")
-        if not LIMIT.acquire(blocking=False):
-            return self.fail(429, "Запущено несколько опытов. Повторите через секунду")
         try:
             length = int(self.headers["Content-Length"])
             if not 0 < length <= (65536 if self.path == "/api/run" else 1048576):
@@ -146,16 +144,23 @@ class Handler(BaseHTTPRequestHandler):
             if len(raw) != length:
                 return self.fail(400, "Запрос получен не полностью")
             data = json.loads(raw.decode("utf-8"))
-            result = (
-                experiment(data) if self.path == "/api/run" else {"match": verify(data)}
-            )
+            # Only the calculation holds a slot. Holding it while a refused body is
+            # discarded or an answer is sent made the next request fail with 429.
+            if not LIMIT.acquire(blocking=False):
+                return self.fail(429, "Запущено несколько опытов. Повторите через секунду")
+            try:
+                result = (
+                    experiment(data)
+                    if self.path == "/api/run"
+                    else {"match": verify(data)}
+                )
+            finally:
+                LIMIT.release()
             self.send_body(200, canonical(result))
         except (json.JSONDecodeError, UnicodeError, RecursionError):
             self.fail(400, "Повреждён JSON")
         except ValueError as exc:
             self.fail(400, str(exc)[:240])
-        finally:
-            LIMIT.release()
 
 
 def create_server(host="127.0.0.1", port=8765):

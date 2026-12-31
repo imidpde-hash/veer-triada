@@ -116,9 +116,10 @@ class Handler(BaseHTTPRequestHandler):
                 if not SLOTS.acquire(blocking=False):
                     return self.send(429, {"error": "busy"})
                 try:
-                    return self.send(200, replay(url.query))
+                    result = replay(url.query)
                 finally:
                     SLOTS.release()
+                return self.send(200, result)
             f = ASSETS.get(url.path)
             if f and f.is_file():
                 return self.send(200, f.read_bytes(), TYPES[f.suffix])

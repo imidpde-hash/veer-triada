@@ -38,6 +38,8 @@ After packing, a clean clone passed again: the full quick suite, 79 circuit test
 - The lock file of the circuit tools holds checksums of Windows packages. `requirements.txt` was added for other systems.
 - The first run of the circuit tests had 5 errors, because the folder `build` did not exist in a new copy. `toolchain.py` now creates it.
 
+- Found on 2027-01-01 by the first run on GitHub: under load the local page of VEER 1.1 sometimes refused a request with "429, too many experiments" although nothing was running, because a slot stayed occupied while the answer was sent. 35 of 360 stressed test runs failed. Now only the calculation holds a slot: 0 of 360, with two new tests. No calculation was affected.
+
 ## Not repeated here
 
 Tests on real PCs, the SAT proofs of the sieve and the centre check, the count of Miller-Rabin bases, the long core run, the fault series of the plain binary check, everything that needs Windows.

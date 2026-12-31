@@ -41,6 +41,24 @@ class WebTests(unittest.TestCase):
                 self.assertEqual(status, 413)
                 self.assertTrue(json.loads(raw)["error"])
 
+    def test_finished_requests_free_their_slot(self):
+        """Regression: under load a fast client got 429 although nothing was running."""
+        for _ in range(40):
+            self.assertEqual(self.request("/api/run", b"x" * 65537)[0], 413)
+            self.assertEqual(self.request("/api/verify", b"{}")[0], 400)
+
+    def test_slots_are_still_limited(self):
+        from veer.web import LIMIT
+
+        for _ in range(3):
+            self.assertTrue(LIMIT.acquire(blocking=False))
+        try:
+            self.assertEqual(self.request("/api/run", b'{"world":3}')[0], 429)
+        finally:
+            for _ in range(3):
+                LIMIT.release()
+        self.assertEqual(self.request("/api/run", b'{"world":3}')[0], 200)
+
     def test_health_static(self):
         for path in ("/", "/api/health", "/app.js", "/style.css"):
             self.assertEqual(self.request(path)[0], 200)

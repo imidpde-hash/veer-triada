@@ -130,7 +130,7 @@ The steps, the conditions and the points where a lane would be stopped are in th
 ## Repository map
 
 ```
-veer/       VEER 1.1: engine, local web page, 43 tests, reports
+veer/       VEER 1.1: engine, local web page, 45 tests, reports
 stand/      VEER × Triada 1.5: fault injection, drift, sensors, 512-cell series, 28 tests
 hybrid/     the same core in Python, Rust and C++ with an independent recount
 triada/     model, circuits (Amaranth, Verilog), SAT proofs, chip routing, CPU and memory tests
