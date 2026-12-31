@@ -30,6 +30,8 @@ All parts were collected from the author's computers and run again in a fresh Li
 
 After packing, a clean clone passed again: the full quick suite, 79 circuit tests, 71 of 71 on the virtual board and the netlist experiment with an unchanged result file.
 
+On 2027-01-01 GitHub ran the complete quick suite on its own machine with real Docker containers: all 13 checks passed ([run](https://github.com/imidpde-hash/veer-triada/actions/runs/53055980625)).
+
 ## What needed a change to run here
 
 - The container had no Docker service. `tools/docker` stood in for it: separate mount, network and process namespaces.

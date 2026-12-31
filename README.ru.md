@@ -2,6 +2,8 @@
 
 **Маленький ученик, чьи правила можно прочитать, арифметика, которая замечает свои сбои, и мастерская, которая пересобирает программы на основе доказательств.**
 
+[![checks](https://github.com/imidpde-hash/veer-triada/actions/workflows/checks.yml/badge.svg)](https://github.com/imidpde-hash/veer-triada/actions/workflows/checks.yml)
+
 Идея и проект: **Имре Миндак** · Лицензия Apache 2.0 · [Авторство и метки времени](AUTHORSHIP.md) · [English version](README.md)
 
 ## Что это

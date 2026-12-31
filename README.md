@@ -2,6 +2,8 @@
 
 **A small learner whose rules you can read, an arithmetic that notices its own faults, and a workshop that rebuilds software from evidence.**
 
+[![checks](https://github.com/imidpde-hash/veer-triada/actions/workflows/checks.yml/badge.svg)](https://github.com/imidpde-hash/veer-triada/actions/workflows/checks.yml)
+
 Idea and project: **Imre Mindak** · Apache License 2.0 · [Authorship and time stamps](AUTHORSHIP.md) · [Русская версия](README.ru.md)
 
 ## What it is
