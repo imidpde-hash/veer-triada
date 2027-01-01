@@ -91,20 +91,21 @@ def kill(argv):
             time.sleep(0.1)
 
 
-def ps():
+def ps(argv):
+    wanted = next((a.partition("name=")[2] for a in argv if a.startswith("name=")), "")
     for note in STATE.glob("*"):
         pid, command = note.read_text().split("\n", 1)
-        if alive(pid):
-            print(f'"{command}"')
+        if alive(pid) and wanted in note.name:
+            print(note.name if "--quiet" in argv else f'"{command}"')
 
 
 if __name__ == "__main__":
     verb, *rest = sys.argv[1:]
     if verb == "run":
         sys.exit(run(rest))
-    if verb == "kill":
-        kill(rest)
+    if verb == "rm" and rest[0] in ("-f", "--force"):
+        kill(rest[1:])
     elif verb == "ps":
-        ps()
+        ps(rest)
     else:
         sys.exit(f"docker shim: {verb} is not supported")

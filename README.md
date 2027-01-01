@@ -137,7 +137,7 @@ stand/      VEER × Triada 1.5: fault injection, drift, sensors, 512-cell series
 hybrid/     the same core in Python, Rust and C++ with an independent recount
 triada/     model, circuits (Amaranth, Verilog), SAT proofs, chip routing, CPU and memory tests
 board/      virtual board: SystemVerilog simulated with Verilator, 71 regression tests
-reforge/    Reforge plugin: engine, lab, Rust base, three recorded clean-room runs, 47 tests
+reforge/    Reforge plugin: engine, lab, Rust base, three recorded clean-room runs, 48 tests
 labs/       new experiment: VEER reads the cells of a finished iCE40 netlist
 studio/     what the desktop product SemmiCore Reforge does (no source here)
 skills/     two agent skills for replays and sensor pilots

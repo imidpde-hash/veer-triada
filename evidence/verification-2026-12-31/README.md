@@ -41,6 +41,7 @@ On 2027-01-01 GitHub ran the complete quick suite on its own machine with real D
 - The first run of the circuit tests had 5 errors, because the folder `build` did not exist in a new copy. `toolchain.py` now creates it.
 
 - Found on 2027-01-01 by the first run on GitHub: under load the local page of VEER 1.1 sometimes refused a request with "429, too many experiments" although nothing was running, because a slot stayed occupied while the answer was sent. 35 of 360 stressed test runs failed. Now only the calculation holds a slot: 0 of 360, with two new tests. No calculation was affected.
+- Found on 2027-01-01 by repeated runs on GitHub: Reforge ended a container that took too long, but did not wait until Docker had really removed it. In one run the test still saw it. Reforge now asks until the container is gone, and says so if it cannot be stopped. One new test, 48 in all.
 
 ## Not repeated here
 

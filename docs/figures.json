@@ -34,7 +34,7 @@
   "columns": ["Today", "Next step", "Fully deployed"],
   "veer": ["Learns rules of five inputs, repeats bit for bit on 3 PCs, runs in Rust and Python", "More inputs by splitting a problem into parts; a second real sensor data set", "Small readable rules that learn next to the sensor, without a cloud"],
   "triada": ["Proven blocks, a core that is routed for a real FPGA family, sums checked on 2 PCs", "Measure a real board: clock, energy, faults; compare with plain duplication", "A calculating block that notices its own faults in machines and vehicles"],
-  "reforge": ["Three finished clean-room runs, 47 tests, Rust rebuild with guarded sums", "One outside customer program; more source languages; an outside review", "Old software returned as a specification, new code and evidence"],
+  "reforge": ["Three finished clean-room runs, 48 tests, Rust rebuild with guarded sums", "One outside customer program; more source languages; an outside review", "Old software returned as a specification, new code and evidence"],
   "goal": "Together: devices that learn, explain and check themselves", "goalnote": "The rule can be read, every step can be replayed, and a damaged calculation stops instead of deciding.",
   "note": "Each step to the right needs its own evidence. If a board shows no gain over duplication, the hardware lane ends there and the software lanes go on."}
 },
@@ -73,7 +73,7 @@
   "columns": ["Сегодня", "Следующий шаг", "Развёрнуто целиком"],
   "veer": ["Учит правила до пяти входов, бит в бит на 3 ПК, работает на Rust и Python", "Больше входов через деление задачи на части; второй набор данных с датчиков", "Маленькие читаемые правила, которые учатся рядом с датчиком, без облака"],
   "triada": ["Доказанные блоки, ядро разведено под настоящее семейство ПЛИС, суммы сверены на 2 ПК", "Измерить живую плату: частоту, энергию, сбои; сравнить с простым дублированием", "Вычислительный блок, который замечает свои сбои в станках и машинах"],
-  "reforge": ["Три законченных опыта, 47 тестов, пересборка на Rust с защитой сумм", "Программа от внешнего заказчика; другие языки; рецензия со стороны", "Старая программа возвращается как описание, новый код и доказательства"],
+  "reforge": ["Три законченных опыта, 48 тестов, пересборка на Rust с защитой сумм", "Программа от внешнего заказчика; другие языки; рецензия со стороны", "Старая программа возвращается как описание, новый код и доказательства"],
   "goal": "Вместе: устройства, которые учатся и проверяют себя", "goalnote": "Правило можно прочитать, каждый шаг можно повторить, а испорченный расчёт останавливается и ничего не решает.",
   "note": "Каждый шаг вправо требует своих доказательств. Если плата не даст выигрыша перед дублированием, путь в железо на этом закончится, а программная часть пойдёт дальше."}
 }

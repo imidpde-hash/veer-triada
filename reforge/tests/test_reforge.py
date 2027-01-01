@@ -239,6 +239,19 @@ def reads(name): return open(name).read()
         self.assertEqual(left.returncode, 0)
         self.assertFalse(mark in left.stdout, "still running")  # other people's command lines are not printed
 
+    def test_logic_waits_until_a_stopped_container_is_gone(self):
+        """Docker may still list a container after the stop command has returned."""
+        lists = iter(["4f1c\n", "4f1c\n", ""])
+
+        def docker(args, **_):
+            return subprocess.CompletedProcess(args, 0, next(lists) if args[1] == "ps" else "", "")
+
+        with mock.patch.object(logic.subprocess, "run", docker), mock.patch.object(logic.time, "sleep"):
+            self.assertTrue(logic._stop("slow"))
+            self.assertIsNone(next(lists, None))  # it asked until the list was empty
+            lists = iter(["4f1c\n"] * 3)
+            self.assertFalse(logic._stop("stuck", tries=3))
+
     def test_logic_compare_counts_skipped_cases_apart(self):
         units = {"U01": {"limits": [None]}, "U02": {"limits": [None]}}
         cases = [{"unit": u, "args": [a]} for u, a in (("U01", 1), ("U01", 2), ("U02", 3), ("U01", 4))]

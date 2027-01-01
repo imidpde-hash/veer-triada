@@ -268,6 +268,18 @@ ROOT = Path(__file__).resolve().parents[2]
 RUST, PYTHON = "veer-trace-hybrid:dev", "python:3.12-slim"
 
 
+def _stop(name, tries=60):
+    """End a container and wait until it is gone. `docker kill` can return while it still runs, and with `--rm`
+    the removal happens later, so ask again until the list is empty. False means it could not be stopped."""
+    for _ in range(tries):
+        subprocess.run(["docker", "rm", "--force", name], capture_output=True)
+        left = subprocess.run(["docker", "ps", "--all", "--quiet", "--filter", f"name={name}"], capture_output=True, text=True)
+        if left.returncode == 0 and not left.stdout.strip():
+            return True
+        time.sleep(0.25)
+    return False
+
+
 def _docker(image, mounts, command, text=None, timeout=300):
     name = f"reforge-{uuid.uuid4().hex}"
     args = ["docker", "run", "--rm", "-i", "--name", name, "--pull=never", "--network", "none", "--memory", "1g", "--pids-limit", "256"]
@@ -277,8 +289,8 @@ def _docker(image, mounts, command, text=None, timeout=300):
         done = subprocess.run([*args, image, *command], input=text, capture_output=True, text=True, encoding="utf-8",
                               timeout=timeout)
     except subprocess.TimeoutExpired:  # this ends only the docker command; the container would run on
-        subprocess.run(["docker", "kill", name], capture_output=True)
-        raise ValueError(f"no answer within {timeout} seconds from the container running {command[0]}") from None
+        note = "" if _stop(name) else f"; the container {name} could not be stopped, please end it by hand"
+        raise ValueError(f"no answer within {timeout} seconds from the container running {command[0]}{note}") from None
     if done.returncode:
         raise ValueError("container failed:\n" + (done.stdout + done.stderr)[-3000:])
     return done.stdout
